@@ -1,0 +1,135 @@
+{
+ "actions": [],
+ "creation": "2026-11-28 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "student",
+  "student_name",
+  "badge",
+  "badge_name",
+  "class",
+  "service",
+  "awarded_on",
+  "awarded_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "options": "Sunday School Student",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "label": "Student name",
+   "fetch_from": "student.full_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "badge",
+   "fieldtype": "Link",
+   "label": "Badge",
+   "options": "Badge",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "badge_name",
+   "fieldtype": "Data",
+   "label": "Badge name",
+   "fetch_from": "badge.badge_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "fetch_from": "class.service",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "awarded_on",
+   "fieldtype": "Date",
+   "label": "Given on",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "awarded_by",
+   "fieldtype": "Link",
+   "label": "Given by",
+   "options": "User",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-28 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Points",
+ "name": "Student Badge",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "report": 1
+  },
+  {
+   "role": "SS Student",
+   "read": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "format:SBG-{YYYY}-{#####}",
+ "naming_rule": "Expression",
+ "title_field": "badge_name",
+ "show_title_field_in_link": 1
+}

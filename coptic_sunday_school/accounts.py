@@ -70,7 +70,7 @@ def clean_email(value):
 
 
 def _egyptian_local(mobile):
-	"""The ten digits of an Egyptian mobile (1006131346) however it is written, else None."""
+	"""The ten digits of an Egyptian mobile (1000000000) however it is written, else None."""
 	digits = (mobile or "").lstrip("+")
 	if digits.startswith("00"):
 		digits = digits[2:]

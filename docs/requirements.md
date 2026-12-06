@@ -11,7 +11,7 @@ plus decisions made with Claude on 2026-10-21. Later decisions override earlier 
 - Multi-church from day one (start with one church, expand later). Every record tied to its org scope.
 - All permissions enforced **server-side** (APIs + permission hooks), never by hiding buttons.
 - Everything configurable without code changes; every permission change audited.
-- Hosting **[2026-10-21]**: Ubuntu PC at home → KVM VM → hardened Docker (frappe_docker). Free services first (DuckDNS), upgrade later. Domain: `sundaysc.duckdns.org` (must be served over HTTPS).
+- Hosting **[2026-10-21]**: Ubuntu PC at home → KVM VM → hardened Docker (frappe_docker).  Domain: your own domain (must be served over HTTPS).
 - Flutter **[2026-10-21]**: becomes a section of the existing Coptic Data app. Approach decided per App Store safety (see plan).
 - Offline **[OVERRIDE 2026-10-21]**: only important data offline — **students' data and contact information** (read cache). Replaces Round 12 "full offline" and Round 14 sync/conflict rules for now.
 

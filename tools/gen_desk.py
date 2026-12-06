@@ -11,7 +11,7 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
-APP = Path(__file__).resolve().parents[1] / "coptic_sunday_school"
+APP = Path(__file__).resolve().parents[1] / "coptic_sunday_school" / "coptic_sunday_school"
 MODULE = "Administration"
 MOD_DIR = APP / "administration"
 NAME = "Sunday School"

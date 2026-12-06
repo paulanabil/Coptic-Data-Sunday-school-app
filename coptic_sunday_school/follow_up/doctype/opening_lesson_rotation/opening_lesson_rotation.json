@@ -1,0 +1,77 @@
+{
+ "actions": [],
+ "creation": "2026-12-06 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "scope",
+  "service",
+  "anchor",
+  "servants"
+ ],
+ "fields": [
+  {
+   "fieldname": "scope",
+   "fieldtype": "Data",
+   "label": "Kept for",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "The service, or the class when each class has its own opening rota."
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "anchor",
+   "fieldtype": "Date",
+   "label": "Turns counted from",
+   "read_only": 1,
+   "description": "The first group leads the first meeting on or after this day; the turns go on from there."
+  },
+  {
+   "fieldname": "servants",
+   "fieldtype": "Table",
+   "label": "Rotation order",
+   "options": "Lesson Leader Rotation Servant"
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-06 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Follow-up",
+ "name": "Opening Lesson Rotation",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ],
+ "track_changes": 1,
+ "autoname": "field:scope",
+ "naming_rule": "By fieldname"
+}

@@ -1,0 +1,142 @@
+{
+ "actions": [],
+ "creation": "2026-12-05 20:00:00.000000",
+ "modified": "2026-12-05 20:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "links": [],
+ "module": "Follow-up",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "name": "Visit Plan",
+ "autoname": "format:VP-{YYYY}-{######}",
+ "title_field": "student_name",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1,
+ "track_changes": 1,
+ "field_order": [
+  "class",
+  "student",
+  "student_name",
+  "servant",
+  "servant_name",
+  "visit_on",
+  "status",
+  "review",
+  "note",
+  "visitors"
+ ],
+ "fields": [
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "options": "Sunday School Student",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "label": "Student Name",
+   "fetch_from": "student.full_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Planned by",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "servant_name",
+   "fieldtype": "Data",
+   "label": "Servant Name",
+   "fetch_from": "servant.display_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "visit_on",
+   "fieldtype": "Datetime",
+   "label": "Visit on",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nDone\nCancelled",
+   "default": "Planned",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "review",
+   "fieldtype": "Link",
+   "label": "Follow-up review",
+   "options": "Follow-up Review",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Note"
+  },
+  {
+   "fieldname": "visitors",
+   "fieldtype": "Table",
+   "label": "Visitors",
+   "options": "Visit Plan Servant"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1
+  }
+ ]
+}

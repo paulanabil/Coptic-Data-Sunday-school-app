@@ -1,4 +1,4 @@
-# Sunday School app image = pinned Frappe base + coptic_sunday_school. Built inside sundaysc-vm by deploy.sh.
+# Sunday School app image = pinned Frappe base + coptic_sunday_school. Build it with docker build -f Containerfile .
 ARG BASE=frappe/erpnext:v16
 FROM ${BASE}
 

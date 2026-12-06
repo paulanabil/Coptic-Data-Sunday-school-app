@@ -1,0 +1,56 @@
+{
+ "actions": [],
+ "creation": "2026-12-05 20:00:00.000000",
+ "modified": "2026-12-05 20:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "links": [],
+ "module": "Follow-up",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "name": "Visit Plan Servant",
+ "istable": 1,
+ "field_order": [
+  "servant",
+  "servant_name",
+  "remind",
+  "reminded"
+ ],
+ "fields": [
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Servant",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "servant_name",
+   "fieldtype": "Data",
+   "label": "Servant Name",
+   "fetch_from": "servant.display_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "remind",
+   "fieldtype": "Check",
+   "label": "Remind one hour before",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reminded",
+   "fieldtype": "Check",
+   "label": "Reminded",
+   "default": "0",
+   "read_only": 1
+  }
+ ],
+ "permissions": []
+}
