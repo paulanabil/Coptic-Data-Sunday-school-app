@@ -20,6 +20,10 @@ The **Coptic Data** iOS and Android app is optimised for this Sunday School app:
 | iPhone / iPad (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
 | Android (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
 
+## Follow Coptic Data
+
+- Facebook: https://facebook.com/copticdata
+
 ## Install the server
 
 You need a **Frappe Framework v16** site (Python 3.14, Node 20+, MariaDB 11, Redis). If you already run Frappe, skip to step 2.
@@ -133,6 +137,10 @@ MIT, see [LICENSE](LICENSE). Contributions are welcome.
 | أندرويد (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
 
 تطبيق **Coptic Data** على iOS وأندرويد مُهيّأ ليعمل مع هذا النظام (تطبيق مدارس الأحد) مباشرة من تبويب «الخدمة».
+
+## تابع كوبتيك داتا
+
+- فيسبوك: https://facebook.com/copticdata
 
 ## تثبيت الخادم بجانب Frappe
 
