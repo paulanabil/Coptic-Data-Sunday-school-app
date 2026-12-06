@@ -18,8 +18,6 @@ The Python package is called `coptic_sunday_school`; the name people see is **Co
 | iPhone / iPad (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
 | Android (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
 
-The Google Play version may still be in testing; if the page asks you to join first, follow the join link it shows.
-
 ## Install the server
 
 You need a **Frappe Framework v16** site (Python 3.14, Node 20+, MariaDB 11, Redis). If you already run Frappe, skip to step 2.
@@ -104,3 +102,73 @@ The Sons of Light sync (`sol_*.py`) is optional code only: it ships with no data
 ## License
 
 MIT, see [LICENSE](LICENSE). Contributions are welcome.
+
+---
+
+<div dir="rtl">
+
+# تطبيق كوبتيك داتا لمدارس الأحد (Coptic Data Sunday school app)
+
+نظام مفتوح المصدر لإدارة مدارس الأحد في الكنيسة القبطية الأرثوذكسية، مبني كتطبيق على **Frappe الإصدار 16**. هو الخادم الذي يعمل عليه تبويب «الخدمة» في تطبيق **Coptic Data** على الموبايل، وفيه أيضاً واجهة ويب كاملة.
+
+**ماذا يقدم؟**
+- هيكل الكنيسة: الإيبارشيات والمحافظات والكنائس والخدمات والمراحل والفصول والعام الدراسي
+- الأشخاص: المخدومون (وإخوتهم) والخدام، القيد والنقل والترقية
+- الحضور (ويمكن أيضاً من صورة بالتعرف على الوجوه)، سجل النقاط، الإنجازات، المسابقات، المتابعة وتوزيع قراءة الدرس
+- الإعلانات والتقارير، واجهة عربية وإنجليزية بالكامل، إشعارات، دخول بتيليجرام وجوجل
+- صلاحيات بحسب النطاق: الدور يحدد *من هو* الشخص، وتكليف الخادم يحدد *أين* (فصل، خدمة، كنيسة، محافظة، إيبارشية)
+
+## حمّل تطبيق الموبايل
+
+| المنصة | الرابط |
+|---|---|
+| آيفون / آيباد (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
+| أندرويد (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
+
+## تثبيت الخادم بجانب Frappe
+
+تحتاج موقع **Frappe v16** (بايثون 3.14، Node 20+، MariaDB 11، Redis). إن كان عندك Frappe شغال انتقل للخطوة 2.
+
+**1) تثبيت Frappe (مرة واحدة)** — اتبع الدليل الرسمي: <https://frappeframework.com/docs/user/en/installation>
+
+```bash
+pip install frappe-bench
+bench init --frappe-branch version-16 frappe-bench
+cd frappe-bench
+bench new-site school.example.com --admin-password 'كلمة-سر-قوية'
+```
+
+**2) تثبيت التطبيق**
+
+```bash
+bench get-app https://github.com/paulanabil/Coptic-Data-Sunday-school-app
+bench --site school.example.com install-app coptic_sunday_school
+bench --site school.example.com migrate
+bench build --app coptic_sunday_school
+bench restart
+```
+
+افتح الموقع وادخل بحساب `Administrator` ثم افتح أيقونة **Coptic Data Sunday school app**. التثبيت ينشئ الأدوار (`SS Administrator` و`SS Servant` و`SS Student`) والمراحل الـ22 والإعدادات الافتراضية.
+
+**للإنتاج:** استخدم **HTTPS** بشهادة صحيحة (Let's Encrypt) فتطبيق الموبايل يحتاجه، وأوقف التسجيل العام (الحسابات ينشئها المسؤولون)، وخذ نسخة احتياطية يومياً: `bench --site <site> backup --with-files` واحتفظ بنسخة خارج الجهاز مع `encryption_key` من `site_config.json`.
+
+## استخدام خادمك الخاص في التطبيق (نطاق خاص)
+
+1. تأكد أن موقعك يعمل على HTTPS، مثلاً `school.example.com`.
+2. افتح تطبيق Coptic Data، تبويب **الخدمة**، وفي شاشة الدخول اضغط **نطاق خاص** في الأسفل.
+3. اكتب النطاق (`school.example.com` بدون `https://`) واضغط **حفظ**. يتحقق التطبيق أن العنوان خادم مدارس أحد فعلاً، ويرفض أي عنوان آخر أو خادماً لا يرد خلال 10 ثوانٍ.
+4. ادخل بحساب من خادمك. للعودة للخادم الأصلي افتح نفس النافذة واضغط **استخدام الافتراضي**.
+
+الإعداد يُحفظ على هذا الهاتف فقط.
+
+## طريقة الاستخدام
+
+1. **جهّز الهيكل** (المسؤول): أضف الإيبارشية والمحافظة والكنيسة والخدمة ثم الفصول (خدمة + مرحلة) والعام الدراسي.
+2. **أضف الأشخاص**: مخدومين وخداماً، واحداً واحداً أو بالاستيراد من Excel. كل ملف شخصي يأخذ حساب دخول (بريد أو موبايل)، وفي أول دخول يختار الشخص كلمة سره.
+3. **حدد نطاق كل خادم**: أنشئ *تكليف خادم* (دور + فصل/خدمة/كنيسة...). وما يستطيعه كل دور جدول في **إعدادات مدارس الأحد**.
+4. **الروتين الأسبوعي** من الموبايل أو الويب: افتح «فصلي»، سجّل الحضور، أعط النقاط، دوّن المتابعة والافتقاد، وانشر الإعلانات.
+5. يدخل المخدوم صفحته ليرى نقاطه وإنجازاته والإعلانات.
+
+الترخيص: MIT. المساهمات مرحب بها.
+
+</div>
