@@ -96,3 +96,6 @@ body[data-path="login"] .ss-first-time a { font-weight: 700; }
 .ss-error-actions { display: flex; flex-direction: column; gap: 10px; max-width: 320px; margin: 0 auto; }
 .ss-error-actions .btn { height: 48px; border-radius: 14px; font-weight: 700; font-size: 16px; }
 .ss-error-actions .btn-primary { background: #27885a; border-color: #27885a; color: #fff; }
+
+/* "Try the demo" on the sign-in page (demo.py) */
+.ss-demo-btn { justify-content: center; font-weight: 600; border-style: dashed; }

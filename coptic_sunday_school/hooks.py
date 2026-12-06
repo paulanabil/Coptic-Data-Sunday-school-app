@@ -164,7 +164,9 @@ boot_session = ["coptic_sunday_school.language.boot_session",
 # every student / servant profile is a login: sign-in by e-mail or mobile, any password until the first one is
 # chosen, and nothing else until then (accounts.py; the phone's side is in mobile.login / authenticate)
 before_login = ["coptic_sunday_school.accounts.before_login"]
-before_request = ["coptic_sunday_school.accounts.guard_web", "coptic_sunday_school.desk_shell.keep_out_of_desk"]
+before_request = ["coptic_sunday_school.accounts.guard_web", "coptic_sunday_school.desk_shell.keep_out_of_desk",
+				  "coptic_sunday_school.demo.guard"]
+on_logout = ["coptic_sunday_school.demo.on_logout"]  # demo.py: the frozen demo site notes that the demo account left
 
 # the phone app signs each device in with its own token (mobile.py; SS Device rows can be revoked)
 auth_hooks = ["coptic_sunday_school.mobile.authenticate"]

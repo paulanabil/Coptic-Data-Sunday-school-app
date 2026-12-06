@@ -77,6 +77,17 @@ $(() => {
 		<div class="ss-or">${t("or sign in with your password", "او سجل الدخول بكلمة المرور")}</div>`;
 	form.before(block);
 
+	// "Try the demo" (demo.py): on the production site a link to the frozen demo site; on the demo site itself the way in
+	fetch("/api/method/coptic_sunday_school.demo.info").then((r) => r.json()).then((r) => {
+		const url = r.message && r.message.url;
+		if (!url) return;
+		const demo = document.createElement("a");
+		demo.className = "ss-google-btn ss-demo-btn";
+		demo.href = url;
+		demo.innerHTML = `<span>${t("Try the demo", "جرّب النسخة التجريبية")}</span>`;
+		block.querySelector(".ss-or").before(demo);
+	}).catch(() => {});
+
 	if (params.get("social_error") || params.get("google_error")) {
 		const reason = params.get("social_error") || params.get("google_error");
 		const text = {

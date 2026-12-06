@@ -20,6 +20,11 @@ The **Coptic Data** iOS and Android app is optimised for this Sunday School app:
 | iPhone / iPad (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
 | Android (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
 
+## Try the live demo
+
+https://demosundaycd.duckdns.org (tap **Try the demo** on the sign-in page). You enter as the service admin of a made-up church and can edit anything:
+nothing is kept, and the next visitor always finds the original data. How it works and how to run your own: [docs/DEMO.md](docs/DEMO.md).
+
 ## Follow Coptic Data
 
 - Facebook: https://facebook.com/copticdata
@@ -140,6 +145,11 @@ MIT, see [LICENSE](LICENSE). Contributions are welcome.
 | أندرويد (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
 
 تطبيق **Coptic Data** على iOS وأندرويد مُهيّأ ليعمل مع هذا النظام (تطبيق مدارس الأحد) مباشرة من تبويب «الخدمة».
+
+## جرّب النسخة التجريبية
+
+https://demosundaycd.duckdns.org (اضغط **جرّب النسخة التجريبية** في صفحة الدخول). تدخل كمسؤول خدمة في كنيسة تجريبية وتستطيع تعديل أي شيء:
+لا يُحفظ شيء، وكل زائر جديد يجد البيانات الأصلية. شرح طريقة العمل وكيف تشغّل نسختك: [docs/DEMO.md](docs/DEMO.md).
 
 ## تابع كوبتيك داتا
 
