@@ -23,6 +23,9 @@ The **Coptic Data** iOS and Android app is optimised for this Sunday School app:
 ## Follow Coptic Data
 
 - Facebook: https://facebook.com/copticdata
+- Instagram: https://instagram.com/copticdata
+- YouTube: https://youtube.com/@copticdata
+- TikTok: https://tiktok.com/@copticdata
 
 ## Install the server
 
@@ -141,6 +144,9 @@ MIT, see [LICENSE](LICENSE). Contributions are welcome.
 ## تابع كوبتيك داتا
 
 - فيسبوك: https://facebook.com/copticdata
+- إنستجرام: https://instagram.com/copticdata
+- يوتيوب: https://youtube.com/@copticdata
+- تيك توك: https://tiktok.com/@copticdata
 
 ## تثبيت الخادم بجانب Frappe
 
