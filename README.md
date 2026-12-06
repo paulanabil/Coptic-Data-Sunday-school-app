@@ -13,6 +13,8 @@ The Python package is called `coptic_sunday_school`; the name people see is **Co
 
 ## Get the phone app
 
+The **Coptic Data** iOS and Android app is optimised for this Sunday School app: its Services tab is built to work with this server out of the box.
+
 | Platform | Link |
 |---|---|
 | iPhone / iPad (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
@@ -129,6 +131,8 @@ MIT, see [LICENSE](LICENSE). Contributions are welcome.
 |---|---|
 | آيفون / آيباد (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
 | أندرويد (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
+
+تطبيق **Coptic Data** على iOS وأندرويد مُهيّأ ليعمل مع هذا النظام (تطبيق مدارس الأحد) مباشرة من تبويب «الخدمة».
 
 ## تثبيت الخادم بجانب Frappe
 
