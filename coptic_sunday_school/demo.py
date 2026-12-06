@@ -59,6 +59,12 @@ def enter():
 			"<p>" + _("Getting a fresh copy of the demo ready, one moment…") + "</p>"
 			"<script>setTimeout(()=>location.reload(),4000)</script>", http_status_code=503, indicator_color="blue")
 		return
+	# An old session cookie from an earlier visit (wiped by the freezer) makes Frappe clear the cookies in this very response,
+	# which would also delete the new login. Answer with a redirect that carries the clearing, and come back with a clean slate.
+	if frappe.session.user == "Guest" and frappe.request.cookies.get("sid") and not frappe.form_dict.get("again"):
+		frappe.local.response["type"] = "redirect"
+		frappe.local.response["location"] = ENTER + "?again=1"
+		return
 	_touch()
 	frappe.local.login_manager.login_as(USER)
 	frappe.local.response["type"] = "redirect"
@@ -133,7 +139,7 @@ def seed():
 	for klass in classes:
 		for w in range(4):
 			day = add_days(friday, -7 * w)
-			m = frappe.get_doc({"doctype": "Sunday School Meeting", "class": klass, "meeting_date": day, "start_time": "18:00:00",
+			m = frappe.get_doc({"doctype": "Sunday School Meeting", "class": klass, "meeting_date": day, "start_time": "18:00:00", "status": "Submitted",
 								"students": [{"student": s, "status": rnd.choice(["Present"] * 5 + ["Absent", "Late", "Excused"])}
 											 for s in students[klass]]})
 			m.insert(ignore_permissions=True)
@@ -146,6 +152,9 @@ def seed():
 	user.save(ignore_permissions=True)
 	from coptic_sunday_school.language import CHOSEN
 	frappe.db.set_value("User", USER, {"ss_must_set_password": 0, CHOSEN: 1})  # straight in: no "choose your language" screen
+	# a new site is sent to Frappe's first-run wizard until setup is complete, which the demo account may not open
+	frappe.db.set_single_value("System Settings", "setup_complete", 1)
+	frappe.db.sql("update `tabInstalled Application` set is_setup_complete=1")
 	frappe.db.commit()
 	print("demo church ready:", church)
 
@@ -160,3 +169,16 @@ def idle():
 	"""For tools/demo-freeze.sh (bench execute): prints IDLE when nobody has used the demo account for 12 minutes
 	(or everybody signed out)."""
 	print("BUSY" if _others_active() else "IDLE")
+
+
+def submit_meetings():
+	"""bench execute: submit the demo's draft meetings (an older seed left them as drafts, so Home showed no meeting yet)."""
+	if not enabled():
+		raise Exception("demo_mode is not set on this site")
+	frappe.set_user("Administrator")
+	for name in frappe.get_all("Sunday School Meeting", {"status": ["!=", "Submitted"]}, pluck="name"):
+		doc = frappe.get_doc("Sunday School Meeting", name)
+		doc.status = "Submitted"
+		doc.save(ignore_permissions=True)
+	frappe.db.commit()
+	print("meetings submitted")
