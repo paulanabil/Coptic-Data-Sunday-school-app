@@ -1,0 +1,38 @@
+{# The profiles of a login that has several (servant, student 1, student 2…; 2026-11-10), as a strip of its own colour
+   above the page's header: the one in use filled, a tap opens another (accounts.set_profile). Needs `profiles`. #}
+{% if profiles %}
+<style>
+/* the profiles of a login that has several (2026-11-10): its own colour, above the class header, as in My class */
+	.ssp-dock { display: flex; gap: 8px; overflow-x: auto; padding: 8px; margin-top: 12px; border-radius: 20px; background: #ece6f6; scrollbar-width: none; }
+	.ssp-dock::-webkit-scrollbar { display: none; }
+	.ssp-dock-chip { display: inline-flex; align-items: center; gap: 8px; flex: none; border: 0; background: #fff; color: #31275a;
+		border-radius: 999px; padding: 4px 14px 4px 4px; font: inherit; font-weight: 600; cursor: pointer; transition: transform .12s;
+		-webkit-tap-highlight-color: transparent; }
+	html[dir="rtl"] .ssp-dock-chip { padding: 4px 4px 4px 14px; }
+	.ssp-dock-chip small { font-weight: 500; opacity: .7; }
+	.ssp-dock-chip.on { background: #5b4a9e; color: #fff; cursor: default; }
+	.ssp-dock-chip:active { transform: scale(.97); }
+	.ssp-dock-chip[aria-busy] { opacity: .55; pointer-events: none; }
+	.ssp-dock-photo { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: #ece6f6; color: #5b4a9e;
+		display: grid; place-items: center; font-size: 11px; font-weight: 700; }
+	html[data-theme="dark"] .ssp-dock { background: #2b2540; }
+	html[data-theme="dark"] .ssp-dock-chip { background: #3a3254; color: #e8defc; }
+	html[data-theme="dark"] .ssp-dock-chip.on { background: #cbbdf5; color: #2b2540; }
+	html[dir="rtl"] .ssp-dock { direction: rtl; }
+</style>
+	<div class="ssp-dock" role="tablist" aria-label="{{ _('Accounts') }}">
+		{% for p in profiles %}
+		<button type="button" class="ssp-dock-chip{% if p.active %} on{% endif %}" role="tab" aria-selected="{{ 'true' if p.active else 'false' }}" data-profile="{{ p.name }}">
+			{% if p.image %}<img class="ssp-dock-photo" src="{{ p.image }}" alt="">{% else %}<span class="ssp-dock-photo">{{ (p.full_name or "?")[:1] }}</span>{% endif %}
+			<span>{{ (p.full_name or "").split(" ")[0] }}</span><small>{{ _("Servant") if p.kind == "servant" else _("Student") }}</small>
+		</button>
+		{% endfor %}
+	</div>
+<script>
+	document.querySelectorAll(".ssp-dock-chip:not(.on)").forEach((b) => b.addEventListener("click", () => {
+		b.setAttribute("aria-busy", "true");  // at once: the tap was taken
+		frappe.call({ method: "coptic_sunday_school.accounts.set_profile", args: { name: b.dataset.profile }, type: "POST",
+			callback: (r) => location.replace(r.message.home), error: () => b.removeAttribute("aria-busy") });
+	}));
+</script>
+{% endif %}

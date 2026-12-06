@@ -1,0 +1,541 @@
+/* The app's easy screens (public/js/ss_ui.js): photo cards, rows, chips, bottom sheets, a sticky save bar.
+   Mobile first: everything is sized for a thumb at 375px and grows on wider screens. Colors come from Frappe's
+   theme variables, so the dark desk works too. Logical properties (inline-start/end) keep Arabic RTL right. */
+
+/* ---- bottom sheet: a Frappe dialog that slides up from the bottom on phones ---- */
+@media (max-width: 767px) {
+	.modal.ss-sheet { padding: 0 !important; }
+	.modal.ss-sheet .modal-dialog {
+		position: fixed; inset-inline: 0; bottom: 0; margin: 0; max-width: none; width: 100%;
+		transform: translateY(100%); transition: transform .22s ease-out;
+	}
+	.modal.ss-sheet.show .modal-dialog { transform: none; }
+	.modal.ss-sheet .modal-content {
+		border-radius: 18px 18px 0 0; max-height: 92vh; display: flex; flex-direction: column;
+		padding-bottom: env(safe-area-inset-bottom);
+	}
+	.modal.ss-sheet .modal-body { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+	.modal.ss-sheet .modal-header::before {
+		content: ""; position: absolute; top: 6px; inset-inline-start: calc(50% - 20px); width: 40px; height: 4px;
+		border-radius: 2px; background: var(--gray-400, #ccc);
+	}
+	.modal.ss-sheet .modal-footer { flex-wrap: nowrap; }
+	.modal.ss-sheet .modal-footer .custom-actions:empty { display: none; }
+	.modal.ss-sheet .modal-footer .standard-actions { display: flex; gap: 8px; width: 100%; margin: 0; }
+	.modal.ss-sheet .modal-footer .standard-actions > :not(.hide):not([style*="none"]) { flex: 1; min-height: 44px; justify-content: center; }
+}
+.modal.ss-sheet .modal-header { position: relative; }
+.modal.ss-sheet .form-control, .modal.ss-sheet select { min-height: 40px; font-size: 16px; } /* 16px: no iOS zoom */
+.modal.ss-sheet textarea.form-control { height: 88px; min-height: 88px; }
+
+/* ---- chips: a row of tappable choices (md-filter-chip, themed in ss_theme.css) ---- */
+.ss-chips-label { font-size: var(--text-sm, 13px); color: var(--text-muted); margin-bottom: 6px; }
+.ss-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+
+/* ---- photo cards (tap to select) ---- */
+.ss-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+@media (min-width: 768px) { .ss-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; } }
+.ss-card {
+	position: relative; border: 1.5px solid var(--border-color); border-radius: 14px; padding: 12px 6px 10px;
+	text-align: center; cursor: pointer; user-select: none; background: var(--card-bg, var(--fg-color));
+	-webkit-tap-highlight-color: transparent; transition: border-color .12s, background .12s;
+	touch-action: manipulation;  /* quick taps count: no double-tap zoom wait */
+	-webkit-touch-callout: none; -webkit-user-select: none;  /* a hold is ours, not iOS's callout */
+}
+.ss-card.on { border-color: var(--green-500); background: var(--green-50, var(--bg-green)); }
+.ss-card.on::after {
+	content: "✓"; position: absolute; top: 6px; inset-inline-end: 6px; width: 22px; height: 22px; border-radius: 50%;
+	background: var(--green-500); color: #fff; font-size: 13px; line-height: 22px; font-weight: 700;
+}
+.ss-grid.locked .ss-card { cursor: default; opacity: .85; }
+.ss-card .ss-avatar { margin: 0 auto 6px; }
+.ss-card .ss-card-name { font-weight: 600; font-size: 13px; line-height: 1.3; min-height: 2.6em; word-break: break-word; }
+.ss-card .ss-card-name a { color: inherit; }
+.ss-card .ss-card-sub { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+.ss-badge {
+	display: inline-block; min-width: 22px; padding: 1px 7px; border-radius: 11px; font-size: 11px; font-weight: 600;
+	background: var(--bg-gray, var(--gray-100)); color: var(--text-color);
+}
+.ss-badge.blue { background: var(--bg-blue); color: var(--text-on-blue); }
+.ss-badge.green { background: var(--bg-green); color: var(--text-on-green); }
+.ss-badge.orange { background: var(--bg-orange); color: var(--text-on-orange); }
+.ss-badge.red { background: var(--bg-red); color: var(--text-on-red); }
+
+/* ---- avatars ---- */
+.ss-avatar { border-radius: 50%; object-fit: cover; display: block; flex: none; }
+.ss-avatar.ss-initials {
+	display: flex; align-items: center; justify-content: center; font-weight: 600;
+	background: var(--bg-blue); color: var(--text-on-blue);
+}
+
+/* ---- rows: a list of tappable lines ---- */
+.ss-rows { border: 1px solid var(--border-color); border-radius: 14px; overflow: hidden; background: var(--card-bg, var(--fg-color)); }
+.ss-row {
+	display: flex; align-items: center; gap: 12px; padding: 10px 12px; min-height: 58px; cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+.ss-row + .ss-row { border-top: 1px solid var(--border-color); }
+.ss-row:active { background: var(--subtle-fg, var(--gray-100)); }
+.ss-row.static { cursor: default; }
+.ss-row .ss-row-main { flex: 1; min-width: 0; }
+.ss-row .ss-row-title { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.ss-row .ss-row-sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+.ss-row .ss-row-end { text-align: end; flex: none; }
+.ss-row .ss-handle { color: var(--text-muted); cursor: grab; padding: 6px 2px; touch-action: none; }
+
+/* ---- sticky save / action bar at the bottom of the screen ---- */
+.ss-bar {
+	position: sticky; bottom: 0; z-index: 5; display: flex; gap: 6px; align-items: center; flex-wrap: nowrap;
+	margin: 12px calc(-1 * var(--ss-gutter, 12px)) 0; padding: 10px var(--ss-gutter, 12px) calc(10px + env(safe-area-inset-bottom));
+	background: var(--card-bg, var(--fg-color)); border-top: 1px solid var(--border-color);
+	box-shadow: 0 -4px 12px rgba(0, 0, 0, .06);
+}
+.ss-bar .ss-bar-text {
+	margin-inline-end: auto; font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.ss-bar .ss-dirty { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--orange-500); margin-inline-start: 6px; }
+.ss-bar .btn { min-height: 40px; padding-inline: 12px; white-space: nowrap; flex: none; }
+.ss-bar:empty, .ss-bar.hidden { display: none; }
+/* above the phone tab bar (ss_shell.js), not under it */
+body.ss-has-tabbar .ss-bar { bottom: calc(64px + env(safe-area-inset-bottom)); padding-bottom: 10px; }
+
+/* ---- the hub page ---- */
+.ss-hub { --ss-gutter: 12px; padding: 0 var(--ss-gutter) 96px; max-width: 980px; margin: 0 auto; }
+@media (min-width: 768px) { .ss-hub { --ss-gutter: 20px; } }
+.ss-head {
+	display: flex; align-items: center; gap: 10px; padding: 12px; margin: 8px 0 10px; border-radius: 14px;
+	border: 1px solid var(--border-color); background: var(--card-bg, var(--fg-color)); cursor: pointer;
+}
+.ss-head .ss-head-title { font-size: 17px; font-weight: 700; }
+.ss-head .ss-head-sub { font-size: 12px; color: var(--text-muted); }
+.ss-section-title { font-weight: 700; margin: 18px 2px 8px; display: flex; align-items: center; gap: 8px; }
+.ss-section-title .btn { margin-inline-start: auto; }
+.ss-toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.ss-toolbar .ss-search { flex: 1 1 180px; min-height: 40px; font-size: 16px; }
+.ss-note { font-size: 13px; color: var(--text-muted); margin: 6px 2px 10px; }
+.ss-note.warn { color: var(--text-on-orange, var(--orange-600)); }
+.ss-empty { text-align: center; color: var(--text-muted); padding: 28px 12px; }
+.ss-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.ss-pills .indicator-pill { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; flex: none; }
+.ss-pills .indicator-pill::before { margin: 0; flex: none; }
+.ss-phones { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.ss-phones a { min-height: 38px; display: inline-flex; align-items: center; gap: 6px; }
+.ss-history { font-size: 13px; }
+.ss-history > div { padding: 6px 0; border-top: 1px solid var(--border-color); }
+.ss-plus { color: var(--green-600, var(--green-500)); font-weight: 700; }
+.ss-minus { color: var(--red-500); font-weight: 700; }
+
+/* ---- the Structure page: a service's meeting days, one row each ---- */
+.ss-day { display: flex; gap: 6px; align-items: center; margin-bottom: 8px; }
+.ss-day > .form-control { flex: 1 1 0; min-width: 0; padding-inline: 6px; }
+.ss-day > select.form-control { flex-grow: 1.3; }
+.ss-day > .btn { flex: none; min-height: 40px; }
+
+/* ---- a person's four names, side by side in one row (ss_people.js) ---- */
+.ss-name-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 8px; }
+.ss-name-row .control-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12px; }
+.ss-name-row .form-control { padding-inline: 6px; }
+.form-section[data-fieldname="sb_name"] .section-body { flex-wrap: nowrap; }
+.form-section[data-fieldname="sb_name"] .form-column { flex: 1 1 0; max-width: 25%; min-width: 0; padding-inline: 4px; }
+
+/* ---- the Contact tab as ERPNext's Address & Contact: two cards (ss_people.js) ---- */
+.ss-contact-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 24px 16px; }
+@media (max-width: 575px) { .ss-contact-cards { grid-template-columns: 1fr; } }
+@media (min-width: 1200px) { .ss-contact-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }  /* Address, Contact, Other information */
+.ss-contact-cards.in-sheet { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); padding: 8px 0; gap: 12px; border-bottom: 0; }
+.ss-cc-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 20px 8px; text-align: center; }
+.ss-cc-none { font-weight: 500; }
+.ss-cc-icon { width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+	background: var(--control-bg, var(--gray-100)); color: var(--text-muted); flex: none; }
+.ss-cc-icon.sm { width: 30px; height: 30px; }
+.ss-cc-card { border: 1px solid var(--border-color); border-radius: var(--border-radius-md, 8px); padding: 12px 14px;
+	display: flex; flex-direction: column; gap: 4px; overflow-wrap: anywhere; }
+.ss-cc-head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.ss-cc-head .btn { margin-inline-start: auto; }
+.ss-contact-cards { border-bottom: 1px solid var(--border-color); }
+
+/* ---- the Student's Activity and Stats fields, drawn as Frappe's dashboard drew them (ss_ui.js) ---- */
+.frappe-control[data-fieldname="stats_html"] .ss-stat { margin-bottom: 6px; }
+.frappe-control[data-fieldname="activity_html"] .ss-heatmap-scroll { overflow-x: auto; }
+/* Stats and the links below it: two sections, each with its own space and divider */
+.frappe-control[data-fieldname="stats_html"], .frappe-control[data-fieldname="competitions_html"] { margin-bottom: 16px; }
+.form-dashboard.ss-links-section { padding: 16px 0 8px; border-bottom: 1px solid var(--border-color); }
+/* Stats and the links: two sections, the cards clear of the divider */
+.frappe-control[data-fieldname="stats_html"], .frappe-control[data-fieldname="competitions_html"] { margin-bottom: 16px; }
+/* Frappe's links inside their field: the field's section already gives the padding and the divider */
+.frappe-control[data-fieldname="links_html"] .form-dashboard-section { padding-inline: 0; border-bottom: 0; }
+.frappe-control[data-fieldname="links_html"] .form-dashboard-section .section-body { padding-inline: 0; }
+.ss-cc-sub { font-size: 12px; padding-inline-start: 8px; }
+
+/* ---- a student's church, service and class under his name, read only, with Edit (sunday_school_student.js) ---- */
+.ss-places { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 0 16px; align-items: end; }
+.ss-place .control-label { margin-bottom: 6px; }
+.ss-place-value { min-height: var(--input-height, 32px); padding: 6px 8px; border-radius: var(--border-radius, 6px); overflow-wrap: anywhere; }
+.ss-places-edit { margin-bottom: 2px; min-height: var(--input-height, 32px); }
+@media (max-width: 575px) {
+	.ss-places { grid-template-columns: 1fr; gap: 10px; }
+	.ss-places-edit { justify-self: start; }
+}
+
+/* ---- the Follow-up tab: WhatsApp, call and ⋮ on each row, and the note row under it (my_class.js) ---- */
+.ss-fu-actions { display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 4px; }
+.ss-fu-note { padding: 10px 14px 12px; background: var(--subtle-fg, var(--gray-100)); border-top: 1px solid var(--border-color); }
+.ss-fu-note + .ss-row { border-top: 1px solid var(--border-color); }
+.ss-fu-note textarea { margin: 8px 0; }
+.ss-fu-buttons { display: flex; gap: 8px; justify-content: flex-end; margin-top: 8px; }
+
+/* Activity: a square per meeting day, grouped by month */
+.ss-act-days { display: flex; gap: 14px; align-items: flex-start; padding: 8px 0; }
+.ss-month-name { font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+.ss-month-days { display: flex; gap: 3px; }
+.ss-act-day { width: 14px; height: 14px; border-radius: 3px; background: var(--ss-surface-3, #e9ecef); display: inline-block; }
+.ss-act-day.yes { background: var(--ss-primary, #30a46c); }
+.ss-act-day.no { background: var(--ss-error-container, #f2a6a6); }
+
+/* a photo opened large (ss_ui.js), above sheets and dialogs */
+img.ss-avatar { cursor: zoom-in; }
+.ss-lightbox { position: fixed; inset: 0; z-index: 3000; background: rgba(0, 0, 0, .85); display: flex; align-items: center; justify-content: center; padding: 16px; cursor: zoom-out; }
+.ss-lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; }
+
+/* a person's sheet (ss_people.js): his stats under his places, his Connections as folding lists (2026-11-02) */
+.ss-stat-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 2px; }
+.ss-stat-chip { font-size: 13px; padding: 4px 12px; border-radius: 14px; background: var(--ss-surface-high, var(--control-bg));
+	color: var(--text-color); text-decoration: none; }
+a.ss-stat-chip:hover { text-decoration: none; filter: brightness(0.96); }
+.ss-stat-chip.blue { background: var(--bg-blue); color: var(--text-on-blue); }
+.ss-stat-chip.green { background: var(--bg-green); color: var(--text-on-green); }
+.ss-stat-chip.orange { background: var(--bg-orange); color: var(--text-on-orange); }
+.ss-sheet-comp .ss-competitions { justify-content: flex-start !important; margin-bottom: 8px; }
+.ss-sheet-activity { margin-bottom: 14px; min-width: 0; max-width: 100%; }
+.ss-sheet-activity .ss-heatmap-scroll { overflow-x: auto; max-width: 100%; }
+.ss-conn { border-bottom: 1px solid var(--border-color); padding: 8px 2px; }
+.ss-conn > summary { cursor: pointer; display: flex; align-items: center; gap: 8px; }
+.ss-conn > .ss-rows { margin-top: 6px; }
+
+/* the language choice on a user's first sign-in (ss_ui.js choose_language) */
+.ss-langs { display: grid; gap: 12px; padding: 8px 0; }
+.ss-lang { border: 2px solid var(--ss-outline-variant, #d0d5d0); border-radius: 16px; background: transparent; padding: 18px;
+	font-size: 18px; font-weight: 600; cursor: pointer; }
+.ss-lang.on { border-color: var(--ss-primary, #27885a); background: var(--ss-primary-container, #e6f5ec); color: var(--ss-on-primary-container, #13472f); }
+
+/* The desk as an app (ss_shell.js): a bottom bar with the three pages and Me, as on a phone; the sidebar is off */
+.ss-tabbar { position: fixed; inset-inline: 0; bottom: 0; z-index: 1020; display: flex; justify-content: space-around;
+	padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: var(--bg-color, #fff);
+	backdrop-filter: saturate(180%) blur(18px); -webkit-backdrop-filter: saturate(180%) blur(18px);
+	border-top: 1px solid var(--border-color, rgba(0,0,0,.08)); }
+@supports (background: color-mix(in srgb, red, blue)) { .ss-tabbar { background: color-mix(in srgb, var(--bg-color, #fff) 86%, transparent); } }
+html.ss-lite .ss-tabbar { background: var(--bg-color, #fff); }
+.ss-tabbar-item { flex: 1 1 0; min-width: 0; max-width: 140px; display: flex; flex-direction: column; align-items: center;
+	justify-content: flex-start; gap: 3px; color: var(--text-muted, #6b6f76); font-size: 11px; font-weight: 500;
+	text-decoration: none !important; padding: 2px 2px; }
+.ss-tabbar-item span { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; }
+/* the open tab: its icon on a light green pill, as on a phone's own tab bars */
+.ss-tabbar-item svg { width: 24px; height: 24px; box-sizing: content-box; padding: 3px 18px; border-radius: 16px;
+	transition: background-color .2s; }
+.ss-tabbar-item.active { color: var(--ss-primary, #27885a); font-weight: 600; }
+.ss-tabbar-item.active svg { stroke-width: 2.3; background: var(--ss-primary-container, #dcf1e3); }
+/* the pill under the open tab's icon, gliding from tab to tab (ss_shell.js move_pill); the icons' own pill then off */
+.ss-tabbar-pill { position: absolute; top: 0; left: 0; width: 0; height: 0; border-radius: 16px; pointer-events: none; opacity: 0;
+	background: var(--ss-primary-container, #dcf1e3); transition: transform .34s cubic-bezier(.3, 1.3, .5, 1), opacity .2s; will-change: transform; }
+.ss-tabbar-pill.on { opacity: 1; }
+.ss-tabbar-item { position: relative; z-index: 1; }
+.ss-tabbar:has(.ss-tabbar-pill.on) .ss-tabbar-item.active svg { background: transparent; }
+/* a tab a link opened (not the finger): its icon pops, so the user sees they are now there */
+.ss-tabbar-item.ss-arrive svg { animation: ss-arrive .5s cubic-bezier(.3, 1.4, .5, 1) .12s; }
+@keyframes ss-arrive { 0% { transform: scale(1); } 40% { transform: scale(1.22) translateY(-2px); } 100% { transform: scale(1); } }
+/* a page tab a widget or link went to (my_class.js show_tab): it pops twice in a green ring (2026-11-16: once, softly, was
+   missed), and the tab's content arrives framed in green, then settles */
+md-primary-tab.ss-tab-arrive { animation: ss-tab-arrive 1.6s ease-out .1s; border-radius: 14px; position: relative; z-index: 1; }
+@keyframes ss-tab-arrive {
+	0%, 100% { background: transparent; box-shadow: 0 0 0 0 transparent; transform: scale(1); }
+	15%, 50% { background: var(--ss-primary-container, #b8f0c8); box-shadow: 0 0 0 3px var(--ss-primary, #1b6b3a); transform: scale(1.18); }
+	32% { background: var(--ss-primary-container, #b8f0c8); box-shadow: 0 0 0 3px var(--ss-primary, #1b6b3a); transform: scale(1.04); }
+	75% { background: var(--ss-primary-container, #b8f0c8); box-shadow: 0 0 0 1px transparent; transform: scale(1); }
+}
+.ss-pane-arrive { position: relative; }  /* (its own animation is the slide in: the frame is drawn over it) */
+.ss-pane-arrive::after { content: ""; position: absolute; inset: 0; border-radius: 16px; pointer-events: none; z-index: 2; animation: ss-pane-arrive 1.6s ease-out forwards; }
+@keyframes ss-pane-arrive {
+	0%, 40% { box-shadow: inset 0 0 0 3px var(--ss-primary, #1b6b3a), 0 0 0 6px rgba(27, 107, 58, .18); }
+	100% { box-shadow: inset 0 0 0 3px transparent, 0 0 0 6px transparent; }
+}
+/* the student a follow-up widget opened the tab on (my_class.js point_at_student) */
+.ss-row.ss-row-arrive { animation: ss-row-arrive 2.4s ease-out; }
+@keyframes ss-row-arrive {
+	0%, 55% { background: var(--ss-primary-container, #b8f0c8); box-shadow: inset 0 0 0 2px var(--ss-primary, #1b6b3a); }
+	100% { background: transparent; box-shadow: inset 0 0 0 2px transparent; }
+}
+@media (prefers-reduced-motion: reduce) { .ss-tabbar-pill { transition: opacity .2s; } .ss-tabbar-item.ss-arrive svg, md-primary-tab.ss-tab-arrive, .ss-pane-arrive::after, .ss-row.ss-row-arrive { animation: none; } }
+body.ss-has-tabbar { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+body.ss-has-tabbar .sidebar-toggle-btn { display: none !important; }
+body.ss-has-tabbar .navbar-modal-search-mobile { display: none !important; }  /* the desk's search: not in the app */
+body.ss-has-tabbar .ss-fab { bottom: calc(80px + env(safe-area-inset-bottom)) !important; }
+@media print { .ss-tabbar { display: none !important; } }
+/* the bell on every page's head (ss_shell.js): a round button, the number of unread notifications on a red dot.
+   In the app its place is the head's far left (the app's own capsule is at the far right); on the site, its start */
+.page-head .page-head-content { position: relative; }
+.ss-bell { position: relative; flex: none; width: 40px; height: 40px; border: none; border-radius: 50%; padding: 0; margin-inline-end: 6px;
+	display: inline-grid; place-items: center; background: transparent; color: var(--ss-on-variant, #555); cursor: pointer;
+	-webkit-tap-highlight-color: transparent; transition: background-color .15s, transform .12s; }
+.ss-bell:active { background: var(--ss-secondary-container, #e6efe8); transform: scale(.94); }
+.ss-bell-n { position: absolute; top: 3px; inset-inline-end: 2px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px;
+	background: #d93025; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center;
+	box-shadow: 0 0 0 2px var(--ss-surface, #fff); display: none; }
+html.ss-in-app .page-head .ss-bell { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); margin: 0; }
+html.ss-in-app .page-head .ss-bell:active { transform: translateY(-50%) scale(.94); }
+/* the back arrow on every page entered (ss_shell.js place_back): the head's start on the site; in the app its far left,
+   with the bell beside it (the capsule keeps the far right) */
+.ss-page-back { flex: none; width: 40px; height: 40px; border: none; border-radius: 50%; padding: 0; margin-inline-end: 4px;
+	display: inline-grid; place-items: center; background: var(--ss-surface-2, #f1f4f1); color: var(--ss-on-surface, #1b1b1b); cursor: pointer;
+	-webkit-tap-highlight-color: transparent; transition: background-color .15s, transform .12s; }
+.ss-page-back:active { background: var(--ss-secondary-container, #e6efe8); transform: scale(.94); }
+[dir="rtl"] .ss-page-back svg { transform: scaleX(-1); }
+html.ss-in-app .page-head .ss-page-back { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); margin: 0; z-index: 1; }
+html.ss-in-app .page-head .ss-page-back:active { transform: translateY(-50%) scale(.94); }
+html.ss-in-app .page-head .ss-with-back .ss-bell { left: 54px; }
+.ss-note-row { cursor: pointer; }
+.ss-note-row.unread .ss-row-title { font-weight: 700; }
+.ss-note-row.unread .ss-row-main { position: relative; padding-inline-start: 14px; }
+.ss-note-row.unread .ss-row-main::before { content: ""; position: absolute; inset-inline-start: 0; top: 7px; width: 8px; height: 8px;
+	border-radius: 50%; background: var(--ss-primary, #27885a); }
+
+/* Me */
+.ss-me-card { display: flex; align-items: center; gap: 16px; margin: 8px 0 16px; }
+.ss-me-name { font-size: 20px; font-weight: 600; }
+.ss-me-langs { grid-template-columns: 1fr 1fr; }
+.ss-me-langs .ss-lang { padding: 12px; }
+.ss-me-out { margin: 28px 0 12px; text-align: center; }
+.ss-chevron { font-size: 22px; line-height: 1; color: var(--text-muted, #8a8f96); display: inline-block; }
+[dir="rtl"] .ss-chevron, html[lang^="ar"] .ss-chevron { transform: scaleX(-1); }
+
+/* ss.confirm: the action and Cancel, full width, as a phone's own question sheet */
+.ss-confirm { padding-bottom: 6px; }
+.ss-merge-who { border: 1px solid var(--ss-outline, var(--border-color)); border-radius: 16px; overflow: hidden; margin: 0 0 16px; }
+.ss-confirm .btn { border-radius: 14px; font-weight: 600; min-height: 50px; margin: 0 0 10px; }
+.ss-confirm .ss-confirm-yes { background: var(--ss-primary, #27885a); color: var(--ss-on-primary, #fff); border: 0; }
+.ss-confirm .ss-confirm-yes.danger { background: var(--ss-error, #ba1a1a); color: var(--ss-on-error, #fff); }
+
+/* Points (my_class.js build_points): a card's count in its corner, − to take one back; a hold's amount sheet */
+.ss-grid.ss-pts .ss-card.on::after { content: attr(data-count); width: auto; min-width: 26px; padding: 0 7px; border-radius: 13px; height: 24px;
+	line-height: 24px; font-size: 13px; direction: ltr; inset-inline: auto; right: 6px; }
+.ss-grid.ss-pts .ss-card[data-neg] { border-color: var(--ss-error, #ba1a1a); background: rgba(186, 26, 26, .08); }
+.ss-grid.ss-pts .ss-card[data-neg]::after { background: var(--ss-error, #ba1a1a); }
+.ss-pt-dec { position: absolute; top: 6px; left: 6px;  /* the count is on the right (above) */ width: 26px; height: 26px; border-radius: 50%; display: grid;
+	place-items: center; font-size: 18px; font-weight: 700; line-height: 1; background: var(--fg-color, #fff);
+	border: 1px solid var(--border-color, #d0d5d0); color: var(--text-color, #222); cursor: pointer; }
+.ss-stepper { display: flex; align-items: center; justify-content: center; gap: 24px; margin: 8px 0 18px; }
+.ss-step { width: 56px; height: 56px; border-radius: 50%; border: 1.5px solid var(--border-color, #d0d5d0); background: transparent;
+	font-size: 28px; font-weight: 600; line-height: 1; cursor: pointer; }
+.ss-step:active { transform: scale(.94); }
+.ss-step-n { min-width: 90px; text-align: center; font-size: 40px; font-weight: 700; color: var(--ss-primary, #27885a); direction: ltr; }
+.ss-step-n.neg { color: var(--ss-error, #ba1a1a); }
+.ss-step-quick { justify-content: center; }
+/* numbers with a sign read left to right in Arabic too: −  +6  +, and "+5" on a chip (not "5+") */
+.ss-stepper { direction: ltr; }
+.ss-chip.plus, .ss-chip.minus { direction: ltr; }
+
+/* a phone has no pointer resting over a tab: its hover shade stayed on tabs the finger had passed (2026-11-05) */
+@media (hover: none) {
+	md-tabs.ss-tabs md-primary-tab { --md-primary-tab-hover-state-layer-opacity: 0; --md-ripple-hover-opacity: 0; }
+}
+
+/* ---- the announcement composer (my_class.js announce_sheet): a bottom sheet as the app's others are (the student's +,
+   asked for on 2026-11-05): it slides up over the page, dimmed behind it, with its handle, and pulls down to close
+   (ss_ui.js). It fits what the keyboard leaves of the screen (my_class.js, from the visual viewport, which an iPhone
+   moves under fixed things while typing): its head stays at the top, the tools just over the keyboard, and the message
+   scrolls inside itself. ---- */
+html.ss-composing, html.ss-composing body { overflow: hidden; }
+.ss-compose-backdrop { position: fixed; inset: 0; z-index: 1049; background: rgba(0, 0, 0, .4); opacity: 0; transition: opacity .22s ease-out; }
+.ss-compose-backdrop.on { opacity: 1; }
+.ss-compose { position: fixed; inset-inline: 0; top: 8vh; z-index: 1050; box-sizing: border-box; height: 92vh;
+	display: flex; flex-direction: column; overflow: hidden; border-radius: 18px 18px 0 0;
+	box-shadow: 0 -4px 24px rgba(0, 0, 0, .18); transform: translateY(100vh); transition: transform .22s ease-out;
+	background: var(--ss-surface-1, var(--card-bg, #fff)); color: var(--ss-on-surface, var(--text-color));
+	padding-bottom: var(--ss-app-bottom, 0px); }
+.ss-compose.on { transform: none; }
+.ss-compose::before { content: ""; position: absolute; top: 6px; inset-inline-start: calc(50% - 20px); width: 40px; height: 4px;
+	border-radius: 2px; background: var(--gray-400, #ccc); z-index: 3; }
+html.ss-typing .ss-compose { padding-bottom: 0; }
+.ss-compose > * { flex: none; }
+.ss-compose .ss-compose-pick { max-height: 45%; overflow-y: auto; overscroll-behavior: contain; }
+@media (min-width: 768px) { .ss-compose { max-width: 640px; margin-inline: auto; } }
+.ss-compose-top { position: relative; z-index: 2; background: inherit; padding-top: 12px;
+	border-bottom: 1px solid var(--ss-outline-variant, rgba(0, 0, 0, .08)); }
+.ss-compose-top h3 { height: 48px; line-height: 48px; margin: 0; padding: 0 104px; font-size: 17px; font-weight: 700; text-align: center;
+	white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ss-compose-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 12px 10px; }
+.ss-compose-x { height: 38px; padding: 0 14px; border: 0; border-radius: 19px; background: transparent; color: inherit; font-size: 15px; }
+.ss-compose-x:active { background: var(--ss-surface-3, rgba(0, 0, 0, .06)); }
+.ss-compose-send { min-width: 88px; height: 38px; padding: 0 20px; border: 0; border-radius: 19px; font-weight: 700; font-size: 15px;
+	background: var(--ss-primary, #1e6b4b); color: var(--ss-on-primary, #fff); }
+.ss-compose-send:disabled { opacity: .35; }
+.ss-compose-to { display: flex; align-items: center; gap: 8px; width: 100%; padding: 12px 16px; border: 0; background: transparent;
+	color: inherit; font-size: 15px; text-align: start; border-bottom: 1px solid var(--ss-outline-variant, rgba(0, 0, 0, .08)); }
+.ss-compose-to b { color: var(--ss-on-variant, var(--text-muted)); font-weight: 600; }
+.ss-compose-to span { flex: 1; min-width: 0; font-weight: 600; }
+.ss-compose-to svg { transition: transform .2s; opacity: .6; flex: none; }
+.ss-compose-to.open svg { transform: rotate(180deg); }
+.ss-compose-pick { padding: 4px 12px 12px; border-bottom: 1px solid var(--ss-outline-variant, rgba(0, 0, 0, .08)); }
+.ss-compose-pick[hidden] { display: none; }
+.ss-compose-pick .ss-chips-label { margin-top: 8px; }
+.ss-compose input.ss-compose-title, .ss-compose textarea {
+	display: block; width: 100%; border: 0; outline: 0; background: transparent; color: inherit; padding: 14px 16px; font-size: 17px;
+	-webkit-user-select: text; user-select: text; }
+.ss-compose input.ss-compose-title { font-weight: 700; font-size: 19px; border-bottom: 1px solid var(--ss-outline-variant, rgba(0, 0, 0, .06)); }
+.ss-compose textarea { flex: 1 1 auto !important; min-height: 72px; resize: none; line-height: 1.6; overflow-y: auto; overscroll-behavior: contain; }
+.ss-compose-hint { padding: 0 16px 6px; font-size: 13px; color: var(--ss-error, #b3261e); }
+.ss-compose-hint:empty { display: none; }
+.ss-compose-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 12px;
+	border-top: 1px solid var(--ss-outline-variant, rgba(0, 0, 0, .08)); }
+.ss-compose-tool { display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; border: 0; border-radius: 19px;
+	background: var(--ss-surface-3, rgba(0, 0, 0, .05)); color: var(--ss-primary, #1e6b4b); font-size: 14px; font-weight: 600; max-width: 100%; }
+.ss-compose-tool span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ss-compose-tool.on { background: var(--ss-primary-container, rgba(30, 107, 75, .14)); }
+.ss-compose-tools .ss-compose-draft { margin-inline-start: auto; color: var(--ss-on-variant, var(--text-muted)); background: transparent; }
+.ss-compose-when { padding: 4px 16px 12px; }
+.ss-compose-when[hidden] { display: none; }
+.ss-compose-when .ss-when-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.ss-compose-when label { flex: 0 0 72px; margin: 0; font-size: 14px; font-weight: 600; color: var(--ss-on-variant, var(--text-muted)); }
+.ss-compose-when select { flex: 1; min-width: 0; height: 40px; font-size: 16px; border: 1px solid var(--ss-outline-variant, #ccc);
+	border-radius: 10px; padding: 0 8px; background: transparent; color: inherit; }
+.ss-compose-when select.ss-time { flex: 0 0 104px; }
+.ss-compose-when select.ss-time[hidden] { display: none; }
+
+/* a button whose call is under way (ss.call's btn): its label hidden behind a spinner, not pressable */
+.ss-busy { position: relative; pointer-events: none; color: transparent !important; }
+.ss-busy > * { visibility: hidden; }
+.ss-busy::after { content: ""; position: absolute; inset: 0; margin: auto; width: 20px; height: 20px; border-radius: 50%;
+	border: 2.5px solid currentColor; border-color: #fff #fff transparent transparent; animation: ss-spin .7s linear infinite; }
+.btn-default.ss-busy::after, .btn-secondary.ss-busy::after { border-color: var(--ss-primary, #27885a) var(--ss-primary, #27885a) transparent transparent; }
+@keyframes ss-spin { to { transform: rotate(360deg); } }
+
+/* the profiles of a login that has several (ss.profile_dock): its own colour, above the class header */
+.ss-dock { display: flex; gap: 8px; overflow-x: auto; padding: 8px; margin: 0 0 12px; border-radius: 20px; background: #ece6f6;
+	scrollbar-width: none; }
+.ss-dock::-webkit-scrollbar { display: none; }
+.ss-dock-chip { display: inline-flex; align-items: center; gap: 8px; flex: none; border: 0; background: #fff; color: #31275a;
+	border-radius: 999px; padding: 4px 14px 4px 4px; font: inherit; font-weight: 600; cursor: pointer; transition: transform .12s;
+	-webkit-tap-highlight-color: transparent; }
+[dir="rtl"] .ss-dock-chip { padding: 4px 4px 4px 14px; }
+.ss-dock-chip small { font-weight: 500; opacity: .7; }
+.ss-dock-chip.on { background: #5b4a9e; color: #fff; cursor: default; }
+.ss-dock-chip:active { transform: scale(.97); }
+.ss-dock-chip.ss-busy-soft { opacity: .55; pointer-events: none; }
+:root[data-theme="dark"] .ss-dock { background: #2b2540; }
+:root[data-theme="dark"] .ss-dock-chip { background: #3a3254; color: #e8defc; }
+:root[data-theme="dark"] .ss-dock-chip.on { background: #cbbdf5; color: #2b2540; }
+
+/* the hand fan of amounts round a held student card (My class > Points): numbers on arcs, + above and − below */
+.ss-fan-wrap { position: fixed; inset: 0; z-index: 1100; background: rgba(0,0,0,.28); pointer-events: none; touch-action: none; user-select: none; -webkit-user-select: none; }
+.ss-fan { position: fixed; animation: ss-fan-in .14s ease-out; direction: ltr; }
+.ss-fan-hub { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%;
+	display: grid; place-items: center; font-weight: 800; font-size: 20px; background: var(--card-bg, var(--fg-color)); box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.ss-fan-hub.plus { color: var(--green-600, #27885a); } .ss-fan-hub.minus { color: var(--ss-error, #ba1a1a); }
+.ss-fan-n { pointer-events: auto; position: absolute; width: 40px; height: 40px; border-radius: 50%; border: 0; padding: 0; font-weight: 700; font-size: 14px;
+	box-shadow: 0 2px 8px rgba(0,0,0,.25); transition: transform .08s; }
+.ss-fan-n.plus { background: #e6f5ec; color: #27885a; }
+.ss-fan-n.minus { background: #fde7e7; color: #ba1a1a; }
+.ss-fan-n.sel { outline: 2px solid currentColor; }
+.ss-fan-n.hot { transform: scale(1.35); z-index: 2; }
+.ss-fan-n.plus.hot { background: #27885a; color: #fff; } .ss-fan-n.minus.hot { background: #ba1a1a; color: #fff; }
+@keyframes ss-fan-in { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: none; } }
+.heatmap-message { margin: 2px 0 6px; }  /* the caption sits above its squares (2026-11-11) */
+
+/* a number in the person sheet: the number at the start of the row (tap to copy), its call and WhatsApp icons at the end, as tall as the icons; start and end follow the app's language (2026-11-11) */
+.ss-phones { display: flex; flex-direction: column; gap: 8px; }
+.ss-phone { background: var(--ss-soft, #e6f5ec); border-radius: 18px; padding: 8px 12px; }
+.ss-phone-label { font-size: 12px; color: var(--text-muted); overflow-wrap: anywhere; }
+.ss-phone-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.ss-phone-num { border: 0; background: transparent; padding: 0; font: inherit; font-weight: 700; font-size: 24px; line-height: 42px; color: inherit;
+	touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.ss-phone-num:active { opacity: .6; }
+.ss-phone-btns { display: flex; gap: 10px; }
+.ss-phone .ss-contact { width: 42px; height: 42px; border-radius: 50%; border: 0; display: grid; place-items: center; background: #fff; touch-action: manipulation; }
+.ss-phone .ss-contact.call { color: #27885a; }
+.ss-phone .ss-contact.wa { color: #25a244; }
+.ss-phone .ss-contact:active { transform: scale(.92); }
+
+/* the open excuse over the Lesson leaders table, and what the next leader prepared */
+.ss-excuse-note { background: #fde7e7; color: #7a1313; border-radius: 14px; padding: 10px 14px; margin: 0 0 10px; font-size: 14px; }
+html[data-theme="dark"] .ss-excuse-note { background: #3a1f1f; color: #f2b8b8; }
+.ss-row-btns { display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
+.ss-prep-box + .ss-row, .ss-row + .ss-fu-list + .ss-row { border-top: 1px solid var(--border-color); }
+.ss-prep-box { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 16px 12px; }
+.ss-prep-done { background: #dff3e6; color: #14693a; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; }
+html[data-theme="dark"] .ss-prep-done { background: #1d3a29; color: #9fe0b5; }
+
+/* Class / Service settings (features.py) */
+.ss-settings { padding-bottom: 24px; }
+.ss-presets { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 4px 0 8px; font-size: 14px; color: var(--text-muted); }
+.ss-feature { background: var(--card-bg, var(--fg-color)); border: 1px solid var(--border-color); border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; }
+.ss-feature:not(.on) .ss-feature-title { color: var(--text-muted); }
+.ss-feature.locked { opacity: .55; }
+.ss-feature-head { display: flex; align-items: center; gap: 12px; }
+.ss-feature-main { flex: 1; min-width: 0; }
+.ss-feature-title { font-weight: 600; font-size: 15px; }
+.ss-feature-hint, .ss-opt small { display: block; font-size: 12px; color: var(--text-muted); margin-top: 2px; font-weight: 400; }
+.ss-feature-opts { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); display: flex; flex-direction: column; gap: 12px; }
+.ss-opt-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ss-opt-label { font-size: 14px; margin-bottom: 6px; }
+.ss-segs { display: flex; flex-wrap: wrap; gap: 6px; }
+.ss-seg { border: 1px solid var(--border-color); background: transparent; color: inherit; border-radius: 999px; padding: 6px 14px; font-size: 14px; cursor: pointer; }
+.ss-seg.on { background: #1b7a45; border-color: #1b7a45; color: #fff; }
+.ss-num { width: 84px; border: 1px solid var(--border-color); border-radius: 10px; padding: 6px 10px; font-size: 16px; text-align: center; background: transparent; color: inherit; }
+.ss-reset { display: inline-block; margin-top: 8px; font-size: 12px; color: var(--text-muted); text-decoration: underline; cursor: pointer; }
+.ss-sw { position: relative; display: inline-block; width: 50px; height: 30px; flex: none; }
+.ss-sw.sm { width: 42px; height: 26px; }
+.ss-sw input { opacity: 0; width: 0; height: 0; position: absolute; }
+.ss-sw span { position: absolute; inset: 0; background: #b9bec4; border-radius: 999px; transition: background .15s; }
+.ss-sw span::after { content: ""; position: absolute; top: 3px; inset-inline-start: 3px; width: 24px; height: 24px; background: #fff; border-radius: 50%; transition: transform .15s; }
+.ss-sw.sm span::after { width: 20px; height: 20px; }
+.ss-sw input:checked + span { background: #1b7a45; }
+.ss-sw input:checked + span::after { transform: translateX(20px); }
+html[dir="rtl"] .ss-sw input:checked + span::after { transform: translateX(-20px); }
+.ss-sw.sm input:checked + span::after { transform: translateX(16px); }
+html[dir="rtl"] .ss-sw.sm input:checked + span::after { transform: translateX(-16px); }
+
+/* night mode: the points fan and the hot states keep readable pairs */
+:root[data-theme="dark"] .ss-fan-n.plus { background: #1d3a29; color: #9fe0b5; }
+:root[data-theme="dark"] .ss-fan-n.minus { background: #4a1f1f; color: #ffb4ab; }
+:root[data-theme="dark"] .ss-fan-n.plus.hot { background: #7fd6a6; color: #00391f; }
+:root[data-theme="dark"] .ss-fan-n.minus.hot { background: #ffb4ab; color: #690005; }
+
+/* In the app the page head and the page's tabs are still: solid from the top, the same edge scrolled or not, no fade and no frost
+   (ss_offline.js made them clear at the top and frosted once the page moved, which blinked as it started to scroll). All phones. */
+html.ss-in-app:root:root .page-head, html.ss-in-app:root:root md-tabs.ss-tabs { background-color: #fcfcfc !important; background-image: none !important;
+	backdrop-filter: none !important; -webkit-backdrop-filter: none !important; transition: none !important;
+	box-shadow: 0 0.5px 0 rgba(0, 0, 0, .12) !important; }
+html[data-theme="dark"].ss-in-app:root:root .page-head, html[data-theme="dark"].ss-in-app:root:root md-tabs.ss-tabs { background-color: #0f1511 !important; }
+html.ss-in-app:root:root md-tabs.ss-tabs { --md-primary-tab-container-color: transparent; }
+
+/* gift photos stay square, as taken (2026-11-20): full width on the listing cards, rounded squares in the lists */
+.ss-gift-grid .ss-card img.ss-avatar { width: 100% !important; height: auto !important; aspect-ratio: 1; border-radius: 12px; }
+.ss-gift-rows .ss-avatar { border-radius: 10px; }
+
+/* attendance from a photo: the review of the faces found */
+.ss-faces { display: grid; gap: 10px; }
+.ss-face { display: flex; align-items: center; gap: 10px; border: 1.5px solid var(--border-color); border-radius: 14px; padding: 8px; }
+.ss-face.confident { border-color: var(--green-500); }
+.ss-face.unsure { border-color: var(--orange-500); }
+.ss-face .ss-face-crop { width: 72px; height: 72px; border-radius: 12px; object-fit: cover; flex: none; }
+.ss-face .ss-face-who { flex: 1; min-width: 0; }
+.ss-face .ss-face-pick { min-height: 44px; font-size: 16px; }
+.ss-face .ss-face-sug { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.ss-face .ss-face-av { flex: none; min-width: 44px; }
+
+/* Frappe date picker pop-up above the bottom sheets (it opened behind them) */
+.datepicker, .datepicker-inline, .flatpickr-calendar { z-index: 3000 !important; }
+
+/* each class-settings section in its own color */
+.ss-group { margin: 16px 0; padding: 4px 10px 8px; border-radius: 16px; border-inline-start: 6px solid var(--gc); background: color-mix(in srgb, var(--gc) 9%, transparent); }
+.ss-group-title { font-weight: 700; font-size: 16px; color: var(--gc); margin: 10px 2px 8px; }
+.ss-group .ss-feature { border-color: color-mix(in srgb, var(--gc) 35%, var(--border-color)); }
+.ss-group .ss-feature.on { box-shadow: inset 3px 0 0 var(--gc); }
+.ss-group-flash { animation: ss-group-flash 1.8s ease-out; }
+@keyframes ss-group-flash { 0%, 40% { box-shadow: 0 0 0 3px var(--gc); } 100% { box-shadow: 0 0 0 0 transparent; } }
+/* the gear to a tab's class settings */
+.ss-pane-tools { display: flex; justify-content: flex-end; margin: 2px 0 4px; }
+.ss-scope-gear { display: flex; align-items: flex-start; gap: 8px; }
+.ss-scope-gear > :not(.ss-gear) { flex: 1; min-width: 0; }
+.ss-gear { flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border-color);
+	background: var(--card-bg, var(--fg-color)); color: var(--text-muted); cursor: pointer; }
+.ss-gear:hover { color: var(--text-color); }

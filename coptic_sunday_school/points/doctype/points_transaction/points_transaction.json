@@ -1,0 +1,269 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "student",
+  "student_name",
+  "class",
+  "transaction_date",
+  "points",
+  "category",
+  "reason",
+  "cb_1",
+  "source",
+  "reference_doctype",
+  "reference_name",
+  "reverses",
+  "reversed_by",
+  "awarded_by",
+  "balance_before",
+  "balance_after",
+  "sol_id",
+  "sb_scope",
+  "grade",
+  "service",
+  "church",
+  "governorate",
+  "diocese"
+ ],
+ "fields": [
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "options": "Sunday School Student",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "label": "Student Name",
+   "fetch_from": "student.full_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "transaction_date",
+   "fieldtype": "Date",
+   "label": "Transaction Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "points",
+   "fieldtype": "Int",
+   "label": "Points",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "Positive to add, negative to deduct"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "label": "Category",
+   "options": "Point Category",
+   "hidden": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Reason",
+   "description": "Optional"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Select",
+   "label": "Source",
+   "options": "Manual\nAttendance\nGroup Award\nCompetition\nCorrection\nImport\nGift",
+   "default": "Manual",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference Doctype",
+   "options": "DocType",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "label": "Reference Name",
+   "options": "reference_doctype",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverses",
+   "fieldtype": "Link",
+   "label": "Reverses",
+   "options": "Points Transaction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reversed_by",
+   "fieldtype": "Link",
+   "label": "Reversed By",
+   "options": "Points Transaction",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "awarded_by",
+   "fieldtype": "Link",
+   "label": "Awarded By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_before",
+   "fieldtype": "Int",
+   "label": "Balance Before",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_after",
+   "fieldtype": "Int",
+   "label": "Balance After",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "sb_scope",
+   "fieldtype": "Section Break",
+   "label": "Scope",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Grade",
+   "fetch_from": "class.grade",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "fetch_from": "class.service",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "fetch_from": "class.church",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "governorate",
+   "fieldtype": "Link",
+   "label": "Governorate",
+   "options": "Governorate",
+   "fetch_from": "class.governorate",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "fetch_from": "class.diocese",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-20 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Points",
+ "name": "Points Transaction",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "create": 1,
+   "report": 1
+  },
+  {
+   "role": "SS Student",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:PTS-{YYYY}-{########}",
+ "title_field": "student_name",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

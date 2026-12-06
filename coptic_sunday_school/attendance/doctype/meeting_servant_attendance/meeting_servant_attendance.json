@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "servant",
+  "servant_name",
+  "status",
+  "reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Servant",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "servant_name",
+   "fieldtype": "Data",
+   "label": "Servant Name",
+   "fetch_from": "servant.display_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Present\nAbsent\nExcused\nLate",
+   "default": "Present",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "Reason",
+   "in_list_view": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-20 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Attendance",
+ "name": "Meeting Servant Attendance",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "editable_grid": 1,
+ "permissions": []
+}

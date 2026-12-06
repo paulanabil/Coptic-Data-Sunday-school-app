@@ -1,0 +1,127 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"hdr_cards\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Sunday School</b></span>\", \"col\": 12}}, {\"id\": \"nc_0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SS Active Students\", \"col\": 4}}, {\"id\": \"nc_1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SS Active Servants\", \"col\": 4}}, {\"id\": \"nc_2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SS Active Classes\", \"col\": 4}}, {\"id\": \"nc_3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SS Meetings This Week\", \"col\": 4}}, {\"id\": \"nc_4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SS Follow-ups This Week\", \"col\": 4}}, {\"id\": \"nc_5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SS Points This Week\", \"col\": 4}}, {\"id\": \"hdr_short\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Shortcuts</b></span>\", \"col\": 12}}, {\"id\": \"sc_hub\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"My Class\", \"col\": 4}}, {\"id\": \"sc_0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Take Attendance\", \"col\": 4}}, {\"id\": \"sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Add Points\", \"col\": 4}}, {\"id\": \"sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Follow-up\", \"col\": 4}}, {\"id\": \"sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Students\", \"col\": 4}}, {\"id\": \"sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Announcements\", \"col\": 4}}, {\"id\": \"sc_5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Classes\", \"col\": 4}}]",
+ "creation": "2026-10-21 14:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "church",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Sunday School",
+ "links": [],
+ "modified_by": "Administrator",
+ "module": "Administration",
+ "name": "Sunday School",
+ "number_cards": [
+  {
+   "label": "Students",
+   "number_card_name": "SS Active Students"
+  },
+  {
+   "label": "Servants",
+   "number_card_name": "SS Active Servants"
+  },
+  {
+   "label": "Classes",
+   "number_card_name": "SS Active Classes"
+  },
+  {
+   "label": "Meetings This Week",
+   "number_card_name": "SS Meetings This Week"
+  },
+  {
+   "label": "Follow-ups This Week",
+   "number_card_name": "SS Follow-ups This Week"
+  },
+  {
+   "label": "Points This Week",
+   "number_card_name": "SS Points This Week"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "type": "Page",
+   "link_to": "my-class",
+   "label": "My Class",
+   "color": "Green",
+   "doc_view": "",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  },
+  {
+   "type": "DocType",
+   "link_to": "Sunday School Meeting",
+   "label": "Take Attendance",
+   "color": "Blue",
+   "doc_view": "List",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  },
+  {
+   "type": "DocType",
+   "link_to": "Points Transaction",
+   "label": "Add Points",
+   "color": "Yellow",
+   "doc_view": "List",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  },
+  {
+   "type": "DocType",
+   "link_to": "Follow-up Review",
+   "label": "Follow-up",
+   "color": "Green",
+   "doc_view": "List",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  },
+  {
+   "type": "DocType",
+   "link_to": "Sunday School Student",
+   "label": "Students",
+   "color": "Purple",
+   "doc_view": "List",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  },
+  {
+   "type": "DocType",
+   "link_to": "Sunday School Announcement",
+   "label": "Announcements",
+   "color": "Orange",
+   "doc_view": "List",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  },
+  {
+   "type": "DocType",
+   "link_to": "Sunday School Class",
+   "label": "Classes",
+   "color": "Cyan",
+   "doc_view": "List",
+   "format": "",
+   "stats_filter": "",
+   "url": ""
+  }
+ ],
+ "standard": 1,
+ "title": "Sunday School",
+ "type": "Workspace",
+ "modified": "2026-11-03 12:00:00.000000"
+}

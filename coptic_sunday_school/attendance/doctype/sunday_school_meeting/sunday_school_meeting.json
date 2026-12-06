@@ -1,0 +1,257 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "class",
+  "meeting_date",
+  "start_time",
+  "meeting_type",
+  "cb_1",
+  "lesson_leader",
+  "lesson_leader_name",
+  "lesson_topic",
+  "status",
+  "submitted_on",
+  "submitted_by",
+  "sol_id",
+  "sb_scope",
+  "grade",
+  "service",
+  "church",
+  "governorate",
+  "diocese",
+  "sb_students",
+  "students",
+  "sb_servants",
+  "servants",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "meeting_date",
+   "fieldtype": "Date",
+   "label": "Meeting Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "meeting_type",
+   "fieldtype": "Select",
+   "label": "Meeting Type",
+   "options": "Regular\nSpecial",
+   "default": "Regular"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lesson_leader",
+   "fieldtype": "Link",
+   "label": "Lesson Leader",
+   "options": "Sunday School Servant"
+  },
+  {
+   "fieldname": "lesson_leader_name",
+   "fieldtype": "Data",
+   "label": "Lesson Leader Name",
+   "fetch_from": "lesson_leader.display_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lesson_topic",
+   "fieldtype": "Data",
+   "label": "Lesson Topic"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nSubmitted",
+   "default": "Draft",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "submitted_on",
+   "fieldtype": "Datetime",
+   "label": "Submitted On",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "submitted_by",
+   "fieldtype": "Link",
+   "label": "Submitted By",
+   "options": "User",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "sb_scope",
+   "fieldtype": "Section Break",
+   "label": "Scope",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Grade",
+   "fetch_from": "class.grade",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "fetch_from": "class.service",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "fetch_from": "class.church",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "governorate",
+   "fieldtype": "Link",
+   "label": "Governorate",
+   "options": "Governorate",
+   "fetch_from": "class.governorate",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "fetch_from": "class.diocese",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "sb_students",
+   "fieldtype": "Section Break",
+   "label": "Students"
+  },
+  {
+   "fieldname": "students",
+   "fieldtype": "Table",
+   "label": "Student attendance",
+   "options": "Meeting Student Attendance"
+  },
+  {
+   "fieldname": "sb_servants",
+   "fieldtype": "Section Break",
+   "label": "Servants"
+  },
+  {
+   "fieldname": "servants",
+   "fieldtype": "Table",
+   "label": "Servant attendance",
+   "options": "Meeting Servant Attendance"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-20 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Attendance",
+ "name": "Sunday School Meeting",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:MTG-{YYYY}-{######}",
+ "title_field": "class",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

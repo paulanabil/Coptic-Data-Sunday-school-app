@@ -1,0 +1,166 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "cb_1",
+  "base_url",
+  "sb_auth",
+  "username",
+  "password",
+  "cb_auth",
+  "church_id",
+  "client_id",
+  "client_secret",
+  "sb_sync",
+  "service_name",
+  "sync_direction",
+  "max_changes_per_run",
+  "deleted_class",
+  "cb_sync",
+  "last_sync",
+  "last_sync_status",
+  "last_sync_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "description": "Turn the Sons of Light sync on or off"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "base_url",
+   "fieldtype": "Data",
+   "label": "API base URL",
+   "description": "e.g. https://api.copticsonsoflight.com"
+  },
+  {
+   "fieldname": "sb_auth",
+   "fieldtype": "Section Break",
+   "label": "Sons of Light account",
+   "description": "Your own Sons of Light login, scoped to your church. Enter these yourself here — Claude does not fill this in."
+  },
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username / email"
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Password",
+   "label": "Password"
+  },
+  {
+   "fieldname": "cb_auth",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "church_id",
+   "fieldtype": "Data",
+   "label": "Church ID",
+   "description": "The church entity this account is scoped to on Sons of Light"
+  },
+  {
+   "fieldname": "client_id",
+   "fieldtype": "Data",
+   "label": "OAuth client ID",
+   "description": "Only if the API rejects login without one (see Test Connection's error)"
+  },
+  {
+   "fieldname": "client_secret",
+   "fieldtype": "Password",
+   "label": "OAuth client secret"
+  },
+  {
+   "fieldname": "sb_sync",
+   "fieldtype": "Section Break",
+   "label": "Sync"
+  },
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "label": "Service name",
+   "description": "Only this service's servants and students are synced"
+  },
+  {
+   "fieldname": "sync_direction",
+   "fieldtype": "Select",
+   "label": "Sync Direction",
+   "options": "Read only (Sons of Light → Coptic Data)\nTwo-way",
+   "default": "Read only (Sons of Light → Coptic Data)",
+   "description": "Read only never changes anything on Sons of Light. Two-way keeps both apps the same: an edit on either side reaches the other, and when both changed the same thing the newer edit wins."
+  },
+  {
+   "fieldname": "max_changes_per_run",
+   "fieldtype": "Int",
+   "label": "Max changes per run",
+   "default": "50",
+   "description": "The sync refuses to create, update or delete more than this many Sons of Light records in one run (the rest wait for the next run) — so a bug here, or bad data in Coptic Data, can't bulk-change or bulk-delete their records."
+  },
+  {
+   "fieldname": "deleted_class",
+   "fieldtype": "Link",
+   "label": "Deleted accounts class",
+   "options": "Sunday School Class",
+   "description": "Deleting a student or servant moves him to this class, in both apps, instead of deleting him; deleting him again from this class deletes him for good. Empty: delete deletes."
+  },
+  {
+   "fieldname": "cb_sync",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_sync",
+   "fieldtype": "Datetime",
+   "label": "Last sync run",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_sync_status",
+   "fieldtype": "Select",
+   "label": "Last Sync Status",
+   "options": "\nNever run\nOK\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_sync_log",
+   "fieldtype": "Long Text",
+   "label": "Last Sync Log",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-19 10:13:55.961513",
+ "modified_by": "Administrator",
+ "module": "Administration",
+ "name": "Sons Of Light Sync Settings",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1
+  }
+ ],
+ "track_changes": 1,
+ "issingle": 1
+}

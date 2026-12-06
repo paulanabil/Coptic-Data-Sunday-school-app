@@ -1,0 +1,169 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "service",
+  "church",
+  "metric",
+  "cb_1",
+  "start_date",
+  "end_date",
+  "status",
+  "show_to_students",
+  "classes",
+  "description",
+  "sb_standings",
+  "standings_html"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "fetch_from": "service.church",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "metric",
+   "fieldtype": "Select",
+   "label": "Competes on",
+   "options": "Points\nAttendance rate\nFollow-up completion\nManual score",
+   "default": "Points",
+   "reqd": 1,
+   "description": "Points: each class's Class Points in the dates. Attendance rate: its students' attendance. Follow-up completion: the servants of these classes compete on following up their students. Manual score: you enter each class's score."
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1,
+   "default": "Today"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Upcoming\nActive\nCompleted",
+   "default": "Upcoming",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1,
+   "description": "Set from the dates"
+  },
+  {
+   "fieldname": "show_to_students",
+   "fieldtype": "Check",
+   "label": "Show To Students",
+   "default": "1"
+  },
+  {
+   "fieldname": "classes",
+   "fieldtype": "Table",
+   "label": "Competing classes",
+   "options": "Class Competition Class",
+   "description": "All the service's classes are filled in; remove any that don't take part"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "sb_standings",
+   "fieldtype": "Section Break",
+   "label": "Standings",
+   "depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "standings_html",
+   "fieldtype": "HTML",
+   "label": "Standings Html"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-10 23:09:56.029212",
+ "modified_by": "Administrator",
+ "module": "Communication",
+ "name": "Class Competition",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "print": 1
+  },
+  {
+   "role": "SS Student",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:CMP-{YYYY}-{#####}",
+ "title_field": "title",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

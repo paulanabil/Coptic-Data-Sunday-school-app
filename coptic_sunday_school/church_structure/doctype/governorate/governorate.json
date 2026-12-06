@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_details",
+  "governorate_name",
+  "diocese",
+  "country",
+  "sol_id",
+  "is_active",
+  "tab_connections"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "governorate_name",
+   "fieldtype": "Data",
+   "label": "Governorate Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light state ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "tab_connections",
+   "fieldtype": "Tab Break",
+   "label": "Connections",
+   "show_dashboard": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-15 11:47:23.932898",
+ "modified_by": "Administrator",
+ "module": "Church Structure",
+ "name": "Governorate",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  },
+  {
+   "role": "SS Student",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:GOV-{####}",
+ "title_field": "governorate_name",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

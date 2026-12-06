@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "student",
+  "student_name",
+  "class",
+  "servant",
+  "servant_name",
+  "cb_1",
+  "review_date",
+  "contact_method",
+  "reached",
+  "period_start",
+  "sb_review",
+  "review_notes",
+  "sb_scope",
+  "grade",
+  "service",
+  "church",
+  "governorate",
+  "diocese",
+  "sol_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "options": "Sunday School Student",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "label": "Student Name",
+   "fetch_from": "student.full_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Servant",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "servant_name",
+   "fieldtype": "Data",
+   "label": "Servant Name",
+   "fetch_from": "servant.display_name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Datetime",
+   "label": "Review Date",
+   "reqd": 1,
+   "default": "now",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "contact_method",
+   "fieldtype": "Select",
+   "label": "Contact Method",
+   "options": "WhatsApp\nPhone Call\nIn Person\nOther",
+   "default": "WhatsApp",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "reached",
+   "fieldtype": "Check",
+   "label": "Reached",
+   "default": "1",
+   "description": "Unticked: the servant tried but could not reach him"
+  },
+  {
+   "fieldname": "period_start",
+   "fieldtype": "Date",
+   "label": "Period Start",
+   "read_only": 1,
+   "search_index": 1,
+   "description": "Start of the follow-up period this review counts for"
+  },
+  {
+   "fieldname": "sb_review",
+   "fieldtype": "Section Break",
+   "label": "Review"
+  },
+  {
+   "fieldname": "review_notes",
+   "fieldtype": "Text",
+   "label": "Review Notes",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sb_scope",
+   "fieldtype": "Section Break",
+   "label": "Scope",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Grade",
+   "fetch_from": "class.grade",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "fetch_from": "class.service",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "fetch_from": "class.church",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "governorate",
+   "fieldtype": "Link",
+   "label": "Governorate",
+   "options": "Governorate",
+   "fetch_from": "class.governorate",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "fetch_from": "class.diocese",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 0
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-20 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Follow-up",
+ "name": "Follow-up Review",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:FUR-{YYYY}-{######}",
+ "title_field": "student_name",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

@@ -1,0 +1,646 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_details",
+  "sb_name",
+  "first_name",
+  "cb_name_1",
+  "second_name",
+  "cb_name_2",
+  "third_name",
+  "cb_name_3",
+  "fourth_name",
+  "sb_id",
+  "full_name",
+  "display_name",
+  "title",
+  "gender",
+  "date_of_birth",
+  "cb_id",
+  "servant_image",
+  "status",
+  "inactive_since",
+  "user",
+  "sol_id",
+  "sb_church",
+  "church_membership_id",
+  "deacon",
+  "confession_father",
+  "followup_servant",
+  "cb_church",
+  "other_churches",
+  "other_services",
+  "sb_more",
+  "school_or_college",
+  "hobbies",
+  "cb_more",
+  "grade",
+  "notes",
+  "tab_sunday_school",
+  "churches",
+  "cb_places_1",
+  "services",
+  "cb_places_2",
+  "classes",
+  "sb_assignments",
+  "assignments_html",
+  "sb_roles",
+  "roles_html",
+  "tab_contact",
+  "sb_contact",
+  "mobile",
+  "cb_contact",
+  "email",
+  "no_email",
+  "cb_contact_2",
+  "facebook",
+  "sb_family",
+  "father_name",
+  "father_mobile",
+  "father_email",
+  "cb_family_1",
+  "mother_name",
+  "mother_mobile",
+  "mother_email",
+  "cb_family_2",
+  "parent_name",
+  "parent_mobile",
+  "parent_email",
+  "sb_family_2",
+  "siblings",
+  "cb_family_3",
+  "spouse_name",
+  "cb_family_4",
+  "marriage_date",
+  "sb_address",
+  "address",
+  "cb_address_1",
+  "area",
+  "city",
+  "cb_address_2",
+  "state",
+  "country",
+  "tab_connections",
+  "sb_activity",
+  "activity_html",
+  "sb_stats",
+  "stats_html",
+  "cb_stats",
+  "competitions_html",
+  "sb_links",
+  "links_html"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "sb_name",
+   "fieldtype": "Section Break",
+   "label": "Name"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "in_global_search": 1
+  },
+  {
+   "fieldname": "cb_name_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "second_name",
+   "fieldtype": "Data",
+   "label": "Second Name"
+  },
+  {
+   "fieldname": "cb_name_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "third_name",
+   "fieldtype": "Data",
+   "label": "Third Name"
+  },
+  {
+   "fieldname": "cb_name_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fourth_name",
+   "fieldtype": "Data",
+   "label": "Fourth Name"
+  },
+  {
+   "fieldname": "sb_id",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_global_search": 1
+  },
+  {
+   "fieldname": "display_name",
+   "fieldtype": "Data",
+   "label": "Name with title",
+   "read_only": 1,
+   "hidden": 1,
+   "in_global_search": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Select",
+   "label": "Title",
+   "options": "\nMr\nMrs\nالاب\nالقمص\nالقس\nالاسقف",
+   "description": "Mr for a man, Mrs for a woman, until set"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nMale\nFemale",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "cb_id",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "servant_image",
+   "fieldtype": "Attach Image",
+   "label": "Servant Image"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nInactive",
+   "default": "Active",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "inactive_since",
+   "fieldtype": "Date",
+   "label": "Inactive Since",
+   "depends_on": "eval:doc.status=='Inactive'"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "Login account",
+   "options": "User",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "sb_church",
+   "fieldtype": "Section Break",
+   "label": "Church life",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "church_membership_id",
+   "fieldtype": "Data",
+   "label": "Church Membership ID",
+   "search_index": 1
+  },
+  {
+   "fieldname": "deacon",
+   "fieldtype": "Data",
+   "label": "شماس",
+   "description": "Deacon rank, or empty"
+  },
+  {
+   "fieldname": "confession_father",
+   "fieldtype": "Data",
+   "label": "اب الاعتراف",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "followup_servant",
+   "fieldtype": "Data",
+   "label": "خادم الافتقاد",
+   "description": "As written in the church records; assignments do the actual follow-up"
+  },
+  {
+   "fieldname": "cb_church",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other_churches",
+   "fieldtype": "Small Text",
+   "label": "كنائس اخرى"
+  },
+  {
+   "fieldname": "other_services",
+   "fieldtype": "Small Text",
+   "label": "خدمات اخرى"
+  },
+  {
+   "fieldname": "sb_more",
+   "fieldtype": "Section Break",
+   "label": "More",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "school_or_college",
+   "fieldtype": "Data",
+   "label": "مدرسه/كليه"
+  },
+  {
+   "fieldname": "hobbies",
+   "fieldtype": "Small Text",
+   "label": "هوايات"
+  },
+  {
+   "fieldname": "cb_more",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade /Academic Year",
+   "options": "Grade"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "ملاحظات",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "tab_sunday_school",
+   "fieldtype": "Tab Break",
+   "label": "Sunday School"
+  },
+  {
+   "fieldname": "churches",
+   "fieldtype": "Table MultiSelect",
+   "label": "Church",
+   "options": "Servant Church",
+   "read_only": 1,
+   "description": "From his assignments below"
+  },
+  {
+   "fieldname": "cb_places_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "services",
+   "fieldtype": "Table MultiSelect",
+   "label": "Sunday School Service",
+   "options": "Servant Service",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_places_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "classes",
+   "fieldtype": "Table MultiSelect",
+   "label": "Class",
+   "options": "Servant Class",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_assignments",
+   "fieldtype": "Section Break",
+   "label": "Assignments"
+  },
+  {
+   "fieldname": "assignments_html",
+   "fieldtype": "HTML",
+   "label": "Assignments"
+  },
+  {
+   "fieldname": "sb_roles",
+   "fieldtype": "Section Break",
+   "label": "Login & roles"
+  },
+  {
+   "fieldname": "roles_html",
+   "fieldtype": "HTML",
+   "label": "Roles"
+  },
+  {
+   "fieldname": "tab_contact",
+   "fieldtype": "Tab Break",
+   "label": "Contact"
+  },
+  {
+   "fieldname": "sb_contact",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile",
+   "options": "Phone",
+   "description": "He can also sign in with it"
+  },
+  {
+   "fieldname": "cb_contact",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "E-mail",
+   "options": "Email",
+   "depends_on": "eval:!doc.no_email",
+   "description": "The login: the password is sent here. Without it there is no login"
+  },
+  {
+   "fieldname": "no_email",
+   "fieldtype": "Check",
+   "label": "Has no e-mail",
+   "description": "Signs in with his mobile, if he has one"
+  },
+  {
+   "fieldname": "cb_contact_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facebook",
+   "fieldtype": "Data",
+   "label": "Facebook",
+   "options": "URL"
+  },
+  {
+   "fieldname": "sb_family",
+   "fieldtype": "Section Break",
+   "label": "Family"
+  },
+  {
+   "fieldname": "father_name",
+   "fieldtype": "Data",
+   "label": "Father Name"
+  },
+  {
+   "fieldname": "father_mobile",
+   "fieldtype": "Data",
+   "label": "Father Mobile",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "father_email",
+   "fieldtype": "Data",
+   "label": "Father E-mail",
+   "options": "Email"
+  },
+  {
+   "fieldname": "cb_family_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mother_name",
+   "fieldtype": "Data",
+   "label": "Mother Name"
+  },
+  {
+   "fieldname": "mother_mobile",
+   "fieldtype": "Data",
+   "label": "Mother Mobile",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "mother_email",
+   "fieldtype": "Data",
+   "label": "Mother E-mail",
+   "options": "Email"
+  },
+  {
+   "fieldname": "cb_family_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parent_name",
+   "fieldtype": "Data",
+   "label": "Parent Name"
+  },
+  {
+   "fieldname": "parent_mobile",
+   "fieldtype": "Data",
+   "label": "Parent Mobile",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "parent_email",
+   "fieldtype": "Data",
+   "label": "Parent E-mail",
+   "options": "Email"
+  },
+  {
+   "fieldname": "sb_family_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "siblings",
+   "fieldtype": "Small Text",
+   "label": "اخوه و اخوات"
+  },
+  {
+   "fieldname": "cb_family_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "spouse_name",
+   "fieldtype": "Data",
+   "label": "الزوج او الزوجه"
+  },
+  {
+   "fieldname": "cb_family_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marriage_date",
+   "fieldtype": "Date",
+   "label": "تاريخ الزواج"
+  },
+  {
+   "fieldname": "sb_address",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "cb_address_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Data",
+   "label": "Area"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "cb_address_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "tab_connections",
+   "fieldtype": "Tab Break",
+   "label": "Connections",
+   "show_dashboard": 1
+  },
+  {
+   "fieldname": "sb_activity",
+   "fieldtype": "Section Break",
+   "label": "Activity",
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:1",
+   "depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "activity_html",
+   "fieldtype": "HTML",
+   "label": "Activity chart"
+  },
+  {
+   "fieldname": "sb_stats",
+   "fieldtype": "Section Break",
+   "label": "Stats",
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:1",
+   "depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "stats_html",
+   "fieldtype": "HTML",
+   "label": "Stats"
+  },
+  {
+   "fieldname": "cb_stats",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "competitions_html",
+   "fieldtype": "HTML",
+   "label": "Competitions"
+  },
+  {
+   "fieldname": "sb_links",
+   "fieldtype": "Section Break",
+   "depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "links_html",
+   "fieldtype": "HTML",
+   "label": "Attendance, Points and Follow-up links"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-20 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "People",
+ "name": "Sunday School Servant",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  },
+  {
+   "role": "SS Servant",
+   "write": 1
+  },
+  {
+   "role": "SS Administrator",
+   "permlevel": 1,
+   "read": 1,
+   "write": 1
+  },
+  {
+   "role": "System Manager",
+   "permlevel": 1,
+   "read": 1,
+   "write": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:SVT-{######}",
+ "title_field": "display_name",
+ "search_fields": "full_name,mobile,email,church_membership_id",
+ "image_field": "servant_image",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

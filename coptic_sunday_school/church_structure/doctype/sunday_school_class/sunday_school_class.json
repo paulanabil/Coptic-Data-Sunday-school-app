@@ -1,0 +1,230 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_details",
+  "class_name",
+  "service",
+  "grade",
+  "sequence",
+  "church",
+  "governorate",
+  "diocese",
+  "academic_year",
+  "is_active",
+  "sol_id",
+  "tab_points",
+  "weekly_points_limit",
+  "points_per_attendance",
+  "cb_points",
+  "streak_length",
+  "streak_bonus_points",
+  "tab_followup",
+  "sb_lesson_leaders",
+  "lesson_leaders_html",
+  "tab_connections"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "class_name",
+   "fieldtype": "Data",
+   "label": "Class Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "e.g. الصف الأول – فصل أ"
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Grade",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sequence",
+   "fieldtype": "Int",
+   "label": "Sequence",
+   "fetch_from": "grade.sequence",
+   "read_only": 1,
+   "description": "Set by the system from the grade"
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "fetch_from": "service.church",
+   "read_only": 1,
+   "search_index": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "governorate",
+   "fieldtype": "Link",
+   "label": "Governorate",
+   "options": "Governorate",
+   "fetch_from": "service.governorate",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "fetch_from": "service.diocese",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "options": "SS Academic Year",
+   "search_index": 1
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "tab_points",
+   "fieldtype": "Tab Break",
+   "label": "Points rules"
+  },
+  {
+   "fieldname": "weekly_points_limit",
+   "fieldtype": "Int",
+   "label": "Weekly Points Limit",
+   "default": "0",
+   "description": "Max manual points a student can get in this class per week. 0 = no limit."
+  },
+  {
+   "fieldname": "points_per_attendance",
+   "fieldtype": "Int",
+   "label": "Points Per Attendance",
+   "default": "0"
+  },
+  {
+   "fieldname": "cb_points",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "streak_length",
+   "fieldtype": "Int",
+   "label": "Streak Length",
+   "default": "0"
+  },
+  {
+   "fieldname": "streak_bonus_points",
+   "fieldtype": "Int",
+   "label": "Streak Bonus Points",
+   "default": "0"
+  },
+  {
+   "fieldname": "tab_followup",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up & lesson leader"
+  },
+  {
+   "fieldname": "sb_lesson_leaders",
+   "fieldtype": "Section Break",
+   "label": "Lesson leaders and follow-up"
+  },
+  {
+   "fieldname": "lesson_leaders_html",
+   "fieldtype": "HTML",
+   "label": "Lesson leaders and follow-up"
+  },
+  {
+   "fieldname": "tab_connections",
+   "fieldtype": "Tab Break",
+   "label": "Connections",
+   "show_dashboard": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-24 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Church Structure",
+ "name": "Sunday School Class",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "sequence",
+ "sort_order": "ASC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  },
+  {
+   "role": "SS Student",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:CLS-{#####}",
+ "title_field": "class_name",
+ "search_fields": "grade,service",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

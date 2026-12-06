@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-11-11 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "class",
+  "meeting_date",
+  "start_time",
+  "excused_servant",
+  "status",
+  "taken_by",
+  "asks",
+  "prior_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "meeting_date",
+   "fieldtype": "Date",
+   "label": "Meeting date",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start time"
+  },
+  {
+   "fieldname": "excused_servant",
+   "fieldtype": "Link",
+   "label": "Excused servant",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "default": "Asking",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Asking\nTaken\nNobody\nUndone",
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "taken_by",
+   "fieldtype": "Link",
+   "label": "Taken by",
+   "options": "Sunday School Servant"
+  },
+  {
+   "fieldname": "asks",
+   "fieldtype": "Table",
+   "label": "Servants asked, in turn",
+   "options": "Lesson Leader Excuse Ask"
+  },
+  {
+   "fieldname": "prior_order",
+   "fieldtype": "Small Text",
+   "label": "Order before",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-11 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Follow-up",
+ "name": "Lesson Leader Excuse",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

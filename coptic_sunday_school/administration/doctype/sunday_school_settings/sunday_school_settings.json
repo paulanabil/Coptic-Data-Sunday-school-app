@@ -1,0 +1,168 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "week_start_day",
+  "cb_1",
+  "sb_students",
+  "student_sol_form",
+  "student_need_mobile",
+  "cb_students",
+  "student_min_address",
+  "student_search_first",
+  "sb_caps",
+  "capabilities",
+  "sb_push",
+  "apns_key",
+  "apns_key_id",
+  "apns_team_id",
+  "sb_telegram",
+  "telegram_bot_username",
+  "telegram_bot_token",
+  "apns_topic"
+ ],
+ "fields": [
+  {
+   "fieldname": "week_start_day",
+   "fieldtype": "Select",
+   "label": "Week Start Day",
+   "options": "Saturday\nSunday\nMonday\nTuesday\nWednesday\nThursday\nFriday",
+   "default": "Saturday"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sb_students",
+   "fieldtype": "Section Break",
+   "label": "Adding a student",
+   "description": "As Sons of Light's Add Student form, for the whole system. Untick a rule to stop asking for it."
+  },
+  {
+   "fieldname": "student_sol_form",
+   "fieldtype": "Check",
+   "label": "Ask for all Sons of Light's form asks for",
+   "default": "1",
+   "description": "Birth date, educational system and grade, country / state / city / area, and the name of each parent given"
+  },
+  {
+   "fieldname": "student_need_mobile",
+   "fieldtype": "Check",
+   "label": "Ask for at least one mobile",
+   "default": "1",
+   "description": "His own or a parent's"
+  },
+  {
+   "fieldname": "cb_students",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "student_min_address",
+   "fieldtype": "Int",
+   "label": "Shortest address (letters)",
+   "default": "15",
+   "description": "0: any length"
+  },
+  {
+   "fieldname": "student_search_first",
+   "fieldtype": "Check",
+   "label": "Search before adding",
+   "default": "1",
+   "description": "Look for him by his name and birth date, or his national ID, before the new student form"
+  },
+  {
+   "fieldname": "sb_caps",
+   "fieldtype": "Section Break",
+   "label": "Who can do what",
+   "description": "Minimum assignment role needed, within that person's own scope"
+  },
+  {
+   "fieldname": "capabilities",
+   "fieldtype": "Table",
+   "label": "Capabilities",
+   "options": "SS Capability Rule"
+  },
+  {
+   "fieldname": "sb_push",
+   "fieldtype": "Section Break",
+   "label": "iPhone push (Apple)",
+   "description": "Enter these yourself — Claude does not fill in the key."
+  },
+  {
+   "fieldname": "apns_key",
+   "fieldtype": "Attach",
+   "label": "APNs key (.p8 file)",
+   "description": "Attach the AuthKey_XXXX.p8 file from your Apple Developer account"
+  },
+  {
+   "fieldname": "apns_key_id",
+   "fieldtype": "Data",
+   "label": "APNs Key ID"
+  },
+  {
+   "fieldname": "apns_team_id",
+   "fieldtype": "Data",
+   "label": "APNs Team ID"
+  },
+  {
+   "fieldname": "sb_telegram",
+   "fieldtype": "Section Break",
+   "label": "Telegram codes",
+   "description": "The bot that sends sign-in / password codes (telegram.py). Enter these yourself — Claude does not fill in the token."
+  },
+  {
+   "fieldname": "telegram_bot_username",
+   "fieldtype": "Data",
+   "label": "Bot username",
+   "description": "e.g. CopticDataBot (without the @)"
+  },
+  {
+   "fieldname": "telegram_bot_token",
+   "fieldtype": "Password",
+   "label": "Bot token",
+   "description": "From @BotFather; saving connects the bot to this site"
+  },
+  {
+   "fieldname": "apns_topic",
+   "fieldtype": "Data",
+   "label": "APNs topic",
+   "default": "org.copticdata.copticData",
+   "description": "The app's bundle ID (used when a device does not report its own)"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-23 20:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Administration",
+ "name": "Sunday School Settings",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "issingle": 1
+}

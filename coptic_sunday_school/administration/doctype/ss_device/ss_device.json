@@ -1,0 +1,150 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "device_name",
+  "platform",
+  "app_version",
+  "cb_1",
+  "signed_in_on",
+  "last_seen",
+  "last_ip",
+  "revoked",
+  "token_hash",
+  "push_token",
+  "push_env",
+  "push_topic"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "device_name",
+   "fieldtype": "Data",
+   "label": "Device",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "platform",
+   "fieldtype": "Data",
+   "label": "Platform",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "app_version",
+   "fieldtype": "Data",
+   "label": "App Version",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signed_in_on",
+   "fieldtype": "Datetime",
+   "label": "Signed In On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_seen",
+   "fieldtype": "Datetime",
+   "label": "Last Seen",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_ip",
+   "fieldtype": "Data",
+   "label": "Last IP",
+   "read_only": 1
+  },
+  {
+   "fieldname": "revoked",
+   "fieldtype": "Check",
+   "label": "Revoked",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "A revoked phone is signed out at its next request"
+  },
+  {
+   "fieldname": "token_hash",
+   "fieldtype": "Data",
+   "label": "Token Hash",
+   "hidden": 1,
+   "read_only": 1,
+   "unique": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "push_token",
+   "fieldtype": "Data",
+   "label": "Push Token",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "push_env",
+   "fieldtype": "Data",
+   "label": "Push Env",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "push_topic",
+   "fieldtype": "Data",
+   "label": "Push Topic",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-12 01:09:15.518470",
+ "modified_by": "Administrator",
+ "module": "Administration",
+ "name": "SS Device",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "last_seen",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "delete": 1,
+   "report": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "delete": 1,
+   "report": 1
+  }
+ ],
+ "track_changes": 1,
+ "autoname": "hash",
+ "title_field": "device_name",
+ "naming_rule": "Random",
+ "show_title_field_in_link": 1,
+ "in_create": 1
+}

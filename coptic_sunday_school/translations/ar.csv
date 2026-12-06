@@ -1,0 +1,2132 @@
+#{0} of {1} in the class,#{0} من {1} فى الفصل
+#{0} of {1} in the service,#{0} من {1} فى الخدمه
+(empty),(فارغ)
+0 = no limit,0 = بلا حد
+1 class,فصل واحد
+1 selected,تم اختيار واحد
+1 servant,خادم واحد
+1 service,خدمه واحده
+1 student,مخدوم واحد
+3 months,3 اشهر
+30 days,30 يوما
+7 days,7 ايام
+A competition needs at least two classes.,تحتاج المسابقه الى فصلين على الاقل.
+"A higher grade ends the old class as Promoted, otherwise as Transferred. He joins the new class's service and church too if he isn't in them.",اذا كانت السنه الدراسيه اعلى ينتهى الفصل القديم بالترقيه، والا ينتهى بالتحويل. ويضاف ايضا الى خدمة الفصل الجديد وكنيسته اذا لم يكن فيهما.
+A reversal can't be reversed; add a new entry instead.,لا يمكن الغاء عملية الالغاء؛ اضف قيدا جديدا بدلا منها.
+A revoked phone is signed out at its next request,يتم تسجيل خروج الهاتف الملغى عند طلبه التالى
+A role in this church,دور فى هذه الكنيسه
+A role in this service,دور فى هذه الخدمه
+A servant of your class approves the changes before they show.,يوافق احد خدام فصلك على التعديلات قبل ظهورها.
+"A student's photo, points and last meetings, and their numbers to call",صوره المخدوم ونقاطه واخر اجتماعاته وارقامه للاتصال
+A year,سنه
+APNs key (.p8),مفتاح APNs (.p8)
+Absences,مرات الغياب
+Absent,غائب
+Absent Students,المخدومين الغائبين
+Absent from the last meetings,الغائبون فى اخر اجتماعات
+Absent from the last {0} meetings ({1}),الغائبون فى اخر {0} اجتماعات ({1})
+Absent students,المخدومين الغائبين
+Absent the last two meetings,غائبون اخر اجتماعين
+Absent the last two meetings ({0}),الغائبون فى اخر اجتماعين ({0})
+Academic Year,السنه الدراسيه
+Academic Years,السنوات الدراسيه
+Academic year,السنه الدراسيه
+Academic years,السنوات الدراسيه
+Account,الحساب
+Achievement,انجاز
+Achievement Name,اسم الانجاز
+Across 1 class,فى فصل واحد
+Across {0} classes,فى {0} فصول
+Action,الاجراء
+Active,نشط
+Active assignments: {0},التكليفات النشطه: {0}
+Activity,النشاط
+Activity chart,مخطط النشاط
+Add,اضافه
+Add Points,اضافه نقاط
+Add a day,اضافة يوم
+Add a meeting day,اضافة يوم اجتماع
+Add a servant to which class?,الى اى فصل تريد اضافة الخادم؟
+Add a servant to {0},اضافة خادم الى {0}
+Add a student to which class?,الى اى فصل تريد اضافة المخدوم؟
+Add a student to {0},اضافة مخدوم الى {0}
+Add a widget,اضافه اداه
+Add assignment,اضافة تكليف
+Add assignment for {0},اضافة تكليف لـ {0}
+Add enrollment,اضافة تسجيل
+Add enrollment for {0},اضافة تسجيل لـ {0}
+Add information,اضافة بيانات
+Add new servant,اضافة خادم جديد
+Add new student,اضافة مخدوم جديد
+Add the classes whose servants compete.,اضف الفصول التى يتنافس خدامها.
+Add the servants in the order they take turns.,اضف الخدام بترتيب ادوارهم.
+Add the students (Load students) before submitting the attendance.,اضف المخدومين (تحميل المخدومين) قبل اعتماد الحضور.
+Add to a class,اضافه الى فصل
+Add {0} to a class,اضافة {0} الى فصل
+Add {0} to the {1} {2} first (as {3}).,اضف {0} الى {1} {2} اولا (بصفة {3}).
+Add {0} to the {1} {2} first.,اضف {0} الى {1} {2} اولا.
+Added to {0},تمت الاضافه الى {0}
+Address,العنوان
+Administration,الاداره
+Administrators,المسؤولون
+All,الكل
+All apps,كل التطبيقات
+All its classes,جميع فصولها
+All its services and classes,جميع خدماتها وفصولها
+All meetings,جميع الاجتماعات
+All servants,جميع الخدام
+All students,جميع المخدومين
+All the service's classes are filled in; remove any that don't take part,تمت اضافة جميع فصول الخدمه؛ احذف ما لا يشارك منها
+All time,منذ البدايه
+Already in the system? Search by name or mobile,موجود بالفعل فى النظام؟ ابحث بالاسم او رقم الهاتف
+Already reversed by {0},تم الغاؤه بالفعل بواسطة {0}
+Already submitted.,تم الاعتماد بالفعل.
+Amber,كهرمانى
+Amended From,معدل من
+An e-mail gets the code by e-mail; a mobile number gets it on Telegram.,اذا كتبت بريدا الكترونيا يصلك الرمز عليه، واذا كتبت رقم هاتف يصلك على تليجرام.
+Announcements,الاعلانات
+App Version,اصدار التطبيق
+App bundle ID,معرف التطبيق
+Approval,الموافقه
+Approve,موافقه
+Approved,تمت الموافقه
+Are you sure you want to make these changes?,هل انت متاكد من اجراء هذه التعديلات؟
+Area,المنطقه
+As,بصفة
+As written in the church records; assignments do the actual follow-up,كما هو مسجل فى سجلات الكنيسه؛ التكليفات هى التى تحدد الافتقاد الفعلى
+Assign,تكليف
+Assigned,مكلف
+Assignments,التكليفات
+Attachment,مرفق
+Attendance,الحضور
+Attendance %,نسبة الحضور %
+Attendance (12 weeks): {0}/{1},الحضور (12 اسبوعا): {0}/{1}
+Attendance Points Mode,طريقة احتساب نقاط الحضور
+Attendance corrected,تم تصحيح الحضور
+Attendance for this meeting can only be taken during it: {0} to {1}.,لا يسجل حضور هذا الاجتماع الا فى اثناء انعقاده: من {0} الى {1}.
+Attendance opens when the meeting starts: {0}.,يفتح تسجيل الحضور عند بدء الاجتماع: {0}.
+Attendance points,نقاط الحضور
+Attendance rate,نسبة الحضور
+Attendance saved,تم حفظ الحضور
+Attendance taken,تم تسجيل الحضور
+Attendance this month beside last month,حضور هذا الشهر بجانب الشهر الماضى
+"Attendance, Points and Follow-up links",روابط الحضور والنقاط والافتقاد
+"Attendance, meeting by meeting",الحضور فى كل اجتماع
+"Attendance, points, follow-up and reports",الحضور والنقاط والافتقاد والتقارير
+Attended,حضر
+Audience,الجمهور
+Audience ({0}),الجمهور ({0})
+Audit log entries can't be changed.,لا يمكن تعديل قيود سجل التغييرات.
+Audit log entries can't be deleted.,لا يمكن حذف قيود سجل التغييرات.
+Avg. attending,متوسط الحضور
+Awarded,تم المنح
+Awarded By,منحه
+Awarded On,تاريخ المنح
+Back,رجوع
+Balance After,الرصيد بعد
+Balance Before,الرصيد قبل
+Bigger,اكبر
+Birthdays,اعياد الميلاد
+Birthdays ({0}),اعياد الميلاد ({0})
+Birthdays in the next two weeks,اعياد الميلاد خلال الاسبوعين القادمين
+Bishop,الاسقف
+Bishop Name,اسم الاسقف
+Blue,ازرق
+Body,المحتوى
+Brown,بنى
+By,بواسطة
+By servant,حسب الخادم
+Call,اتصال
+Call whom?,بمن تريد الاتصال؟
+Cancel,الغاء
+Capabilities,الصلاحيات
+Capability,الصلاحيه
+Category,التصنيف
+Category Name,اسم التصنيف
+Change Log,سجل التغييرات
+Change class,تغيير الفصل
+Change it and Save again.,عدله ثم احفظ مره اخرى.
+Change log,سجل التغييرات
+Change password,تغيير كلمة المرور
+Change photo,تغيير الصوره
+Change them in the service,عدلها من الخدمه
+Changes,التعديلات
+Changes from the sheet,التعديلات الوارده فى الملف
+"Choose a church, service or class",اختر كنيسه او خدمه او فصلا
+Choose a class,اختر فصلا
+Choose a report from My class.,اختر تقريرا من فصلى.
+Choose how many points.,اختر عدد النقاط.
+Choose students,اختر المخدومين
+Choose the servant who did this follow-up.,اختر الخادم الذى قام بهذا الافتقاد.
+Choose the student's class.,اختر فصل المخدوم.
+Choose the students first.,اختر المخدومين اولا.
+Choose the {0}.,اختر {0}.
+Choose your new password first.,اختر كلمة المرور الجديده اولا.
+Choose your password,اختر كلمة المرور
+Choose {0},اختر {0}
+Choose…,اختر…
+Church,الكنيسه
+Church Admin,مسؤول الكنيسه
+Church Code,كود الكنيسه
+Church Membership ID,رقم العضويه بالكنيسه
+Church Name,اسم الكنيسه
+Church Servant,خادم كنيسه
+Church admins,مسؤولو الكنيسه
+Church life,الحياه الكنسيه
+Church membership ID,رقم العضويه بالكنيسه
+Church name,اسم الكنيسه
+Church page,صفحة الكنيسه
+Church servants ({0}),خدام الكنيسه ({0})
+"Church, Service and Class",الكنيسه والخدمه والفصل
+Churches,الكنائس
+Churches and Classes,الكنائس والفصول
+Churches and services,الكنائس والخدمات
+City,المدينه
+Class,الفصل
+Class Attendance Summary,ملخص حضور الفصول
+Class Competition,مسابقة الفصول
+Class Competition Class,فصل مشارك فى المسابقه
+Class Competitions,مسابقات الفصول
+Class Name,اسم الفصل
+Class Points,نقاط الفصول
+Class Servant,خادم فصل
+Class Supervisor,امين الفصل
+Class name,اسم الفصل
+Class page,صفحة الفصل
+Class points,نقاط الفصل
+Class points can't be edited. Reverse the entry and add a new one.,لا يمكن تعديل نقاط الفصل. الغ القيد واضف قيدا جديدا.
+Class points ranking,ترتيب نقاط الفصول
+Class points: {0},نقاط الفصل: {0}
+Class report,تقرير الفصل
+Class supervisor,امين الفصل
+Class total after,مجموع الفصل بعد
+Class {0} is not in the service / church given for {1}.,الفصل {0} ليس ضمن الخدمه / الكنيسه المحدده لـ {1}.
+Classes,الفصول
+Classes ({0}),الفصول ({0})
+Classes by attendance,الفصول حسب الحضور
+Classes ranked,ترتيب الفصول
+Classes to look at,فصول تحتاج متابعه
+Classes to look at ({0}),فصول تحتاج متابعه ({0})
+"Classes with no recent meeting, little follow-up, students absent twice or no servants",فصول بلا اجتماع حديث، او افتقاد قليل، او طلاب غائبون مرتين، او بلا خدام
+Classes' attendance,حضور الفصول
+Clear,مسح
+Close,اغلاق
+Code,الكود
+Code by e-mail,رمز عبر البريد الالكترونى
+Color,اللون
+Communication,التواصل
+Competes on,التنافس على
+Competing classes,الفصول المتنافسه
+Competition,المسابقه
+Competitions,المسابقات
+Completed,مكتمل
+Computed from the dates,محسوب من التواريخ
+Confession Father,اب الاعتراف
+Confirm,تاكيد
+Connections,الارتباطات
+Contact,التواصل
+Contact Details,بيانات التواصل
+Contact Method,وسيلة التواصل
+Contact details,بيانات التواصل
+Coptic Data codes,رموز Coptic Data
+Correction,تصحيح
+Corrects,يصحح
+Country,الدوله
+Create,انشاء
+Criteria,المعيار
+Current,الحالى
+Current password,كلمة المرور الحاليه
+Current year,السنه الحاليه
+Customize the report,تخصيص التقرير
+Daily,اليوميات
+Date,التاريخ
+Date of Birth,تاريخ الميلاد
+Date of birth,تاريخ الميلاد
+Day,اليوم
+Deacon,شماس
+"Deacon rank, or empty",رتبة الشموسيه، او اتركه فارغا
+Default Points,النقاط الافتراضيه
+Default layout,التنسيق الافتراضى
+Delete,حذف
+Delete account,حذف الحساب
+"Delete {0}'s account for good? His login, enrollments, attendance, follow-ups and points go with it.",حذف حساب {0} نهائيا؟ سيحذف معه حساب دخوله وتسجيلاته وحضوره وافتقاده ونقاطه.
+"Deletes his profile, his login, his enrollments and assignments, attendance, follow-ups and points. It can't be undone.",يحذف ملفه وحساب دخوله وتسجيلاته وتكليفاته وحضوره وافتقاده ونقاطه. لا يمكن التراجع عن ذلك.
+Description,الوصف
+Desktop,سطح المكتب
+Details,التفاصيل
+Device,الجهاز
+Diocese,الايبارشيه
+Diocese Admin,مسؤول الايبارشيه
+Diocese Name,اسم الايبارشيه
+Dioceses,الايبارشيات
+Discard,تجاهل
+Document,المستند
+Document type,نوع المستند
+Done,تم
+Done / due,المنجز / المطلوب
+Draft,مسوده
+Draft saved,تم حفظ المسوده
+"Drag a piece to its place and − takes it off. Drag its corner to make it bigger or smaller, or tap the corner for its sizes.",اسحب اى جزء الى مكانه، و − يزيله. اسحب ركنه لتكبيره او تصغيره، او اضغط على الركن لاختيار مقاسه.
+"Drag a row to change the order. The first servant leads the next meeting, then each in turn.",اسحب الصف لتغيير الترتيب. يقدم الخادم الاول درس الاجتماع القادم، ثم كل خادم فى دوره.
+Due,المطلوب
+E-mail,البريد الالكترونى
+Each meeting's attendance and lesson,حضور كل اجتماع ودرسه
+"Each servant follows up the students ticked for him on the class's Lesson leaders and follow-up table, once a week.",يفتقد كل خادم المخدومين المحددين له فى جدول دور الشرح والافتقاد الخاص بالفصل، مره كل اسبوع.
+"Each servant's follow-up, or only the students given to you",افتقاد كل خادم، او المخدومين المكلف بهم فقط
+Earlier,سابقا
+Edit,تعديل
+Edit Profile,تعديل الملف الشخصى
+Edit my details,تعديل بياناتى
+Edit the meeting day,تعديل يوم الاجتماع
+Email,البريد الالكترونى
+Empty = available everywhere,فارغ = متاح فى كل مكان
+Enabled,مفعل
+End,النهايه
+End Date,تاريخ الانتهاء
+End Reason,سبب الانتهاء
+End Time,وقت الانتهاء
+End date can't be before start date,لا يمكن ان يكون تاريخ الانتهاء قبل تاريخ البدء
+End this assignment,انهاء هذا التكليف
+End this enrollment,انهاء هذا التسجيل
+End {0} as {1} in {2},انهاء {0} بصفة {1} فى {2}
+End {0} as {1}?,انهاء {0} بصفة {1}؟
+Ended,منتهى
+Ended as,انتهى بـ
+Ends {0},ينتهى {0}
+Enroll,تسجيل
+Enrolled,مسجل
+Enrollment,التسجيل
+Enrollments,التسجيلات
+Enrollments are history; end them instead of deleting.,التسجيلات جزء من السجل التاريخى؛ قم بانهائها بدلا من حذفها.
+Entry,القيد
+"Every call and visit, who was reached and who wasn't",كل مكالمه وزياره، ومن تم التواصل معه ومن لم يتم
+Every class is on track,كل الفصول منتظمه
+"Every number, to call or message",جميع الارقام، للاتصال او المراسله
+Every student,جميع المخدومين
+Every student in this class is in your follow-up list.,جميع مخدومى هذا الفصل فى قائمة افتقادك.
+Every student was reached,تم التواصل مع جميع المخدومين
+Every widget is on Home already.,كل الادوات موجوده فى الرئيسيه بالفعل.
+Everyone,الجميع
+Excused,معتذر
+Expires On,ينتهى فى
+Expires on,ينتهى فى
+Expiry can't be before publishing time.,لا يمكن ان يكون الانتهاء قبل وقت النشر.
+Export,تصدير
+Facebook,فيسبوك
+Family,الاسره
+Father,الاب
+Father E-mail,البريد الالكترونى للاب
+Father Mobile,هاتف الاب
+Father Name,اسم الاب
+Father's mobile,هاتف الاب
+Female,انثى
+Fill,ملء
+Filled from the class when empty,يملا من الفصل اذا كان فارغا
+Filter,تصفيه
+Filters,عوامل التصفيه
+Finished the class,انهى الفصل
+First Name,الاسم الاول
+First name,الاسم الاول
+First sign-in,اول دخول
+Fits its content,على قد محتواه
+Fixed order; promotion follows it,ترتيب ثابت؛ تتبعه الترقيه
+Follow-up,الافتقاد
+Follow-up & communication,الافتقاد والتواصل
+Follow-up & lesson leader,الافتقاد ودور الشرح
+Follow-up Assignment,تكليف افتقاد
+Follow-up Assignments,توزيع الافتقاد
+Follow-up Review,الافتقاد
+Follow-up Servant,خادم الافتقاد
+Follow-up by class,الافتقاد حسب الفصل
+Follow-up by class: {0} of {1} since the last meetings,الافتقاد حسب الفصل: {0} من {1} منذ اخر الاجتماعات
+Follow-up by servant,الافتقاد حسب الخادم
+Follow-up completion,نسبة اتمام الافتقاد
+Follow-up of {0},افتقاد {0}
+Follow-up saved,تم حفظ الافتقاد
+Follow-up servant,خادم الافتقاد
+Follow-up visits,زيارات الافتقاد
+Follow-ups This Week,افتقاد الاسبوع
+"Follow-ups by the servants over the last year, one square per follow-up period",افتقاد الخدام خلال العام الماضى، مربع لكل فترة افتقاد
+Followed up,تم افتقاده
+Followed up by,قام بالافتقاد
+Followed up since the last meeting,المخدومين الذين تم افتقادهم منذ اخر اجتماع
+Followed up since the last meeting: {0} of {1},المخدومين الذين تم افتقادهم منذ اخر اجتماع: {0} من {1}
+Followed up since the last meetings,المخدومين الذين تم افتقادهم منذ اخر الاجتماعات
+For,لـ
+Fourth Name,الاسم الرابع
+Fourth name,الاسم الرابع
+Frappe and every other app on this site,Frappe وكل التطبيقات الاخرى على هذا الموقع
+Friday,الجمعه
+From,من
+From @BotFather. Saving connects the bot to this site.,من @BotFather. الحفظ يربط البوت بهذا الموقع.
+From class,من فصل
+From his assignments below,من تكليفاته الموضحه ادناه
+From {0}. His points and history stay with that class.,من {0}. تبقى نقاطه وسجله مع ذلك الفصل.
+Full profile,الملف الكامل
+Full width,العرض كله
+Gender,النوع
+Get Students,جلب المخدومين
+Get Students fills this; untick anyone who stays,"يملا زر ""جلب المخدومين"" هذه القائمه؛ الغ تحديد من سيبقى"
+Give,منح
+Give points,منح نقاط
+Give the achievement to the other student as a new record.,امنح الانجاز للمخدوم الاخر كقيد جديد.
+Governorate,المحافظه
+Governorate Name,اسم المحافظه
+Governorate Supervisor,امين المحافظه
+Governorate and diocese,المحافظه والايبارشيه
+Governorates,المحافظات
+Grade,السنه الدراسيه
+Grade (Arabic),السنه الدراسيه (بالعربيه)
+Grade (English),السنه الدراسيه (بالانجليزيه)
+Grade /Academic Year,السنه الدراسيه
+Grades,المراحل الدراسيه
+Grades ({0}),السنوات الدراسيه ({0})
+Gray,رمادى
+Green,اخضر
+Group Award,جائزه جماعيه
+Guardian,ولى الامر
+Half,نصف
+Has no e-mail,ليس لديه بريد الكترونى
+"He already has a class in each of his services: use Move there, or add another service first.","لديه بالفعل فصل فى كل خدمه من خدماته: استخدم ""نقل"" هناك، او اضف خدمه اخرى اولا."
+He already has this role here.,لديه هذا الدور هنا بالفعل.
+He can also sign in with it,ويمكنه ايضا تسجيل الدخول به
+He doesn't serve in this class.,لا يخدم فى هذا الفصل.
+He is already {0} there.,هو بالفعل {0} هناك.
+"He is also in {0}, which isn't yours: he is only removed from {1}, and his account stays.",هو ايضا فى {0}، وهذا ليس من خدمتك: لذلك سيرفع من {1} فقط، ويبقى حسابه.
+He is enrolled in it; later changes are made in the Enrollments tab,هو مسجل فيه؛ تتم التعديلات اللاحقه من تبويب التسجيلات
+He isn't in any church yet: add him as Church Servant first.,ليس فى اى كنيسه بعد: اضفه كخادم كنيسه اولا.
+He isn't in any church yet: add the church first.,ليس فى اى كنيسه بعد: اضف الكنيسه اولا.
+He isn't in any service yet: add him as Service Servant first.,ليس فى اى خدمه بعد: اضفه كخادم خدمه اولا.
+He isn't in any service yet: add the service first.,ليس فى اى خدمه بعد: اضف الخدمه اولا.
+He serves nowhere now.,لا يخدم فى اى مكان حاليا.
+"He stays {0} there, from today.",يبقى {0} هناك، اعتبارا من اليوم.
+Height,الارتفاع
+Hidden ({0}),مخفى ({0})
+Hide,اخفاء
+His class in this service ends too.,ينتهى ايضا فصله فى هذه الخدمه.
+His login: the password is sent here,حساب دخوله: ترسل كلمة المرور الى هنا
+His role in this church,دوره فى هذه الكنيسه
+His role in this class,دوره فى هذا الفصل
+His role in this service,دوره فى هذه الخدمه
+His services and classes in this church end too.,تنتهى ايضا خدماته وفصوله فى هذه الكنيسه.
+Hobbies,هوايات
+Hold a card for late or excused.,اضغط مطولا على البطاقه للمتاخر او المعتذر.
+Hold a piece and drag it to its place; − hides it.,اضغط مطولا على اى جزء واسحبه الى مكانه، و − يخفيه.
+Home,الرئيسيه
+How many meetings,عدد الاجتماعات
+Icon,الايقونه
+"If this account has an e-mail, a code was sent to it. Enter it on the {0} page.",اذا كان لهذا الحساب بريد الكترونى فقد تم ارسال رمز اليه. ادخله فى صفحة {0}.
+"If this account has an e-mail, a code was sent to it. It works for 10 minutes.",اذا كان لهذا الحساب بريد الكترونى فقد تم ارسال رمز اليه. صالح لمدة 10 دقائق.
+"If you didn't ask for it, ignore this e-mail: your password stays as it is. Never share this code.",اذا لم تطلب هذا الرمز فتجاهل هذه الرساله، وستبقى كلمة المرور كما هى. لا تشارك هذا الرمز مع احد.
+Import,استيراد
+Import data,استيراد البيانات
+In Person,زياره
+In class now,فى الفصل حاليا
+In no church yet.,ليس فى اى كنيسه بعد.
+In no class,ليس فى اى فصل
+In no class now.,ليس فى اى فصل حاليا.
+In {0},فى {0}
+Inactive,غير نشط
+Inactive Since,غير نشط منذ
+Inactive ends all his assignments.,عدم النشاط ينهى جميع تكليفاته.
+Include excused,احتساب المعتذرين
+Indigo,نيلى
+Invalid action,اجراء غير صالح
+Invalid audience,جمهور غير صالح
+Invalid document type,نوع مستند غير صالح
+Invalid entry,قيد غير صالح
+Invalid language,لغه غير صالحه
+Invalid level,مستوى غير صالح
+Invalid role,دور غير صالح
+Invalid status,حاله غير صالحه
+Ip Address,عنوان IP
+Is Active,نشط
+Is Current,الحالى
+Is it one of these? Tap Add to put him in this class.,"هل هو احد هؤلاء؟ اضغط ""اضافه"" لوضعه فى هذا الفصل."
+It ends now (last day: yesterday). One that started today is removed as a correction.,ينتهى الان (اخر يوم: امس). وما بدا اليوم يحذف كتصحيح.
+It ends now. Ending a church or service ends what he has inside it too.,ينتهى الان. انهاء كنيسه او خدمه ينهى ايضا ما بداخلها.
+"It works once, for {0} minutes. Enter it on the {1} page.",يستخدم مره واحده خلال {0} دقائق. ادخله فى صفحة {1}.
+"It works once, for {0} minutes. Never share this code.",يستخدم مره واحده خلال {0} دقائق. لا تشارك هذا الرمز مع احد.
+Kept from the church's existing cards; generated only when empty,محفوظ من بطاقات الكنيسه الحاليه؛ ينشا فقط اذا كان فارغا
+Key,المفتاح
+Key ID,رقم المفتاح
+Kind,النوع
+Label (Arabic),الاسم (بالعربيه)
+Label (English),الاسم (بالانجليزيه)
+Language,اللغه
+Large,كبير
+Last 12 weeks,اخر 12 اسبوعا
+Last IP,اخر IP
+Last Seen,اخر ظهور
+Last day of service,اخر يوم خدمه
+Last meeting,اخر اجتماع
+Last: {0},الاخير: {0}
+Late,متاخر
+Latest entries,احدث القيود
+Latest points,احدث النقاط
+Leads it: {0},يشرحه {0}
+Led by {0},قدمه {0}
+Left,غادر
+Left the {0},غادر {0}
+Lesson,الدرس
+Lesson Leader,مقدم الدرس
+Lesson Leader Name,اسم مقدم الدرس
+Lesson Leader Rotation,ترتيب شرح الدروس
+Lesson Leader Rotation Servant,خادم فى ترتيب الشرح
+Lesson Rota,ترتيب شرح الدروس
+Lesson Rota and Follow-up,دور الشرح و تعيين الافتقاد
+Lesson Topic,موضوع الدرس
+Lesson by,قدم الدرس
+Lesson by {0},قدم الدرس {0}
+Lesson leader,مقدم الدرس
+Lesson leader turns,ادوار الشرح
+Lesson leaders and follow-up,دور الشرح والافتقاد
+Lesson topic,موضوع الدرس
+Level,المستوى
+List,القائمه
+"List / New: fixed values, e.g. {""status"": ""Active""}. Report: its filter fields, e.g. [{""fieldname"": ""class"", ""fieldtype"": ""Link"", ""options"": ""Sunday School Class""}] (a date default may be ""Today"" or ""Today-7"")","قائمه / جديد: قيم ثابته، مثل {""status"": ""Active""}. تقرير: حقول التصفيه الخاصه به، مثل [{""fieldname"": ""class"", ""fieldtype"": ""Link"", ""options"": ""Sunday School Class""}] (يمكن ان يكون التاريخ الافتراضى ""Today"" او ""Today-7"")"
+List: the records of a document type. New: a new record form. Screen: a screen built into the app. Report: a report with its filters,قائمه: سجلات نوع مستند. جديد: نموذج سجل جديد. شاشه: شاشه مدمجه فى التطبيق. تقرير: تقرير بعوامل التصفيه الخاصه به
+Load servants,تحميل الخدام
+Load students,تحميل المخدومين
+Log out,تسجيل الخروج
+Log out?,تسجيل الخروج؟
+Login,تسجيل الدخول
+Login & roles,الدخول والادوار
+Login account,حساب الدخول
+Logo,الشعار
+Logout,تسجيل الخروج
+Look,المظهر
+Looking for students already here…,جار البحث عن مخدومين موجودين…
+Main,الرئيسى
+Make church admin,تعيينه مسؤول الكنيسه
+Make church servant,تعيينه خادم كنيسه
+Make class servant,تعيينه خادم فصل
+Make class supervisor,تعيينه امين الفصل
+Make service servant,تعيينه خادم خدمه
+Make service supervisor,تعيينه امين الخدمه
+Make {0} {1} of {2}?,تعيين {0} {1} لـ {2}؟
+Male,ذكر
+Manage 3rd party apps,ادارة تطبيقات الطرف الثالث
+Manual,يدوى
+Manual Score,درجه يدويه
+Manual score,درجه يدويه
+Mark all as read,تعليم الكل كمقروء
+Marriage Date,تاريخ الزواج
+Max manual points a student can get in this class per week. 0 = no limit.,الحد الاقصى للنقاط اليدويه التى يحصل عليها المخدوم فى هذا الفصل اسبوعيا. 0 = بلا حد.
+Me,حسابى
+Medium,متوسط
+Meeting,الاجتماع
+Meeting Date,تاريخ الاجتماع
+Meeting Days,ايام الاجتماع
+Meeting Servant Attendance,حضور الخدام فى الاجتماع
+Meeting Student Attendance,حضور المخدومين فى الاجتماع
+Meeting Type,نوع الاجتماع
+Meeting days,ايام الاجتماع
+Meeting today,اجتماع اليوم
+Meeting today ({0}),اجتماع اليوم ({0})
+Meetings,الاجتماعات
+Meetings This Week,اجتماعات الاسبوع
+Meetings and Attendance,الاجتماعات والحضور
+Meetings in the last 12 weeks,الاجتماعات فى اخر 12 اسبوعا
+"Meetings over the last year, on his service's meeting days",الاجتماعات خلال العام الماضى، فى ايام اجتماع خدمته
+Message,الرساله
+Mine,افتقادى
+Minimum Role,الحد الادنى للدور
+"Minimum assignment role needed, within that person's own scope",الحد الادنى لدور التكليف المطلوب، ضمن نطاق هذا الشخص
+Mobile,الهاتف المحمول
+Monday,الاثنين
+Month,الشهر
+Monthly Attendance Sheet,كشف الحضور الشهرى
+Monthly attendance sheet,كشف الحضور الشهرى
+More,المزيد
+More ,المزيد
+Most points,الاكثر نقاطا
+Most points in the last 30 days,الاكثر نقاطا فى اخر 30 يوما
+Mother,الام
+Mother E-mail,البريد الالكترونى للام
+Mother Mobile,هاتف الام
+Mother Name,اسم الام
+Mother's mobile,هاتف الام
+Move,نقل
+Move a Whole Class,نقل فصل كامل
+Move here,نقل الى هنا
+Move on,نقل
+Move students,نقل المخدومين
+Move the class,نقل الفصل
+Move {0},نقل {0}
+Move {0} from {1},نقل {0} من {1}
+Move {0} from {1} to…,نقل {0} من {1} الى…
+Move {0} out of {1},اخراج {0} من {1}
+Move {0} students to {1}?,نقل {0} من المخدومين الى {1}؟
+Move {0} to {1} as {2}?,نقل {0} الى {1} بصفة {2}؟
+Moved,تم النقل
+Moved to another church,انتقل الى كنيسه اخرى
+Moved to another class,انتقل الى فصل اخر
+Moved to {0},انتقل الى {0}
+Moved with the class {0},انتقل مع الفصل {0}
+Mr,الاستاذ
+"Mr for a man, Mrs for a woman, until set",الاستاذ للرجل، والسيده للمراه، حتى يتم التحديد
+Mrs,السيده
+My Account,حسابى
+My Class,فصلى
+My Follow-up,افتقادى
+My account,حسابى
+My attendance,حضورى
+My churches,كنائسى
+My class,فصلى
+My classes,فصولى
+My details,بياناتى
+My follow-up,افتقادى
+My follow-up: {0} of {1},افتقادى: {0} من {1}
+My page,صفحتى
+My points,نقاطى
+My points in {0},نقاطى فى {0}
+My profile,ملفى
+My services,خدماتى
+My year,عامى
+Name,الاسم
+Name (Arabic),الاسم (بالعربيه)
+Name (English),الاسم (بالانجليزيه)
+Name of the Class / Service / Church / Governorate / Diocese (checked on save),اسم الفصل / الخدمه / الكنيسه / المحافظه / الايبارشيه (يتم التحقق عند الحفظ)
+Name or mobile,الاسم او رقم الهاتف
+New,جديد
+New Address,عنوان جديد
+New Contact,جهة اتصال جديده
+New announcement,اعلان جديد
+New class,فصل جديد
+New competition,مسابقه جديده
+New password,كلمة المرور الجديده
+New password again,تاكيد كلمة المرور الجديده
+New profile,ملف جديد
+New ui pages,الصفحات الجديده
+Next,التالى
+Next Index,الدور التالى
+Next lesson by,الدرس القادم يقدمه
+Next lesson by {0},الدرس القادم يقدمه {0}
+Next lesson leaders,مقدمو الدروس القادمه
+Next lessons,الدروس القادمه
+Next meeting,الاجتماع القادم
+Next: {0},القادم: {0}
+No,لا
+No Coptic Data account has this number. Ask your servant to add it to your profile.,لا يوجد حساب على Coptic Data بهذا الرقم. اطلب من خادمك اضافته الى ملفك.
+No academic years yet.,لا توجد سنوات دراسيه بعد.
+No active classes.,لا توجد فصول نشطه.
+No active services.,لا توجد خدمات نشطه.
+No active students in this class.,لا يوجد مخدومون نشطون فى هذا الفصل.
+No active {0} in this class.,لا يوجد {0} نشطون فى هذا الفصل.
+No address added yet,لم يضف عنوان بعد
+No announcements yet.,لا توجد اعلانات بعد.
+No attendance was taken.,لم يسجل الحضور.
+No church admin yet.,لا يوجد مسؤول للكنيسه بعد.
+No churches yet.,لا توجد كنائس بعد.
+No class points yet.,لا توجد نقاط للفصل بعد.
+No class supervisor yet.,لا يوجد امين فصل بعد.
+No class supervisor yet: tap Make class supervisor beside a servant below.,"لا يوجد امين فصل بعد: اضغط ""تعيينه امين الفصل"" بجوار احد الخدام ادناه."
+No class yet,لا يوجد فصل بعد
+No classes,لا توجد فصول
+No classes yet.,لا توجد فصول بعد.
+No classes.,لا توجد فصول.
+No competitions yet.,لا توجد مسابقات بعد.
+No contact added yet,لم تضف جهة اتصال بعد
+No grades yet.,لا توجد سنوات دراسيه بعد.
+No lesson leader,لا يوجد مقدم للدرس
+No lesson leader set,لم يحدد من يشرح الدرس
+No limit,بلا حد
+No login account yet.,لا يوجد حساب دخول بعد.
+No match.,لا توجد نتائج.
+No meeting days,لا توجد ايام اجتماع
+No meeting days: attendance can't be taken yet.,لا توجد ايام اجتماع: لا يمكن تسجيل الحضور بعد.
+No meeting has been recorded yet,لم يسجل اى اجتماع بعد
+No meeting since {0},لا اجتماع منذ {0}
+No meeting yet,لا اجتماع بعد
+No meetings in this period.,لا توجد اجتماعات فى هذه الفتره.
+No meetings this month.,لا توجد اجتماعات هذا الشهر.
+No meetings yet.,لا توجد اجتماعات بعد.
+No notifications yet.,لا توجد اشعارات بعد.
+No one found.,لم يتم العثور على احد.
+No other information yet,لا توجد بيانات اخرى بعد
+No phone numbers.,لا توجد ارقام هواتف.
+No points for attendance,لا نقاط للحضور
+No points given to the class yet.,لم تمنح نقاط للفصل بعد.
+No points in this period.,لا توجد نقاط فى هذه الفتره.
+No points yet.,لا توجد نقاط بعد.
+No servant,لا يوجد خادم
+No servants,بلا خدام
+No servants serve in this class yet.,لا يوجد خدام فى هذا الفصل بعد.
+No service supervisor yet.,لا يوجد امين خدمه بعد.
+No services yet.,لا توجد خدمات بعد.
+No standings yet,لا يوجد ترتيب بعد
+No students are given to you to follow up here. A supervisor chooses them on the Servants tab.,لم يكلف اليك افتقاد مخدومين هنا. يختارهم الامين من تبويب الخدام.
+No students are given to you to follow up.,لا يوجد مخدومين مكلف بافتقادهم.
+No students found.,لا يوجد مخدومين.
+No students given to him,لم يكلف بمخدومين
+No students ticked.,لم يحدد اى مخدوم.
+No students to follow up,لا يوجد مخدومون للافتقاد
+No students.,لا يوجد مخدومون.
+No topic yet,لا يوجد موضوع بعد
+No visits in this period.,لا توجد زيارات فى هذه الفتره.
+"No, add a new one",لا، اضف جديدا
+Nobody,لا احد
+Nobody is given students to follow up yet.,لم يكلف احد بافتقاد مخدومين بعد.
+Nobody serves here yet.,لا يخدم احد هنا بعد.
+Nobody was absent,لم يغب احد
+None,لا شىء
+Not a person,ليس شخصا
+Not at the last meeting,لم يحضروا الاجتماع الاخير
+Not at the last meeting ({0}),لم يحضروا اخر اجتماع ({0})
+Not editable here,غير قابل للتعديل هنا
+Not followed up,لم يتم افتقاده
+Not followed up yet,لم يتم افتقاده بعد
+"Not in a class, or the period is still running",ليس فى فصل، او ان الفتره لا تزال جاريه
+Not in a competition now.,ليس فى مسابقه حاليا.
+Not in any class now,ليس فى اى فصل حاليا
+Not permitted,غير مسموح
+Not reached yet ({0}),لم يتم التواصل معهم بعد ({0})
+Not saved,لم يحفظ
+Not serving anywhere now,لا يخدم فى اى مكان حاليا
+"Not taken yet: tick who came, then Save.",لم يسجل بعد: حدد من حضر، ثم احفظ.
+Not updated,لم يحدث
+Note (optional),ملاحظه (اختياريه)
+Notes,ملاحظات
+Nothing changed.,لم يتغير شىء.
+Nothing recorded,لا يوجد شىء مسجل
+Nothing to show now,لا شىء الان
+Nothing yet,لا شىء بعد
+Notifications,الاشعارات
+Notifications ({0} unread),الاشعارات ({0} غير مقروءه)
+Now {0},حاليا {0}
+On now,جار الان
+On the home screen,على الشاشه الرئيسيه
+On the roll,فى الكشف
+Only a current church or service can be moved here.,لا يمكن نقل الا الكنيسه او الخدمه الحاليه هنا.
+Only a current class can be moved.,لا يمكن نقل الا الفصل الحالى.
+"Signs in with his mobile, if he has one",يدخل برقم موبايله إن كان له موبايل
+Only a servant of his class can review his changes.,لا يراجع تعديلاته الا خادم من فصله.
+Only a servant of this class can follow up its students.,لا يفتقد مخدومى هذا الفصل الا خدامه.
+Only a service supervisor or above can change a servant's role in a class.,لا يغير دور الخادم فى الفصل الا امين الخدمه او من هو اعلى منه.
+Only a service supervisor or above can make a class supervisor.,لا يعين امين الفصل الا امين الخدمه او من هو اعلى منه.
+Only a student can ask to change his details here.,لا يطلب تعديل البيانات هنا الا المخدوم نفسه.
+Only administrators can assign governorate or diocese roles.,لا يمنح ادوار المحافظه او الايبارشيه الا المسؤولون.
+Only administrators can publish to a whole governorate or diocese.,لا ينشر لمحافظه او ايبارشيه كامله الا المسؤولون.
+Only for new Sunday School Student imports.,لاستيراد المخدومين الجدد فقط.
+Only the servant's service supervisor (or above) can move him to another church or service.,لا ينقل الخادم الى كنيسه او خدمه اخرى الا امين خدمته (او من هو اعلى منه).
+Only {0} meetings so far,{0} اجتماعات فقط حتى الان
+Open in My class,فتح فى فصلى
+Open the announcement,فتح الاعلان
+Open the enrollment,فتح التسجيل
+Open the full form,فتح النموذج الكامل
+Open the meeting,فتح الاجتماع
+"Open the {0} it belongs to, then tap +",افتح {0} التابع له، ثم اضغط +
+Optional,اختيارى
+Or a new servant,او خادم جديد
+Or a new student,او مخدوم جديد
+Or another amount,او قيمه اخرى
+Orange,برتقالى
+Order,الترتيب
+Order inside its group,الترتيب داخل مجموعته
+Other,اخرى
+Other Churches,كنائس اخرى
+Other Services,خدمات اخرى
+Other information,بيانات اخرى
+"P = Present, L = Late, E = Excused, A = Absent. Only submitted meetings are counted.",ح = حاضر، م = متاخر، ع = معتذر، غ = غائب. تحتسب الاجتماعات المعتمده فقط.
+Parent,ولى الامر
+Parent E-mail,البريد الالكترونى لولى الامر
+Parent Mobile,هاتف ولى الامر
+Parent Name,اسم ولى الامر
+Password Reset,تغيير كلمة المرور
+Password size exceeded the maximum allowed size.,كلمة المرور تتجاوز الطول المسموح به.
+Pending,قيد الانتظار
+People,الاشخاص
+Per meeting,لكل اجتماع
+Period,المده
+Period Start,بداية الفتره
+Permission Change,تغيير صلاحيه
+Phone,الهاتف
+Phone Call,مكالمه هاتفيه
+Phone app tools,ادوات تطبيق الهاتف
+Phone notifications (Apple),اشعارات الموبايل (ابل)
+Phones signed in,الهواتف المسجله الدخول
+Pick a different class to move to.,اختر فصلا اخر للنقل اليه.
+Pick the class first.,اختر الفصل اولا.
+Pink,وردى
+Platform,المنصه
+Please sign in,يرجى تسجيل الدخول
+Point Category,تصنيف النقاط
+Points,النقاط
+Points Per Attendance,النقاط لكل حضور
+Points This Week,نقاط الاسبوع
+Points Transaction,حركة نقاط
+Points can't be edited. Reverse the entry and add a new one.,لا يمكن تعديل النقاط. الغ القيد واضف قيدا جديدا.
+Points can't be zero.,لا يمكن ان تكون النقاط صفرا.
+Points for attendance,نقاط الحضور
+Points for {0},نقاط لـ {0}
+Points given,النقاط الممنوحه
+Points given to the class,النقاط الممنوحه للفصل
+Points per meeting,النقاط لكل اجتماع
+Points rules,قواعد النقاط
+Points: each class's Class Points in the dates. Attendance rate: its students' attendance. Follow-up completion: the servants of these classes compete on following up their students. Manual score: you enter each class's score.,النقاط: نقاط كل فصل خلال التواريخ المحدده. نسبة الحضور: حضور مخدوميه. نسبة اتمام الافتقاد: يتنافس خدام هذه الفصول فى افتقاد مخدوميهم. الدرجه اليدويه: تدخل انت درجة كل فصل.
+"Positive to add, negative to deduct",موجب للاضافه، سالب للخصم
+"Possible existing student(s): {0}. Link the existing profile, or confirm this is a new person.",مخدوم (مخدومون) قد يكون موجودا: {0}. اربط الملف الموجود، او اكد ان هذا شخص جديد.
+Present,حاضر
+Previous,السابق
+Previous Enrollment,التسجيل السابق
+Profile changes to approve ({0}),تعديلات بيانات بانتظار الموافقه ({0})
+Profile of {0},بيانات {0}
+Promoted,تمت الترقيه
+Publish,نشر
+Publish On,تاريخ النشر
+Publish on,تاريخ النشر
+Published,منشور
+Published By,نشره
+Purple,بنفسجى
+"Put Home back to its first widgets, order and sizes? It is kept when you tap Done.",اعاده الرئيسيه الى ادواتها وترتيبها واحجامها الاصليه؟ يحفظ ذلك عند الضغط على تم.
+Put back the first order,اعاده الترتيب الاصلى
+QR Code,رمز QR
+Rank,الترتيب
+Rank by,الترتيب حسب
+Rank {0} of {1},الترتيب {0} من {1}
+Reach them before the next meeting,تواصل معهم قبل الاجتماع القادم
+Reason,السبب
+Receive code,استلام الرمز
+Record,تسجيل
+Red,احمر
+Reference Doctype,نوع المستند المرتبط
+Reference Name,المستند المرتبط
+Regular,منتظم
+Reject,رفض
+Rejected,مرفوض
+Remarks,ملاحظات
+Remove,ازاله
+Remove from this class,ازالته من هذا الفصل
+Remove {0} from the meeting days?,ازالة {0} من ايام الاجتماع؟
+Remove {0} from this class? His time here stays in the history.,ازالة {0} من هذا الفصل؟ تبقى فترته هنا فى السجل.
+Removed,تمت الازاله
+Removed here; still in {0},رفع من هنا؛ ما زال فى {0}
+Report,التقرير
+Reports,التقارير
+Reset Password,تغيير كلمة المرور
+Resolved scope,النطاق
+Resolved scope (for filters),النطاق (للتصفيه)
+Rest of the Class,باقى الفصل
+Restore,استعاده
+Reversal of {0},الغاء {0}
+Reverse,الغاء
+Reversed,ملغى
+Reversed By,الغاه
+Reversed by,الغاه
+Reverses,يلغى
+Review,مراجعه
+Review Date,تاريخ المراجعه
+Review Note,ملاحظة المراجعه
+Review Notes,ملاحظات المراجعه
+Reviewed By,راجعه
+Reviewed On,تاريخ المراجعه
+Revoked,ملغى
+Role,الدور
+Roles,الادوار
+Roles & Permissions,الادوار والصلاحيات
+Roles and permissions are managed on the user:,تدار الادوار والصلاحيات من صفحة المستخدم:
+Roles are visible to administrators only.,الادوار ظاهره للمسؤولين فقط.
+Rotation order,ترتيب الادوار
+Row {0},الصف {0}
+Row {0}: {1} doesn't serve in this class,الصف {0}: {1} لا يخدم فى هذا الفصل
+Row {0}: {1} is in another service; classes compete within one service.,الصف {0}: {1} فى خدمه اخرى؛ تتنافس الفصول داخل خدمه واحده.
+Row {0}: {1} is listed twice,الصف {0}: {1} مكرر
+Row {0}: {1} is marked inactive,الصف {0}: {1} غير نشط
+Row {0}: {1} is not enrolled in this class,الصف {0}: {1} غير مسجل فى هذا الفصل
+SS Academic Year,السنه الدراسيه
+SS Audit Log,سجل التغييرات
+SS Capability Rule,قاعدة صلاحيه
+SS Device,جهاز
+SS Mobile Tool,اداة الهاتف
+Saturday,السبت
+Save,حفظ
+Save draft,حفظ كمسوده
+Save to see the new dates,احفظ لعرض التواريخ الجديده
+Saved,تم الحفظ
+Saved on this device: it is sent when you're online,تم الحفظ على هذا الجهاز، ويرسل عند الاتصال بالانترنت
+Schedule,المواعيد
+Scheduled,مجدول
+Scheduled / Active follow the dates; how it ended is set when it is ended,مجدول / نشط يتبعان التواريخ؛ وتحدد طريقة الانتهاء عند الانهاء
+School / College,مدرسه/كليه
+School or college,المدرسه او الكليه
+Scope,النطاق
+Scope Doctype,نوع النطاق
+Scope Type,نوع النطاق
+Scores,الدرجات
+Screen,شاشه
+Search,بحث
+Search servants by name or mobile,ابحث عن الخدام بالاسم او رقم الهاتف
+Second Name,الاسم الثانى
+Second name,الاسم الثانى
+Select all,تحديد الكل
+Send a notification to phones,ارسال اشعار الى الهواتف
+Send another code,ارسل رمزا اخر
+Send for approval,ارسال للموافقه
+Send me a code,ارسل لى رمزا
+Send me a code by e-mail,ارسل لى رمزا عبر البريد الالكترونى
+Send me a code on Telegram,ارسل لى رمزا على تليجرام
+Send push notification,ارسال اشعار
+Sequence,الترتيب
+Servant,الخادم
+Servant Assignment,تكليف خادم
+Servant Assignments,تكليفات الخدام
+Servant Church,كنيسة الخادم
+Servant Class,فصل الخادم
+Servant Image,صورة الخادم
+Servant Name,اسم الخادم
+Servant Service,خدمة الخادم
+Servant attendance,حضور الخدام
+Servant marked inactive,تم تعيين الخادم غير نشط
+Servant row {0}: {1} is listed twice,صف الخادم {0}: {1} مكرر
+Servants,الخدام
+Servants ({0}),الخدام ({0})
+Servants at the last meeting,الخدام فى اخر اجتماع
+Servants at the last meetings,الخدام فى اخر الاجتماعات
+Servants' attendance wasn't taken,لم يسجل حضور الخدام
+Serves now,يخدم حاليا
+Service,الخدمه
+Service Meeting Day,يوم اجتماع الخدمه
+Service Name,اسم الخدمه
+Service Servant,خادم خدمه
+Service Supervisor,امين الخدمه
+Service name,اسم الخدمه
+Service page,صفحة الخدمه
+Service servants ({0}),خدام الخدمه ({0})
+Service supervisors,امناء الخدمه
+Service {0} is not in the church given for {1}.,الخدمه {0} ليست ضمن الكنيسه المحدده لـ {1}.
+Services,الخدمات
+Services ({0}),الخدمات ({0})
+Services and classes,الخدمات والفصول
+Set by the system from the grade,يحددها النظام من السنه الدراسيه
+Set from the dates,يحدد من التواريخ
+Set from the role,يحدد من الدور
+Set on Submit,يحدد عند الاعتماد
+Set the service's Meeting Days,حدد ايام اجتماع الخدمه
+Settings,الاعدادات
+"Settings: who may do what, edit windows, points",الاعدادات: الصلاحيات، فترات التعديل، النقاط
+Share my number,مشاركه رقمى
+"Short unique code, e.g. MALAK-MANS",كود قصير مميز، مثل MALAK-MANS
+Shortcuts,اختصارات
+Show,عرض
+Show To Students,عرض للمخدومين
+Show all {0},عرض جميع {0}
+Shown on the phone's home until the user arranges his own,يظهر فى الشاشه الرئيسيه للهاتف حتى يرتبها المستخدم بنفسه
+Siblings,اخوه و اخوات
+Sign-in and password codes sent by your Telegram bot (telegram.py),رموز الدخول وكلمة المرور التى يرسلها بوت تليجرام
+Signed In On,تاريخ تسجيل الدخول
+Signed in on the phone app,مسجل الدخول على تطبيق الهاتف
+Since the last meeting,منذ اخر اجتماع
+Since {0},منذ {0}
+Size,المقاس
+Small,صغير
+Smaller,اصغر
+Smaller comes first,الاصغر اولا
+Smaller comes first; moving a class to a higher one counts as a promotion,الاصغر اولا؛ نقل فصل الى اعلى منه يحتسب ترقيه
+Something went wrong. Try again.,حدث خطا. حاول مره اخرى.
+Source,المصدر
+Special,خاص
+Spouse,الزوج او الزوجه
+Square only,مربع فقط
+Stable id the phones keep their home order by,معرف ثابت ترتب به الهواتف شاشتها الرئيسيه
+Stage,المرحله
+Standings,الترتيب
+Standings Html,الترتيب
+Start Date,تاريخ البدء
+Start Time,وقت البدء
+Start of the follow-up period this review counts for,بداية فترة الافتقاد التى تحتسب لها هذه المراجعه
+State,المحافظه
+Stats,الاحصائيات
+Status,الحاله
+Stopped coming,انقطع عن الحضور
+Streak,الاستمراريه
+Streak Bonus Points,نقاط مكافاة الاستمراريه
+Streak Length,طول الاستمراريه
+Streak bonus points,نقاط مكافاة الاستمراريه
+Streak length (meetings),طول الاستمراريه (بالاجتماعات)
+Structure,الهيكل
+Student,المخدوم
+Student Achievement,انجاز مخدوم
+Student Church,كنيسة المخدوم
+Student Class,فصل المخدوم
+Student Contact Details,بيانات التواصل
+Student Enrollment,تسجيل مخدوم
+Student Enrollment Tool,نقل فصل كامل
+Student Enrollment Tool Student,مخدوم فى النقل
+Student Image,صورة المخدوم
+Student Name,اسم المخدوم
+Student Profile Change,تعديل بيانات مخدوم
+Student Service,خدمة المخدوم
+Student added,تمت اضافة المخدوم
+Student attendance,حضور المخدومين
+Students,المخدومين
+Students and Servants,المخدومين والخدام
+Students at the last meeting,المخدومون فى اخر اجتماع
+Students at the last meetings,المخدومون فى اخر الاجتماعات
+Students see the standings,يرى المخدومون الترتيب
+Students with no number of their own or a parent's,طلاب بلا رقم لهم او لولى امرهم
+Students without a phone,طلاب بلا رقم تليفون
+Students without a phone ({0} of {1}),طلاب بلا رقم تليفون ({0} من {1})
+Students {0} follows up,المخدومون الذين يفتقدهم {0}
+Students' points,نقاط المخدومين
+Submit,اعتماد
+Submit attendance,اعتماد الحضور
+Submit this attendance? Points are awarded. It can still be changed until the meeting ends.,اعتماد هذا الحضور؟ ستمنح النقاط. ويمكن تعديله حتى نهاية الاجتماع.
+Submitted,معتمد
+Submitted By,اعتمده
+Submitted On,تاريخ الاعتماد
+Submitted attendance can't go back to draft.,لا يمكن اعادة الحضور المعتمد الى مسوده.
+Suggested: the next grade's class in the same service,مقترح: فصل السنه التاليه فى نفس الخدمه
+Summary,الملخص
+Sunday,الاحد
+Sunday School,مدارس الاحد
+Sunday School Announcement,اعلان
+Sunday School Class,الفصل
+Sunday School Meeting,الاجتماع
+Sunday School Servant,الخادم
+Sunday School Service,الخدمه
+Sunday School Settings,اعدادات مدارس الاحد
+Sunday School Student,المخدوم
+Take Attendance,تسجيل الحضور
+Take these points back from the class?,سحب هذه النقاط من الفصل؟
+"Tap Start to receive your Coptic Data code. The first time, share your number once.",اضغط ابدا لتستلم رمز Coptic Data. فى المره الاولى فقط شارك رقمك.
+"Tap Start, then share your number to receive your Coptic Data code.",اضغط ابدأ ثم شارك رقمك لاستلام رمز Coptic Data.
+"Tap a student for a point, hold and slide for any amount",اضغط على المخدوم لنقطه، او اضغط مطولا وحرك اصبعك لاختيار اى عدد
+Tap students to give points,اضغط على المخدومين لمنحهم نقاطا
+Teal,زيتى
+Team ID,رقم الفريق
+Telegram bot token,رمز بوت تليجرام
+Telegram bot username,اسم مستخدم بوت تليجرام
+Telegram codes,رموز تليجرام
+"Telegram opens: tap Start and the code comes there (the first time, share your number once).",سيفتح تيليجرام: اضغط ابدا وسيصلك الرمز هناك (فى المره الاولى شارك رقمك مره واحده).
+"Telegram opens: tap Start, then Receive code. The code comes there.",سيفتح تليجرام: اضغط Start (ابدأ)، ثم استلام الرمز. سيصلك الرمز هناك.
+"Telegram opens: tap Start, then Share my number. The code comes there.",سيفتح تليجرام: اضغط Start، ثم مشاركة رقمى. سيصلك الرمز هناك.
+Telegram webhook secret,سر ربط تليجرام
+That achievement belongs to another service.,هذا الانجاز تابع لخدمه اخرى.
+That achievement is no longer active.,هذا الانجاز لم يعد نشطا.
+That point category belongs to another service.,تصنيف النقاط هذا تابع لخدمه اخرى.
+The Telegram bot is connected.,تم ربط بوت تليجرام.
+The Telegram bot isn't set up yet.,لم يتم اعداد بوت تليجرام بعد.
+"The birthdays coming or just gone, to wish them",اعياد الميلاد القادمه او التى مرت، لتهنئتهم
+The class of a submitted meeting can't be changed.,لا يمكن تغيير فصل اجتماع معتمد.
+"The class's own score: positive to add, negative to deduct",درجة الفصل نفسه: موجب للاضافه، سالب للخصم
+The class's points and its place in the service,نقاط الفصل وترتيبه فى الخدمه
+"The classes by follow-up, attendance or points",الفصول حسب الافتقاد او الحضور او النقاط
+The classes from the fullest last meeting down,الفصول من الاعلى حضورا فى الاجتماع الاخير
+The classes that meet today,الفصول التى تجتمع اليوم
+The classes with the most points,الفصول الاكثر نقاطا
+The code comes on Telegram once you share your number with the bot. It works for 10 minutes.,يصلك الرمز على تليجرام بعد مشاركة رقمك مع البوت. صالح لمدة 10 دقائق.
+The code from the e-mail,الرمز الوارد فى البريد
+The code is wrong or has expired. Ask for a new one.,الرمز غير صحيح او انتهت صلاحيته. اطلب رمزا جديدا.
+The code you received,الرمز الذى وصلك
+The end date is before the start date.,تاريخ الانتهاء قبل تاريخ البدء.
+"The first servant leads the next meeting, then each in turn.",يقدم الخادم الاول درس الاجتماع القادم، ثم كل خادم فى دوره.
+The first time only: share your number so we know your account. Your code comes right after.,للمره الاولى فقط: شارك رقمك لنعرف حسابك، وسيصلك الرمز بعدها مباشره.
+The last meeting,اخر اجتماع
+The last {0} meetings,اخر {0} اجتماعات
+The latest announcements the students see,اخر الاعلانات التى يراها الطلاب
+The latest {0} of {1},احدث {0} من {1}
+The login: the password is sent here. Without it there is no login,حساب الدخول: ترسل كلمة المرور الى هنا. وبدونه لا يوجد دخول
+The move date {0} is before {1} joined the class ({2}).,تاريخ النقل {0} يسبق انضمام {1} الى الفصل ({2}).
+The next 2 weeks,الاسبوعين القادمين
+The next month,الشهر القادم
+The next week,الاسبوع القادم
+The password needs at least {0} characters.,يجب ان تتكون كلمة المرور من {0} احرف على الاقل.
+The past 2 weeks,الاسبوعين الماضيين
+The past month,الشهر الماضى
+The past week,الاسبوع الماضى
+The rest of the class is under {0}.,باقى الفصل موجود تحت {0}.
+The reviewing servant can't be changed.,لا يمكن تغيير الخادم المراجع.
+The running competitions and who leads them,المسابقات الجاريه ومن يتصدرها
+"The service has no meeting days yet, so no dates are shown.",لا توجد للخدمه ايام اجتماع بعد، لذلك لا تظهر تواريخ.
+The service has no meeting days yet.,لا توجد للخدمه ايام اجتماع بعد.
+The service's classes,فصول الخدمه
+The student is already in this class.,المخدوم موجود بالفعل فى هذا الفصل.
+The student is already there.,المخدوم موجود هناك بالفعل.
+The students given to you who are still to be followed up,الطلاب المكلف بافتقادهم ولم يفتقدوا بعد
+The students with the most points in the last 30 days,الطلاب الاكثر نقاطا فى اخر 30 يوما
+The students with the most points over the time you choose,المخدومون الاكثر نقاطا فى المده التى تختارها
+"The tabs used most, one tap away",الاقسام الاكثر استخداما بلمسه واحده
+The two new passwords are different.,كلمتا المرور الجديدتان غير متطابقتين.
+The whole church,الكنيسه بالكامل
+The whole service,الخدمه بالكامل
+These changes made offline were not saved:,لم يتم حفظ هذه التغييرات التي تمت بدون اتصال:
+These rows are not imported again. Tick the students whose profile should take the sheet's values; the others stay as they are.,لن يعاد استيراد هذه الصفوف. حدد المخدومين الذين يجب تحديث ملفاتهم بقيم الملف؛ ويبقى الباقون كما هم.
+They compete on,يتنافسون على
+Third Name,الاسم الثالث
+Third name,الاسم الثالث
+"This account signs in with a second step, which the phone app doesn't support yet.",يسجل هذا الحساب الدخول بخطوه ثانيه، لا يدعمها تطبيق الهاتف بعد.
+This assignment has already ended.,انتهى هذا التكليف بالفعل.
+This category is already used; make a new one for the other service.,هذا التصنيف مستخدم بالفعل؛ انشئ تصنيفا جديدا للخدمه الاخرى.
+This change was already reviewed.,تمت مراجعة هذا التعديل بالفعل.
+This class already has a meeting at that date and time.,لهذا الفصل اجتماع بالفعل فى نفس التاريخ والوقت.
+This enrollment has already ended.,انتهى هذا التسجيل بالفعل.
+This follow-up was done by,قام بهذا الافتقاد
+"This is your first sign-in. We send you a code by e-mail or Telegram, then you choose your password.",هذا اول دخول لك. نرسل لك رمزا عبر البريد الالكترونى او تليجرام، ثم تختار كلمة المرور.
+This is your first sign-in: get a code by e-mail or Telegram to choose your password.,هذا اول دخول لك: احصل على رمز عبر البريد الالكترونى او تليجرام لاختيار كلمة المرور.
+This isn't one of the service's meeting days. Add its Meeting Days to take attendance here.,هذا اليوم ليس من ايام اجتماع الخدمه. اضف ايام الاجتماع لتسجيل الحضور هنا.
+This meeting has ended ({0} to {1}): attendance can only be taken during the meeting.,انتهى هذا الاجتماع ({0} الى {1}): لا يسجل الحضور الا فى اثناء الاجتماع.
+This meeting is over: its attendance can't be changed.,انتهى هذا الاجتماع: لا يمكن تعديل حضوره.
+This meeting isn't one of this class's.,هذا الاجتماع لا يتبع هذا الفصل.
+This month,هذا الشهر
+This service already has a point category called {0}.,لدى هذه الخدمه بالفعل تصنيف نقاط باسم {0}.
+This service has no meeting days yet. Add them in the service (Meeting days) to take attendance.,لا توجد لهذه الخدمه ايام اجتماع بعد. اضفها فى الخدمه (ايام الاجتماع) لتسجيل الحضور.
+This service's classes side by side,فصول هذه الخدمه جنبا الى جنب
+"Those who missed each of the last meetings, to reach them",من غابوا عن كل الاجتماعات الاخيره، للتواصل معهم
+Thursday,الخميس
+Tick all,تحديد الكل
+Tick the students who move.,حدد المخدومين الذين سينتقلون.
+Ticking a student who is with another servant moves him here.,تحديد مخدوم مع خادم اخر ينقله الى هنا.
+Times absent in period,مرات الغياب فى الفتره
+Timestamp,الوقت
+Title,اللقب
+To,الى
+To class,الى فصل
+"To get your Coptic Data code, tap Receive code below and share your number.",للحصول على رمز Coptic Data، اضغط استلام الرمز بالاسفل وشارك رقمك.
+"To get your Coptic Data code, tap the button below to share your number.",للحصول على رمز Coptic Data، اضغط الزر بالاسفل لمشاركة رقمك.
+Today,اليوم
+Today · turns {0},اليوم · يكمل {0} عاما
+Token Hash,بصمة الرمز
+Transaction Date,تاريخ الحركه
+Transferred,تم التحويل
+Tuesday,الثلاثاء
+Unknown grade {0},سنه دراسيه غير معروفه {0}
+Unknown level,مستوى غير معروف
+Unknown report,تقرير غير معروف
+Untick anyone who stays. Their points and history stay with this class.,الغ تحديد من سيبقى. تبقى نقاطهم وسجلهم مع هذا الفصل.
+Upcoming,القادم
+Update,تحديث
+Update ticked and import the rest,تحديث المحددين واستيراد الباقى
+Updating students…,جار تحديث المخدومين…
+Use a minus sign to deduct,استخدم علامة السالب للخصم
+User,المستخدم
+Users,المستخدمين
+Users and logins,المستخدمون وحسابات الدخول
+View,عرض
+Visits,الزيارات
+Waiting for a servant to approve,بانتظار موافقة احد الخدام
+We send a six-digit code to {0}.,سنرسل رمزا من ست ارقام الى {0}.
+We send the code to the account's e-mail.,نرسل الرمز الى البريد الالكترونى للحساب.
+Wednesday,الاربعاء
+Week Start Day,اول ايام الاسبوع
+Weekday,يوم الاسبوع
+Weekly Points Limit,الحد الاسبوعى للنقاط
+Weekly points limit,الحد الاسبوعى للنقاط
+Weekly points limit for this class is {0}; {1} would go over it.,الحد الاسبوعى للنقاط فى هذا الفصل {0}؛ و{1} تتجاوزه.
+What happened,ماذا حدث
+What he has inside {0} ends too.,ينتهى ايضا ما لديه داخل {0}.
+What it opens,ما يفتحه
+WhatsApp,واتساب
+WhatsApp whom?,مراسلة من على واتساب؟
+When,متى
+Where,المكان
+Where he serves,مكان خدمته
+Which class do you want to enter?,اى فصل تريد الدخول اليه؟
+Which student?,اى مخدوم؟
+"Who came, meeting by meeting",من حضر فى كل اجتماع
+Who can do what,الصلاحيات
+Who explains the next lessons,من يشرح الدروس القادمه
+"Who has the most, and every point given",الاعلى نقاطا، وكل النقاط الممنوحه
+"Who missed meetings, to reach them",من غاب عن الاجتماعات، للتواصل معهم
+"Who sees it: pick the class, service, church… for the level above",من يراه: اختر الفصل او الخدمه او الكنيسه… للمستوى الاعلى
+Why,السبب
+Why reverse it?,لماذا تلغيه؟
+Width,العرض
+"With your current password, or a code by e-mail or Telegram",بكلمة المرور الحاليه، او برمز عبر البريد الالكترونى او تليجرام
+Withdraw,سحب
+Withdrawn,مسحوب
+"Without @, e.g. copticdata_bot",بدون @، مثل copticdata_bot
+Without any phone,بدون اى هاتف
+Write a note (a visit or other),اكتب ملاحظه (زياره او غيرها)
+Year,السنه
+Year Name,اسم السنه
+Yes,نعم
+Yesterday,امس
+You are not allowed to do this here ({0}).,غير مسموح لك بهذا الاجراء هنا ({0}).
+You aren't in a class yet.,لست فى اى فصل بعد.
+You can only assign roles below your own.,يمكنك منح ادوار اقل من دورك فقط.
+You can only submit your own follow-up reviews.,يمكنك اعتماد افتقادك فقط.
+You can't add servants to {0}.,لا يمكنك اضافة خدام الى {0}.
+You can't delete {0}'s account.,لا يمكنك حذف حساب {0}.
+You can't edit this student.,لا يمكنك تعديل هذا المخدوم.
+You can't open this {0}.,لا يمكنك فتح {0} هذا.
+You can't record attendance in this class.,لا يمكنك تسجيل الحضور فى هذا الفصل.
+You don't serve in any class yet.,لا تخدم فى اى فصل بعد.
+You followed up everyone given to you,افتقدت كل من كلفت بهم
+You'll need your password to sign in again.,ستحتاج كلمة المرور لتسجيل الدخول مره اخرى.
+Your Coptic Data code: {0},رمز Coptic Data الخاص بك: {0}
+Your Telegram is linked: your Coptic Data codes will come here.,تم ربط تليجرام: ستصلك رموز Coptic Data هنا.
+Your class,فصلك
+Your code to change your Coptic Data password:,رمز تغيير كلمة المرور الخاصه بك على Coptic Data:
+"Your details, and asking a servant to change them",بياناتك، وطلب تعديلها من خادم الفصل
+"Your details, photo and where you serve",بياناتك وصورتك واماكن خدمتك
+Your e-mail,بريدك الالكترونى
+Your e-mail or Telegram number,بريدك الالكترونى او رقمك على تليجرام
+Your e-mail or mobile,بريدك الالكترونى او رقم هاتفك
+"Your meeting days over the last year: green you came, red you were absent",ايام اجتماعاتك خلال العام الماضى: الاخضر حضرت، والاحمر غبت
+Your password is already set.,تم تعيين كلمة المرور الخاصه بك بالفعل.
+Your password was changed.,تم تغيير كلمة المرور.
+another account,حساب اخر
+by {0},بواسطة {0}
+correction,تصحيح
+draft,مسوده
+e.g. 2026-2027,مثل 2026-2027
+"e.g. Primary, Preparatory",مثل ابتدائى، اعدادى
+everyone,للكل
+followed up {0}/{1},تم افتقاد {0}/{1}
+from {0},من {0}
+later today,لاحقا اليوم
+nobody yet,لا احد بعد
+now,الان
+now in {0},حاليا فى {0}
+pts,نقطه
+reversed,ملغى
+servants,خدام
+since {0},منذ {0}
+students,مخدومين
+students reached,مخدومين تم التواصل معهم
+taken,مسجل
+this class,هذا الفصل
+until {0},حتى {0}
+upcoming,قادم
+visits,زيارات
+with {0},مع {0}
+{0} absent twice,{0} غابوا مرتين
+{0} active assignments,{0} تكليفات نشطه
+{0} added to {1},تمت اضافة {0} الى {1}
+{0} already has an active follow-up servant in this class.,لـ {0} خادم افتقاد نشط بالفعل فى هذا الفصل.
+{0} asks to change,{0} يطلب تعديل
+{0} bonus points every {1} meetings in a row,{0} نقاط مكافاه كل {1} اجتماعات متتاليه
+{0} can't sign in: {1} is already the login of {2}. Give {0} an e-mail of their own.,لا يمكن لـ {0} تسجيل الدخول: {1} هو حساب دخول {2} بالفعل. اعط {0} بريدا الكترونيا خاصا به.
+{0} changes made offline were saved,تم حفظ {0} تغيير تم بدون اتصال
+{0} classes · {1} students,{0} فصول · {1} مخدومين
+{0} created this profile,انشا {0} هذا الملف
+{0} doesn't serve in this class.,{0} لا يخدم فى هذا الفصل.
+{0} excused,{0} معتذرين
+{0} in {1},{0} فى {1}
+{0} is already in this {1}.,{0} موجود بالفعل فى {1} هذا.
+{0} is already in {1} in this service: use Move on that class instead.,"{0} موجود بالفعل فى {1} بهذه الخدمه: استخدم ""نقل"" من ذلك الفصل بدلا من ذلك."
+"{0} is already the login of {1}, so it isn't {2}'s login.",{0} هو حساب دخول {1} بالفعل، لذا لن يكون حساب {2}.
+"{0} is already the login of {1}, so {2} signs in with {3} only.",{0} هو حساب دخول {1} بالفعل، لذا يسجل {2} الدخول بـ {3} فقط.
+{0} is already {1} there since {2} ({3}).,{0} هو {1} هناك بالفعل منذ {2} ({3}).
+"{0} is also in {1}, which isn't yours. So he is only removed from {2}: his time there ends now, and his account stays. Remove him?",{0} ايضا فى {1}، وهذا ليس من خدمتك. لذلك سيرفع من {2} فقط: تنتهى خدمته هناك الان، ويبقى حسابه. هل تريد رفعه؟
+{0} is no longer in the class; get the students again.,{0} لم يعد فى الفصل؛ اعد جلب المخدومين.
+{0} is not an active student of this class.,{0} ليس مخدوما نشطا فى هذا الفصل.
+{0} isn't an e-mail address: write it as name@domain.com.,{0} ليس بريدا الكترونيا صالحا: اكتبه بالشكل name@domain.com.
+{0} late,{0} متاخرين
+{0} leaves {1},{0} يغادر {1}
+{0} meetings,{0} اجتماعات
+{0} meetings in a row,{0} اجتماعات متتاليه
+{0} meetings · {1} students · {2} attending on average,{0} اجتماعات · {1} مخدومين · {2} حاضرين فى المتوسط
+{0} needs an e-mail to sign in with.,يحتاج {0} الى بريد الكترونى لتسجيل الدخول.
+{0} new this month,{0} جدد هذا الشهر
+{0} numbers,{0} ارقام
+{0} of his {1} students,{0} من مخدوميه الـ {1}
+{0} of them match their profile already: nothing to change.,{0} منهم مطابقون لملفاتهم بالفعل: لا شىء للتعديل.
+{0} of {1},{0} من {1}
+{0} of {1} came,حضر {0} من {1}
+{0} of {1} came to the last meetings,حضر {0} من {1} اخر الاجتماعات
+{0} of {1} meetings,{0} من {1} اجتماعات
+{0} of {1} servants,{0} من {1} خدام
+{0} of {1} students,{0} من {1} مخدومين
+{0} of {1} students followed up,تم افتقاد {0} من {1} مخدومين
+{0} per student,{0} لكل مخدوم
+{0} points,{0} نقطه
+{0} points for {1},{0} نقاط لـ {1}
+{0} points per meeting attended,{0} نقاط لكل اجتماع يحضره
+{0} pts,{0} نقطه
+{0} selected,تم تحديد {0}
+{0} servants,{0} خدام
+{0} services · {1} classes,{0} خدمات · {1} فصول
+{0} still to follow up,{0} لم يتم افتقادهم بعد
+{0} students,{0} مخدومين
+{0} students in this sheet are already here,{0} من مخدومى هذا الملف موجودون بالفعل
+{0} students moved,تم نقل {0} مخدومين
+{0} students updated; {1} rows skipped,تم تحديث {0} مخدومين؛ وتخطى {1} صفوف
+{0} students · {1} servants,{0} مخدومين · {1} خدام
+{0} taking part,{0} مشاركين
+{0} visits,{0} زيارات
+{0} was removed from {1},تم رفع {0} من {1}
+{0} with no servant,{0} بدون خادم
+{0} y,{0} سنه
+{0} {1} does not exist,{0} {1} غير موجود
+{0} · turned {1},{0} · اتم {1}
+{0} · turns {1},{0} · يكمل {1} عاما
+{0}'s account was deleted,تم حذف حساب {0}
+{0}: {1} required.,{0}: {1} مطلوب.
+"{0}: {1} required. Tick ""Has no e-mail"" for one without an e-mail.","{0}: {1} مطلوب. حدد ""ليس لديه بريد الكترونى"" لمن ليس لديه بريد."
+"{field: new value}, as the student asked",{الحقل: القيمه الجديده}، كما طلب المخدوم
+Push token,عنوان الاشعارات
+Push environment,بيئه الاشعارات
+SS Notification,اشعار
+About (type),عن (النوع)
+Notified,تم الاشعار
+The whole {0}: {1},{0} بالكامل: {1}
+The class: {0},الفصل: {0}
+Some services,خدمات محدده
+Some classes,فصول محدده
+All app users,كل مستخدمى التطبيق
+App Users,مستخدمو التطبيق
+Choose at least one.,اختر واحدا على الاقل.
+You can't send to this audience.,لا يمكنك الارسال الى هؤلاء.
+Only administrators can send to all app users.,الارسال لكل مستخدمى التطبيق للمسؤولين فقط.
+Write the message…,اكتب الرساله…
+choose,اختر
+Attach,ارفاق
+Write a title and a message.,اكتب العنوان والرساله.
+Announcement title,عنوان الاعلان
+Publish now,النشر الان
+Now,الان
+Never,بدون انتهاء
+Ends,الانتهاء
+Tomorrow,غدا
+"This is open on the website only, not in the app",هذه الصفحه على الموقع فقط، وليست فى التطبيق
+Delete my account,حذف حسابى
+Delete my account?,حذف حسابى؟
+Wrong password,كلمة المرور غير صحيحه
+Your password,كلمة المرور
+"Your login, your profile and everything about you are deleted for good. This can't be undone.",سيتم حذف حسابك وملفك وكل ما يخصك نهائيا. لا يمكن التراجع.
+An administrator account can't be deleted here. Ask another administrator.,لا يمكن حذف حساب المسؤول من هنا. اطلب من مسؤول اخر.
+Check if he is already in the system,تأكد هل هو موجود بالفعل فى النظام
+Enter the names and the mobile or the date of birth. A name alone finds no one.,اكتب الاسم مع رقم الموبايل او تاريخ الميلاد. الاسم وحده لا يظهر احدا.
+Enter the mobile or the date of birth too.,اكتب رقم الموبايل او تاريخ الميلاد ايضا.
+No one found. You can create a new {0}.,لم يتم العثور على احد. يمكنك اضافه {0} جديد.
+Create new anyway,اضافه جديد على اى حال
+student,مخدوم
+servant,خادم
+He is already in another class of this service. Ask someone who looks after it to move him.,هو موجود بالفعل فى فصل اخر من هذه الخدمه. اطلب ممن يرعاها نقله.
+"This person is already in the system. Tap Add to put him in this class, or Create new anyway.",هذا الشخص موجود بالفعل فى النظام. اضغط اضافه لاضافته الى هذا الفصل، او اضافه جديد على اى حال.
+Find and add servant,بحث واضافه خادم
+Year first: 2014-05-23 (just type the digits),السنة اولا: 2014-05-23 (اكتب الارقام فقط)
+"Not a real date. Type the year first, like 2014-05-23.",هذا ليس تاريخا صحيحا. اكتب السنة اولا مثل 2014-05-23.
+"Day, month, year: 23-5-2014 (just type the digits)",اليوم ثم الشهر ثم السنه: 23-5-2014 (اكتب الارقام فقط)
+"Not a real date. Type the day, month, then year, like 23-5-2014.",هذا ليس تاريخا صحيحا. اكتب اليوم ثم الشهر ثم السنه مثل 23-5-2014.
+DD,يوم
+MM,شهر
+YYYY,سنه
+"Not a real date. Check the day, month and year.",هذا ليس تاريخا صحيحا. راجع اليوم والشهر والسنه.
+These people are already in the system,هؤلاء الاشخاص موجودون بالفعل فى النظام
+This person is already in the system,هذا الشخص موجود بالفعل فى النظام
+Is this him? Tap Add him to put him in this class instead of creating a duplicate.,هل هذا هو؟ اضغط اضافته لوضعه فى هذا الفصل بدلا من انشاء نسخه مكرره.
+Add him,اضافته
+"No, create a new one",لا، انشئ واحدا جديدا
+Add a servant,اضافه خادم
+Add him to a,اضافته الى
+You can't add servants here.,لا يمكنك اضافه خدام هنا.
+Only administrators or the diocese admin can assign governorate roles.,المسؤولون او مسؤول الايبارشيه فقط يمكنهم تعيين ادوار المحافظه.
+Only administrators can assign diocese roles.,المسؤولون فقط يمكنهم تعيين ادوار الايبارشيه.
+Approval list,قائمة الموافقات
+Waiting for approval,في انتظار الموافقة
+Nothing is waiting.,لا يوجد شيء في الانتظار.
+Decided,تم البت فيها
+Nothing decided yet.,لم يتم البت في شيء بعد.
+"He already serves in {0}. Its supervisor was asked, and he is added once they approve.",هو يخدم بالفعل في {0}. تم سؤال مسؤولها وسيضاف عند موافقته.
+{0} in {1} · asked by {2},{0} في {1} · بطلب من {2}
+Approval needed: {0},مطلوب موافقة: {0}
+{0} wants {1} to serve in {2} as {3}.,{0} يريد ان يخدم {1} في {2} بدور {3}.
+{0} in {1}: {2},{0} في {1}: {2}
+{0} {1}.,{0} {1}.
+approved,تمت الموافقة
+rejected,تم الرفض
+This request has already been decided.,تم البت في هذا الطلب من قبل.
+Batch,الدفعة
+Decided By,تم البت بواسطة
+Decided On,تاريخ البت
+Joins Service,ينضم الى الخدمة
+Place (name),المكان (الاسم)
+Requested By,طلب من
+Serves In (approves),يخدم في (يوافق)
+Servant Join Request,طلب انضمام خادم
+Arrival Time,وقت الحضور
+Merge Into Existing Login,دمج في الحساب الحالي
+"Your number is saved. Now ask for a code on the Coptic Data page, then tap Start here.",تم حفظ رقمك. اطلب الآن رمزا من صفحة Coptic Data ثم اضغط ابدأ هنا.
+"To get a code, ask for one on the Coptic Data page first.",لتحصل على رمز، اطلبه اولا من صفحة Coptic Data.
+Never share this code.,لا تشارك هذا الرمز مع احد.
+account,حساب
+an existing account,حساب موجود
+same {0},نفس {0}
+e-mail,البريد الالكترونى
+mobile,الموبايل
+{0}'s e-mail / mobile already signs in:,البريد الالكترونى / الموبايل الخاص بـ {0} مستخدم بالفعل لتسجيل دخول:
+E-mail / mobile already in use,البريد الالكترونى / الموبايل مستخدم بالفعل
+"They belong to more than one login, so he can't be merged. Change his e-mail or mobile.",انهما يخصان اكثر من حساب، لذلك لا يمكن دمجه. غير بريده الالكترونى او الموبايل.
+Merge into one account?,دمج فى حساب واحد؟
+"If you merge, the e-mail {0} and its current password will be used for both profiles.",عند الدمج، سيستخدم البريد الالكترونى {0} وكلمة المرور الحاليه له للملفين معا.
+"If you merge, that login's e-mail and current password will be used for both profiles.",عند الدمج، سيستخدم البريد الالكترونى وكلمة المرور الحاليه لذلك الحساب للملفين معا.
+"When signing in, the user chooses which profile to open, and can switch between them at the top.",عند تسجيل الدخول يختار المستخدم الملف الذى يفتحه، ويمكنه التنقل بينهما من اعلى الشاشه.
+The owner of that login is told about the merge.,سيتم ابلاغ صاحب ذلك الحساب بالدمج.
+Merge into one account,دمج فى حساب واحد
+Change the e-mail / mobile,تغيير البريد الالكترونى / الموبايل
+An existing account,حساب موجود
+Same {0},نفس {0}
+Separate from the shared account?,فصله عن الحساب المشترك؟
+{0} shares one login with {1}.,{0} يشترك فى حساب واحد مع {1}.
+"The accounts will no longer be merged: {0} will sign in with the new {1}, and choose a password for it with a code. The others keep the current login.",لن تبقى الحسابات مدمجه: سيسجل {0} الدخول بـ{1} الجديد، ويختار له كلمة مرور برمز. ويبقى الحساب الحالى للآخرين.
+Save and separate,حفظ وفصل
+{0} now has a login of his own; the others keep the shared one.,اصبح لـ{0} حساب خاص به، ويبقى الحساب المشترك للآخرين.
+{0} can only be merged into one other login.,يمكن دمج {0} فى حساب واحد آخر فقط.
+Which account do you want to enter?,اى حساب تريد الدخول اليه؟
+Your login opens more than one account. You can switch between them at the top at any time.,حسابك يفتح اكثر من ملف. يمكنك التنقل بينها من اعلى الشاشه فى اى وقت.
+Accounts,الحسابات
+Sort by,ترتيب حسب
+Name A–Z,الاسم من الالف الى الياء
+Name Z–A,الاسم من الياء الى الالف
+Newest first,الاحدث اولا
+Oldest first,الاقدم اولا
+Sons Of Light Sync Settings,اعدادات مزامنة ابناء النور
+Sons of Light account,حساب ابناء النور
+Username / email,اسم المستخدم / البريد الالكترونى
+Church ID,رقم الكنيسه
+API base URL,رابط الAPI
+Last sync run,اخر مزامنه
+Last Sync Status,حاله اخر مزامنه
+Last Sync Log,سجل اخر مزامنه
+Sync Direction,اتجاه المزامنه
+Never run,لم تعمل
+OK,حفظ
+Two-way,فى الاتجاهين
+OAuth client ID,رقم عميل OAuth
+OAuth client secret,سر عميل OAuth
+Max changes per run,اقصى عدد تغييرات لكل مرة
+Change or remove photo,تغيير الصوره او مسحها
+Remove photo,مسح الصوره
+Photo removed,تم مسح الصوره
+Photo,الصوره
+Fit the photo,ضبط الصوره
+Use photo,استخدام الصوره
+Zoom,تكبير
+"Drag to move the picture, slide to zoom.",اسحب لتحريك الصوره، وحرك الشريط للتكبير
+This file is not a picture.,هذا الملف ليس صوره
+The photo could not be uploaded. Try again.,تعذر رفع الصوره. حاول مره اخرى
+The number {0} was copied to the clipboard,تم نسخ الرقم {0} الى الحافظه
+Copy,نسخ
+It isn't your turn to lead the next meeting.,ليس دورك فى الشرح القادم.
+It is too late to excuse: tell the class supervisor.,فات وقت الاعتذار: اخبر مشرف الفصل.
+You already excused: the next servants are being asked.,لقد اعتذرت بالفعل: يتم الان سؤال الخدام التاليين.
+There is no other servant to ask.,لا يوجد خادم اخر لسؤاله.
+This request isn't yours.,هذا الطلب ليس لك.
+{0} already took the lead of this meeting.,{0} اخذ الشرح فى هذا الاجتماع بالفعل.
+This request is closed.,هذا الطلب مغلق.
+Can you lead the next meeting?,هل تستطيع الشرح القادم؟
+{0} can't lead the meeting on {1}. We suggest you lead it. Accept or refuse here.,{0} لا يستطيع الشرح فى اجتماع {1}. نقترح ان تشرح انت. وافق او ارفض من هنا.
+The meeting on {0} began with nobody taking the lead.,بدا اجتماع {0} دون ان يشرح فيه احد.
+Nobody to lead the meeting,لا يوجد من يشرح
+No servant could lead the meeting on {0} after {1} couldn't. Please choose who leads it.,لم يستطع اى خادم الشرح فى اجتماع {0} بعد اعتذار {1}. من فضلك اختر من يشرح.
+Lesson leader excuse,اعتذار قائد الشرح
+{0} can't lead the meeting on {1}. The next servants are being asked.,{0} لا يستطيع الشرح فى اجتماع {1}. يتم الان سؤال الخدام التاليين.
+You refused to lead the meeting on {0}.,لقد رفضت الشرح فى اجتماع {0}.
+Refused to lead,رفض الشرح
+{0} can't lead the meeting on {1}.,{0} لا يستطيع الشرح فى اجتماع {1}.
+You will lead the meeting on {0}.,الشرح عليك فى اجتماع {0}.
+{1} took the lead of the meeting on {0}.,{1} اخذ الشرح فى اجتماع {0}.
+{0} will lead the meeting on {1} instead of you.,الشرح على {0} فى اجتماع {1} بدلا منك.
+"{0} will lead the meeting on {1}, instead of {2}.",الشرح على {0} فى اجتماع {1} بدلا من {2}.
+Only the servant leading the next meeting can say this.,الخادم الذى يشرح فى الاجتماع القادم فقط يستطيع قول هذا.
+Write what the visual aid is.,اكتب ما هى وسيله الايضاح.
+Lesson prepared,تم التحضير
+{0} finished preparing the lesson for the meeting on {1}.,{0} انتهى من تحضير الدرس لاجتماع {1}.
+Visual aid prepared,تم تحضير وسيله الايضاح
+{0} prepared the visual aid for the meeting on {1}: {2},{0} حضر وسيله الايضاح لاجتماع {1}: {2}
+Excused servant,الخادم المعتذر
+Taken by,اخذه
+Start time,وقت البدايه
+Asked,تم السؤال
+"Servants asked, in turn",الخدام المسؤولون بالترتيب
+Asked at,وقت السؤال
+Meeting date,تاريخ الاجتماع
+Asking,جارى السؤال
+Refused,رفض
+Waiting,فى الانتظار
+Taken,تم الاخذ
+Closed,مغلق
+Lesson Leader Excuse,اعتذار قائد الشرح
+Lesson Leader Excuse Ask,سؤال اعتذار قائد الشرح
+Lesson Preparation,تحضير الدرس
+Lesson prepared at,وقت تحضير الدرس
+Visual aid,وسيله الايضاح
+Visual aid prepared at,وقت تحضير وسيله الايضاح
+Not asked yet,لم يسال بعد
+Accepted,وافق
+{0} will lead the meeting on {1}.,الشرح على {0} فى اجتماع {1}.
+Nobody could lead the meeting on {0}. The class supervisor will choose.,لم يستطع احد الشرح فى اجتماع {0}. سيختار مشرف الفصل.
+We suggest you lead it. The first to accept leads.,نقترح ان تشرح انت. اول من يوافق يشرح.
+Accept: I will lead,موافق: سوف اقود
+Refuse,رفض
+Excuse,اعتذار
+not asked yet,لم يسال بعد
+asked,تم سؤاله
+accepted,وافق
+refused,رفض
+closed,مغلق
+{0} excused from the next meeting.,{0} اعتذر عن الاجتماع القادم.
+Excuse from leading the next meeting?,الاعتذار عن الشرح القادم؟
+"The class supervisor is told, and the next servants are asked in turn to lead it instead of you.",سيبلغ مشرف الفصل، ويسال الخدام التاليون بالترتيب ليقودوه بدلا منك.
+The next servants are being asked.,يتم الان سؤال الخدام التاليين.
+The supervisors were told.,تم اخبار المشرفين.
+What is the visual aid?,ما هى وسيله الايضاح؟
+Push env,بيئة الاشعارات
+Push topic,موضوع الاشعارات
+iPhone push (Apple),اشعارات الايفون (ابل)
+APNs key (.p8 file),مفتاح APNs (ملف p8)
+APNs Key ID,معرف مفتاح APNs
+APNs Team ID,معرف فريق APNs
+APNs topic,موضوع APNs
+Order before,الترتيب السابق
+Undone,تم التراجع
+Undo,تراجع
+Take the lead again?,استلام الشرح مرة اخرى؟
+"You will lead the next meeting again, and the servants who were asked are told.",الشرح عليك فى الاجتماع القادم مرة اخرى، ويتم اخبار الخدام الذين تم سؤالهم.
+{1} took the lead again of the meeting on {0}.,{1} استلم الشرح مرة اخرى فى اجتماع {0}.
+{0} took the lead again of the meeting on {1}.,{0} استلم الشرح مرة اخرى فى اجتماع {1}.
+There is nothing to undo.,لا يوجد ما يمكن التراجع عنه.
+You lead the next meeting again.,الشرح عليك فى الاجتماع القادم مرة اخرى.
+Leader told,تم اخبار القائد
+Stop reminders,ايقاف التذكير
+Remind again from,التذكير مرة اخرى من
+Last reminded,اخر تذكير
+You lead the next meeting,الشرح عليك فى الاجتماع القادم
+You will lead the meeting on {0}. Remember to prepare the lesson and the visual aid.,الشرح عليك فى اجتماع {0}. تذكر ان تحضر الدرس ووسيلة الايضاح.
+Remember the next meeting,تذكير بالاجتماع القادم
+Reminder,تذكير
+"I know that you know that you lead the next meeting on {0}, and that you already prepared the lesson and the visual aid. This is just a reminder.",انا اعرف انك تعرف ان الشرح عليك فى اجتماع {0}، وانك حضرت الدرس ووسيلة الايضاح بالفعل. هذا مجرد تذكير.
+Remember that you lead the next meeting on {0}. The lesson and the visual aid are not prepared yet.,تذكر ان الشرح عليك فى اجتماع {0}. لم يتم تحضير الدرس ولا وسيلة الايضاح بعد.
+Remember that you lead the next meeting on {0}. The lesson is prepared; the visual aid is left.,تذكر ان الشرح عليك فى اجتماع {0}. تم تحضير الدرس، وباقى وسيلة الايضاح.
+Remember that you lead the next meeting on {0}. The visual aid is prepared; the lesson is left.,تذكر ان الشرح عليك فى اجتماع {0}. تم تحضير وسيلة الايضاح، وباقى الدرس.
+Remind me after 2 days,ذكرنى بعد يومين
+Don't remind me again,لا تذكرنى مرة اخرى
+You will be reminded on {0}.,سيتم تذكيرك يوم {0}.
+You will not be reminded again.,لن يتم تذكيرك مرة اخرى.
+Remember that you lead the meeting on {0}.,تذكر ان الشرح عليك فى اجتماع {0}.
+This reminder isn't yours.,هذا التذكير ليس لك.
+Accept,قبول
+Follow-up tab,تبويب المتابعة
+Reviews of students who were absent,مراجعة المخدومين الذين غابوا
+Each servant follows up specific students,كل خادم يتابع مخدومين محددين
+"Off: the class follows up its students together, with no student chosen per servant",اذا اغلقت: يتابع الفصل مخدوميه معا بدون تحديد مخدومين لكل خادم
+Lesson leader rota,جدول دور الشرح
+The order and dates of who leads each meeting,ترتيب وتواريخ من يشرح فى كل اجتماع
+Excuse button,زر الاعتذار
+The leader can excuse himself and others are asked,يستطيع القائد الاعتذار ويتم سؤال الاخرين
+Last day to excuse,اخر يوم للاعتذار
+The day before,اليوم السابق
+Two days before,قبلها بيومين
+Three days before,قبلها بثلاثة ايام
+Wait before asking the next servant,الانتظار قبل سؤال الخادم التالى
+Ask at once,اسأل فورا
+1 hour,ساعة
+3 hours,3 ساعات
+12 hours,12 ساعة
+Ask everyone at once from,اسأل الجميع مرة واحدة من
+1 day before,قبلها بيوم
+2 days before,قبلها بيومين
+3 days before,قبلها بثلاثة ايام
+Tell the supervisors at each step,اخبر المشرفين فى كل خطوة
+Preparation ticks,علامات التحضير
+The leader ticks the lesson and the visual aid as prepared,يضع القائد علامة على تحضير الدرس ووسيلة الايضاح
+Tell the supervisors when he ticks,اخبر المشرفين عندما يضع العلامة
+Reminders to the leader,تذكيرات للقائد
+"He is told when assigned, then each evening",يتم اخباره عند تكليفه ثم كل مساء
+Tell him as soon as he is assigned,اخبره فور تكليفه
+Every day (off: only the day before),كل يوم (اذا اغلقت: اليوم السابق فقط)
+Time of the reminder,وقت التذكير
+6 pm,6 مساء
+7 pm,7 مساء
+8 pm,8 مساء
+9 pm,9 مساء
+10 pm,10 مساء
+Attendance tab,تبويب الحضور
+Taking the students' attendance,تسجيل حضور المخدومين
+Tell the follow-up servant about repeated absence,اخبر خادم المتابعة بتكرار الغياب
+When a student misses several meetings in a row,عندما يغيب المخدوم عدة اجتماعات متتالية
+After how many meetings in a row,بعد كم اجتماع متتالى
+Points tab,تبويب النقاط
+Giving points to students,اعطاء نقاط للمخدومين
+Weekly points limit per student,الحد الاسبوعى للنقاط لكل مخدوم
+Allow taking points away,السماح بخصم النقاط
+Each meeting,كل اجتماع
+Meetings in a row,اجتماعات متتالية
+Points for each meeting attended,نقاط كل اجتماع حضره
+Meetings in a row to earn the bonus,عدد الاجتماعات المتتالية لنيل المكافأة
+e.g. 4 meetings without missing one,مثلا 4 اجتماعات بدون غياب
+Bonus points for the streak,نقاط مكافأة التتابع
+Bonus for attending every meeting,مكافأة حضور كل الاجتماعات
+Each month,كل شهر
+The whole year,السنة كلها
+A student who missed none gets it when the period ends,المخدوم الذى لم يغب يأخذها عند انتهاء الفترة
+Bonus points for perfect attendance,نقاط مكافأة الحضور الكامل
+Announcements tab,تبويب الاعلانات
+Sending announcements to the class,ارسال اعلانات للفصل
+Servants other services asked for,خدام طلبتهم خدمات اخرى
+Class settings,اعدادات الفصل
+Service settings,اعدادات الخدمة
+From the service,من الخدمة
+Use the service setting,استخدم اعداد الخدمة
+Start from,ابدأ من
+Simple,بسيط
+Standard,قياسى
+Full,كامل
+These settings are for this class only. A class follows its service until you change one here.,هذه الاعدادات لهذا الفصل فقط. يتبع الفصل خدمته الى ان تغير شيئا هنا.
+These are the defaults of every class in this service. A class can still change its own.,هذه الاعدادات الافتراضية لكل فصول هذه الخدمة. ويمكن لكل فصل تغيير اعداداته.
+Start from {0}?,البدء من {0}؟
+This switches the features on or off for everything below. Your options stay.,هذا يشغل او يغلق الخصائص التالية. وتبقى خياراتك كما هى.
+Apply,تطبيق
+You may not change these settings.,لا يمكنك تغيير هذه الاعدادات.
+These are set for each class.,هذه تحدد لكل فصل.
+Excusing is switched off for this class.,الاعتذار مغلق لهذا الفصل.
+Preparation is switched off for this class.,التحضير مغلق لهذا الفصل.
+Points are switched off for this class.,النقاط مغلقة لهذا الفصل.
+Taking points away is switched off for this class.,خصم النقاط مغلق لهذا الفصل.
+Repeated absence,غياب متكرر
+"{0} has missed {1} meetings in a row, the last on {2}.",{0} غاب {1} اجتماعات متتالية، اخرها يوم {2}.
+Perfect attendance,حضور كامل
+Perfect attendance bonus,مكافأة الحضور الكامل
+Perfect attendance bonus points,نقاط مكافأة الحضور الكامل
+Feature Setting,اعداد خاصية
+Class or service,الفصل او الخدمة
+Feature,الخاصية
+On,مفعل
+Options,الخيارات
+This class has no students yet.,لا يوجد مخدومون فى هذا الفصل بعد.
+A notification the moment he becomes the next leader.,يصله اشعار فى نفس لحظة ان يصبح هو القائد القادم.
+"A separate score for the class as a whole (for example a prize for the class), apart from the students' points. Off: it is hidden in this class.",نتيجة منفصلة للفصل كله (مثل جائزة للفصل)، بعيدا عن نقاط المخدومين. اذا اغلقت: تختفى من هذا الفصل.
+After how many missed meetings in a row,بعد كم اجتماع غاب فيها متتاليا
+Alert about students who keep missing,تنبيه عن المخدومين المتكرر غيابهم
+All the servants of the class,كل خدام الفصل
+Ask all the servants together from,اسأل كل الخدام معا ابتداء من
+Bonus points for those meetings in a row,نقاط المكافأة لهذه الاجتماعات المتتالية
+"Close to the meeting there is no time to wait, so from this day everyone is asked at the same time.",قرب الاجتماع لا يوجد وقت للانتظار، فمن هذا اليوم يتم سؤال الجميع فى نفس الوقت.
+For example 3: the alert is sent when a student misses his 3rd meeting in a row.,مثلا 3: يرسل التنبيه عندما يغيب المخدوم عن الاجتماع الثالث على التوالى.
+"For example 4: a student who attends 4 meetings in a row, without missing one, earns the bonus. 0 = no bonus.",مثلا 4: المخدوم الذى يحضر 4 اجتماعات متتالية بدون غياب ياخذ المكافأة. 0 = بدون مكافأة.
+Given automatically when the attendance is submitted. For example 2. 0 = none.,تعطى تلقائيا عند اعتماد الحضور. مثلا 2. 0 = بدون.
+Given each time a student completes the number of meetings above. It works together with the points for each meeting.,تعطى كل مرة يكمل فيها المخدوم عدد الاجتماعات المذكور. وتعمل مع نقاط كل اجتماع معا.
+Giving points to the students. Off: the tab is hidden and no points can be given.,اعطاء نقاط للمخدومين. اذا اغلقت: يختفى التبويب ولا يمكن اعطاء نقاط.
+How long before the meeting he can still excuse himself,كم يوما قبل الاجتماع يمكنه ان يعتذر
+Meetings in a row to earn a bonus,عدد الاجتماعات المتتالية لنيل مكافأة
+Most points the class can give in a week,اقصى نقاط يمكن للفصل اعطاؤها فى الاسبوع
+Off: he is reminded only on the day before the meeting.,اذا اغلقت: يتم تذكيره فى اليوم السابق للاجتماع فقط.
+On: a notification is sent when a student misses several meetings in a row. Off: no alerts.,عند التشغيل: يرسل اشعار عندما يغيب المخدوم عدة اجتماعات متتالية. عند الاغلاق: بدون تنبيهات.
+"On: a supervisor gives each servant his own students, and the Follow-up tab opens on ""My follow-up"". Off: nobody has his own students; every servant follows up the whole class.","عند التشغيل: يعطى المشرف كل خادم مخدومين خاصين به، ويفتح تبويب الافتقاد على ""افتقادى"". عند الاغلاق: لا يوجد مخدومون لكل خادم، وكل الخدام يفتقدون الفصل كله."
+"On: servants can remove points from a student (for example for bad behaviour). Off: points can only be given, never taken away.",عند التشغيل: يستطيع الخدام خصم نقاط من المخدوم (مثلا عند سوء السلوك). عند الاغلاق: يمكن اعطاء النقاط فقط ولا يمكن خصمها.
+"On: the servant is notified when he is given a meeting to lead, then reminded each evening until the meeting. Off: he gets no notifications.",عند التشغيل: يصل الخادم اشعار عند تكليفه بقيادة اجتماع، ثم يتم تذكيره كل مساء حتى الاجتماع. عند الاغلاق: لا تصله اشعارات.
+"On: the servant leading the next meeting sees two buttons, ""Lesson prepared"" and ""Visual aid prepared"". Off: no buttons.","عند التشغيل: يرى الخادم الذى يشرح فى الاجتماع القادم زرين: ""تم التحضير"" و""تم تحضير وسيلة الايضاح"". عند الاغلاق: بدون ازرار."
+"On: the servant whose turn it is can press Excuse, and the next servants are asked to take over. Off: there is no Excuse button.",عند التشغيل: يستطيع الخادم صاحب الدور الضغط على اعتذار، فيتم سؤال الخدام التاليين ليحل احدهم محله. عند الاغلاق: لا يوجد زر اعتذار.
+"On: the servants take turns leading the lesson, in a set order with dates. Off: no order or dates are kept, and the excuse, preparation and reminders below are off too.",عند التشغيل: يتناوب الخدام قيادة الدرس بترتيب محدد وتواريخ. عند الاغلاق: لا يحفظ ترتيب ولا تواريخ، وتغلق ايضا الاعتذار والتحضير والتذكيرات بالاسفل.
+Points for each meeting a student attends,نقاط كل اجتماع يحضره المخدوم
+Remind him every day,ذكره كل يوم
+Sending announcements to the servants and students of the class. Off: the tab is hidden.,ارسال اعلانات لخدام ومخدومى الفصل. اذا اغلقت: يختفى التبويب.
+Sent once a day at this time. A servant who prepared everything is reminded only on the day before.,يرسل مرة فى اليوم فى هذا الوقت. الخادم الذى حضر كل شىء يتم تذكيره فى اليوم السابق فقط.
+"Servants that other services ask for, waiting for approval. Off: the tab is hidden.",خدام طلبتهم خدمات اخرى وينتظرون الموافقة. اذا اغلقت: يختفى التبويب.
+Taking the students' attendance at each meeting. Off: the tab is hidden.,تسجيل حضور المخدومين فى كل اجتماع. اذا اغلقت: يختفى التبويب.
+The class and service supervisors are notified each time he ticks one.,يصل مشرفى الفصل والخدمة اشعار فى كل مرة يضع فيها علامة.
+"The class and service supervisors are notified when someone excuses, refuses, or takes the lesson.",يصل مشرفى الفصل والخدمة اشعار عندما يعتذر احد او يرفض او يأخذ الدرس.
+"The class supervisors are always told. ""The servant who follows him up"" needs students given to servants (see Follow-up).","يتم دائما اخبار مشرفى الفصل. ""الخادم الذى يفتقده"" يحتاج ان يكون المخدومون معطين للخدام (انظر الافتقاد)."
+The servant who follows him up,الخادم الذى يفتقده
+The servants are asked one at a time. This is how long to wait for an answer before the next one is asked too.,يتم سؤال الخدام واحدا واحدا. هذا هو وقت الانتظار للرد قبل سؤال التالى ايضا.
+The tab where servants record calls and visits to students who missed meetings. Off: the tab is hidden.,التبويب الذى يسجل فيه الخدام الاتصالات والزيارات للمخدومين الذين غابوا. اذا اغلقت: يختفى التبويب.
+"The total for all the students together. For example 50: once 50 points have been given in a week, no more can be given until the next week. 0 = no limit.",المجموع لكل المخدومين معا. مثلا 50: بعد اعطاء 50 نقطة فى الاسبوع لا يمكن اعطاء المزيد حتى الاسبوع التالى. 0 = بدون حد.
+Who is told,من يتم اخباره
+"This class can give {0} points a week; {1} have been given, so {2} more would go over it.",هذا الفصل يمكنه اعطاء {0} نقطة فى الاسبوع؛ تم اعطاء {1}، فاعطاء {2} اخرى يتجاوز الحد.
+Class points are switched off for this class.,نقاط الفصل مغلقة لهذا الفصل.
+{0} a week for the whole class,{0} فى الاسبوع للفصل كله
+"Tap Start to sign in to Coptic Data or to receive your code. The first time, share your number once.",اضغط ابدا لتدخل الى Coptic Data او لتستلم رمزك. فى المره الاولى فقط شارك رقمك.
+The first time only: share your number so we know your account.,للمره الاولى فقط: شارك رقمك لنعرف حسابك.
+This sign-in has expired. Tap Continue with Telegram in the app again.,انتهت محاولة الدخول. اضغط الدخول بتليجرام فى التطبيق مره اخرى.
+You are signed in. Go back to Coptic Data.,تم تسجيل الدخول. ارجع الى Coptic Data.
+Open Coptic Data,افتح Coptic Data
+Push Env,بيئة الاشعارات
+Push Token,عنوان الاشعارات
+Push Topic,موضوع الاشعارات
+Bot username,اسم مستخدم البوت
+Bot token,رمز البوت
+Grade System,نظام الصفوف
+Activity Type,نوع الخدمة
+Country Name,اسم الدولة
+City Name,اسم المدينة
+Area Name,اسم المنطقة
+System Name,اسم النظام
+Type Name,اسم النوع
+Sons of Light ID,معرف ابناء النور
+Sons of Light eparchy ID,معرف ايبارشية ابناء النور
+Sons of Light state ID,معرف محافظة ابناء النور
+Location,الموقع
+Contact & status,الاتصال والحالة
+Timezone,المنطقة الزمنية
+Users Limit,حد المستخدمين
+"This e-mail / mobile is a servant's login. Signing in with it opens the servant's account, and this student will have no login of his own. To avoid this, enter a father's or mother's mobile instead.",هذا البريد / رقم الموبايل هو حساب دخول لخادم. الدخول به يفتح حساب الخادم، ولن يكون لهذا المخدوم حساب دخول خاص به. لتجنب ذلك، أدخل رقم موبايل الأب أو الأم بدلًا منه.
+"This e-mail / mobile is a student's login. The servant has the priority: it becomes the servant's login and the student will have no login of his own. To avoid this, the student can use a father's or mother's mobile.",هذا البريد / رقم الموبايل هو حساب دخول لمخدوم. الأولوية للخادم: يصبح حساب الخادم، ولن يكون للمخدوم حساب دخول خاص به. لتجنب ذلك، يمكن للمخدوم استخدام رقم موبايل أبيه أو أمه.
+Bible reference,المرجع من الكتاب المقدس
+Cancelled,ملغي
+Class Lesson,درس الفصل
+Curriculum,المنهج
+Google Drive,جوجل درايف
+Image,صورة
+Is Cancelled,ملغي
+Lesson Date,تاريخ الدرس
+Lesson Link,رابط الدرس
+Lesson Title,عنوان الدرس
+Lessons,الدروس
+Link,رابط
+Link Type,نوع الرابط
+Links,الروابط
+Main points,النقاط الرئيسية
+Materials,المواد
+Memory verse,آية الحفظ
+Order in curriculum,الترتيب في المنهج
+PDF link,رابط PDF
+Selected links for this class,الروابط المختارة لهذا الفصل
+Sub Curriculum,المنهج الفرعي
+Time,الوقت
+Url,الرابط
+YouTube,يوتيوب
+No lessons yet.,لا توجد دروس بعد.
+Choose curriculum,اختيار المنهج
+Distribute lessons,توزيع الدروس
+{0} lessons placed on the class's meetings,تم وضع {0} درسًا على اجتماعات الفصل
+Only a class supervisor or above can choose the curriculum.,يمكن لأمين الفصل أو من هو أعلى فقط اختيار المنهج.
+This curriculum has no lessons.,هذا المنهج لا يحتوي على دروس.
+Photo link,رابط الصورة
+Upcoming next meeting,القادم - الاجتماع القادم
+Replaced,تم التغيير
+Change this lesson only,تغيير الدرس فقط
+No upcoming lesson to change.,لا يوجد درس قادم لتغييره.
+No other lesson fits this day.,لا يوجد درس آخر مناسب لهذا اليوم.
+Suggested from the same curriculum: no other curriculum is set up for this grade.,مقترح من نفس المنهج: لا يوجد منهج آخر لهذه المرحلة.
+Change lesson,تغيير الدرس
+Replaced {0} by {1},تم استبدال {0} بـ {1}
+Only a class supervisor or above can change a lesson.,يمكن لأمين الفصل أو من هو أعلى فقط تغيير الدرس.
+This lesson is not in this class.,هذا الدرس ليس في هذا الفصل.
+This is already the lesson.,هذا هو الدرس الحالي بالفعل.
+Lesson not found.,الدرس غير موجود.
+Replaced lesson,الدرس المستبدل
+Replaced by,تم التغيير بواسطة
+Replaced on,تاريخ التغيير
+Upcoming ...,القادم ...
+PDF on Drive,PDF على جوجل درايف
+Not allowed,غير مسموح
+Open the whole church,افتح الكنيسه كلها
+Open the whole service,افتح الخدمه كلها
+Search for a class,ابحث عن فصل
+No class found.,لا يوجد فصل بهذا الاسم.
+class,فصل
+classes,فصول
+service,خدمه
+services,خدمات
+My follow-up since the last meeting,افتقادى منذ آخر اجتماع
+"How many students you followed up since the last meeting, and how many of those given to you",كم مخدوما افتقدت منذ آخر اجتماع، وكم من المخدومين الموكلين اليك
+Still to follow up,لم يفتقدوا بعد
+"The students no one has followed up since the last meeting, to call them",المخدومون الذين لم يفتقدهم احد منذ آخر اجتماع، لتتصل بهم
+New students,مخدومون جدد
+The students who joined in the last 30 days,المخدومون الذين انضموا فى آخر 30 يوما
+Next lesson,الدرس القادم
+"The coming lesson: its title, day and verse",الدرس القادم: عنوانه ويومه وآيته
+You followed up {0} since {1},افتقدت {0} منذ {1}
+Everyone was followed up,تم افتقاد الجميع
+Open,فتح
+Of the students given to you · since {0},من المخدومين الموكلين اليك · منذ {0}
+Students you followed up since {0},مخدومين افتقدتهم منذ {0}
+You followed up {0} in all,افتقدت {0} فى المجمل
+Still to follow up ({0}),لم يفتقدوا بعد ({0})
+Still to follow up ({0} of {1}),لم يفتقدوا بعد ({0} من {1})
+With {0},مع {0}
+New students ({0}),مخدومون جدد ({0})
+Joined {0},انضم {0}
+His roles,أدواره
+Not granted,غير مفعل
+Sons Of Light Sync State,حالة المزامنة مع أبناء النور
+Person,شخص
+Visit,افتقاد
+Sons of Light class,فصل أبناء النور
+Last agreed,آخر اتفاق
+Last Error,آخر خطأ
+Snapshot,اللقطة
+Reached,تم الوصول
+Unticked: the servant tried but could not reach him,بدون علامة: حاول الخادم ولم يتمكن من الوصول إليه
+Ref Doctype,نوع المستند
+Ref Name,المستند
+Synced At,وقت المزامنة
+"Read only never changes anything on Sons of Light. Two-way keeps both apps the same: an edit on either side reaches the other, and when both changed the same thing the newer edit wins.",القراءة فقط لا تغيّر أي شيء في أبناء النور. المزامنة في الاتجاهين تجعل التطبيقين متطابقين: أي تعديل في أحدهما يصل إلى الآخر، وإذا تغيّر نفس الشيء في الاثنين يُعتمد التعديل الأحدث.
+"The sync refuses to create, update or delete more than this many Sons of Light records in one run (the rest wait for the next run) — so a bug here, or bad data in Coptic Data, can't bulk-change or bulk-delete their records.",ترفض المزامنة إنشاء أو تعديل أو حذف أكثر من هذا العدد من سجلات أبناء النور في المرة الواحدة (والباقي ينتظر المرة التالية) — حتى لا يؤدي خطأ هنا أو بيانات غير صحيحة في هذا التطبيق إلى تغيير أو حذف سجلاتهم بالجملة.
+Sons of Light,أبناء النور
+"Telegram didn't answer. The token is saved, and the bot will be connected automatically within an hour.",تليجرام لم يرد. تم حفظ الرمز، وسيتم ربط البوت تلقائيا خلال ساعة.
+{0} needs a mobile to sign in with.,{0} يحتاج رقم موبايل ليدخل به.
+"{0} is already the login of {1}, so {2} has no login of his own.",{0} هو حساب دخول {1} بالفعل، لذلك ليس لـ {2} حساب دخول خاص به.
+Lite mode,الوضع الخفيف
+For an old or slow phone: fewer effects and less drawn at once. Your offline data stays as it is.,للهاتف القديم او البطيء: تأثيرات اقل ورسم اقل دفعة واحدة. بياناتك بدون انترنت تبقى كما هي.
+Automatic,تلقائي
+Off,مغلق
+Deleted accounts class,صف الحسابات المحذوفة
+"Deleting a student or servant moves him to this class, in both apps, instead of deleting him; deleting him again from this class deletes him for good. Empty: delete deletes.",حذف مخدوم أو خادم ينقله إلى هذا الصف في التطبيقين بدلا من حذفه، وحذفه مرة أخرى من هذا الصف يحذفه نهائيا. إذا تُرك فارغا: الحذف يحذف.
+"{0} was moved to {1} instead of being deleted, here and on Sons of Light. Delete him again from that class to delete him for good.",تم نقل {0} إلى {1} بدلا من حذفه، هنا وفي أبناء النور. احذفه مرة أخرى من هذا الصف لحذفه نهائيا.
+Moved to deleted accounts,تم النقل إلى الحسابات المحذوفة
+Priest,كاهن
+Keep on the shared account,ابقاء على الحساب المشترك
+"{0} stays on the shared login and signs in with its {1} only. The new {2} is saved on his profile, but it is not used to sign in.",يبقى {0} على الحساب المشترك ويسجل الدخول بـ{1} فقط. يحفظ {2} الجديد فى ملفه لكن لا يستخدم لتسجيل الدخول.
+"{0} shares a login with others, so the new e-mail / mobile was saved on the profile only. To give him a login of his own, change it from his profile in the app and confirm.",{0} يشترك فى حساب مع آخرين، لذلك حفظ البريد الالكترونى / الموبايل الجديد فى الملف فقط. لاعطائه حساب خاص به، غيره من ملفه فى التطبيق ثم اكد.
+This account is shared with {0}. It signs in with the {1} only: an e-mail / mobile added here is saved on the profile but is not used to sign in.,هذا الحساب مشترك مع {0}. يسجل الدخول بـ{1} فقط: البريد الالكترونى / الموبايل الذى يضاف هنا يحفظ فى الملف لكن لا يستخدم لتسجيل الدخول.
+"{0}'s login is shared with others, so the new e-mail / mobile is saved on the profile only and is not used to sign in.",حساب {0} مشترك مع آخرين، لذلك حفظ البريد الالكترونى / الموبايل الجديد فى الملف فقط ولا يستخدم لتسجيل الدخول.
+When I sign in,عند تسجيل الدخول
+Ask me each time,اسألنى كل مرة
+The last one I used,اخر ملف استخدمته
+The servant profile first,ملف الخادم اولا
+This login opens more than one profile. Choose what opens when you sign in or open the app.,حسابك يفتح اكثر من ملف. اختر ما يفتح عند تسجيل الدخول او فتح التطبيق.
+"{0} shares a login with others, so an e-mail / mobile that already signs in to another account can't be used for him. Change it.",{0} يشترك فى حساب مع آخرين، لذلك لا يمكن استخدام بريد الكترونى / موبايل يسجل به حساب اخر. غيره.
+Gifts,المعرض
+Gift,الهديه
+Gift Item,هديه
+Gift Request,طلب هديه
+Gifts tab,تبويب المعرض
+"Gifts the students get with their points in this class: servants list them, students ask for them. Off: the tab is hidden for the servants and the students.",هدايا يحصل عليها المخدومين بنقاطهم فى هذا الفصل: الخدام يضيفونها والمخدومين يطلبونها. مغلق: يختفى التبويب عن الخدام والمخدومين.
+"Who can hand over, refuse or take back gifts",من يسلم الهدايا او يرفضها او يستردها
+"Only these servants can mark a gift delivered, refuse it or take it back (the points go back to the student). None chosen: every servant who can give points.",هؤلاء الخدام فقط يمكنهم تسليم الهديه او رفضها او استردادها (وترجع النقاط للمخدوم). لو لم يتم اختيار احد: كل خادم يستطيع اعطاء النقاط.
+No servants in this service yet.,لا يوجد خدام فى هذه الخدمه بعد.
+Gifts are switched off for this class.,الهدايا مغلقه لهذا الفصل.
+The points must be more than zero.,يجب ان تكون النقاط اكثر من صفر.
+Write the gift's name.,اكتب اسم الهديه.
+This gift isn't offered any more.,هذه الهديه لم تعد متاحه.
+Not enough points: this gift needs {0} and there are {1}.,النقاط غير كافيه: هذه الهديه تحتاج {0} والمتاح {1}.
+Only the servants chosen in the class settings can do this.,الخدام المختارون فى اعدادات الفصل فقط يمكنهم ذلك.
+This request is already {0}.,هذا الطلب بالفعل {0}.
+Gift: {0},هديه: {0}
+Gift given back: {0},استرجاع هديه: {0}
+Requested,الطلبات
+Delivered,تم التسليم
+Returned,تم الإرجاع
+Listings,القائمه
+Get for a student,اطلب لمخدوم
+Only servants who can give points add gifts.,الخدام الذين يمكنهم اعطاء النقاط فقط يضيفون الهدايا.
+Hidden,مخفى
+No gifts yet. Add the first with +.,لا توجد هدايا بعد. اضف اول هديه بزر +.
+Take back,استرداد
+Only the servants chosen in the class settings can hand over or refuse gifts.,الخدام المختارون فى اعدادات الفصل فقط يمكنهم تسليم الهدايا او رفضها.
+No requests waiting.,لا توجد طلبات فى الانتظار.
+History,السجل
+Nothing yet.,لا شىء بعد.
+got by a servant,طلبها خادم
+"For a student without the app: choose him, then the gift. His points are taken now.",لمخدوم ليس معه التطبيق: اختره ثم اختر الهديه. تخصم نقاطه فورا.
+{0} got {1}?,هل استلم {0} {1}؟
+It is marked delivered. It can still be taken back later.,ستسجل كمسلمه. يمكن استردادها لاحقا.
+Refuse {0}?,رفض {0}؟
+{0} points go back to {1}.,ترجع {0} نقطه الى {1}.
+Take {0} back?,استرداد {0}؟
+A gift for {0},هديه لـ {0}
+{0} has {1} points in this class.,لدى {0} {1} نقطه فى هذا الفصل.
+{0} more points needed,يحتاج {0} نقطه اخرى
+Not enough points.,النقاط غير كافيه.
+{0} for {1}?,{0} لـ {1}؟
+{0} of his {1} points are taken.,تخصم {0} من نقاطه الـ {1}.
+Get it,احصل عليها
+{0} got {1},استلم {0} {1}
+New gift,هديه جديده
+Shown to the students,تظهر للمخدومين
+Remove {0}?,حذف {0}؟
+"If a student already asked for it, it is only hidden so the history keeps it.",لو طلبها مخدوم من قبل، ستخفى فقط ليبقى السجل كما هو.
+Add photo,اضافه صوره
+No gifts in this class yet.,لا توجد هدايا فى هذا الفصل بعد.
+{0} more points,باقى {0} نقطه
+My gifts,هداياى
+points given back,رجعت النقاط
+You haven't asked for a gift yet.,لم تطلب اى هديه بعد.
+{0} points will be taken from your {1} points. A servant hands you the gift; until then you can cancel and get the points back.,ستخصم {0} نقطه من نقاطك الـ {1}. سيسلمك الخادم الهديه، وحتى ذلك الوقت يمكنك الالغاء واسترجاع النقاط.
+Cancel this request?,الغاء هذا الطلب؟
+Your points come back to you.,سترجع نقاطك اليك.
+Cancel the request,الغاء الطلب
+Got by a servant for the student,طلبها خادم للمخدوم
+Requested by,طلبها
+Points taken,النقاط المخصومه
+Points given back,النقاط المرتجعه
+Handled by,تمت بواسطه
+Handled on,تمت فى
+Gift Name,اسم الهديه
+Type a servant's name,اكتب اسم الخادم
+Only the service admin chooses these servants.,امين الخدمه فقط يختار هؤلاء الخدام.
+Every servant who can give points.,كل خادم يستطيع اعطاء النقاط.
+Student points,نقاط المخدومين
+Only the servants chosen in the class settings add or change gifts.,الخدام المختارون فى اعدادات الفصل فقط يضيفون الهدايا او يعدلونها.
+These gifts are for every class of the service.,هذه الهدايا لكل فصول الخدمه.
+Who can add gifts, hand them over, refuse or take them back,من يضيف الهدايا ويسلمها او يرفضها او يستردها
+"Only these servants can add or change the gifts (one list for the whole service), mark a gift delivered, refuse it or take it back (the points go back to the student). None chosen: every servant who can give points.",هؤلاء الخدام فقط يمكنهم اضافه الهدايا او تعديلها (قائمه واحده لكل الخدمه)، وتسليم الهديه او رفضها او استردادها (وترجع النقاط للمخدوم). لو لم يتم اختيار احد: كل خادم يستطيع اعطاء النقاط.
+Added in class,اضيفت فى فصل
+"It is removed for every class of the service. If a student already asked for it, it is only hidden so the history keeps it.",ستحذف من كل فصول الخدمه. لو طلبها مخدوم من قبل، ستخفى فقط ليبقى السجل كما هو.
+Only the servants chosen in the service settings can do this.,الخدام المختارون فى اعدادات الخدمه فقط يمكنهم ذلك.
+Only the servants chosen in the service settings can hand over or refuse gifts.,الخدام المختارون فى اعدادات الخدمه فقط يمكنهم تسليم الهدايا او رفضها.
+Only the servants chosen in the service settings add or change gifts.,الخدام المختارون فى اعدادات الخدمه فقط يضيفون الهدايا او يعدلونها.
+This is chosen in the service settings.,هذا يتم اختياره فى اعدادات الخدمه.
+Class settings: approval asked,اعدادات الفصل: مطلوب موافقه
+"{0} asks to change ""{1}"" in {2}. Open the service settings to approve or refuse.","{0} يطلب تغيير ""{1}"" فى {2}. افتح اعدادات الخدمه للموافقه او الرفض."
+"The change to ""{0}"" in {1} was approved.","تمت الموافقه على تغيير ""{0}"" فى {1}."
+"The change to ""{0}"" in {1} was refused.","تم رفض تغيير ""{0}"" فى {1}."
+This request was already answered.,تم الرد على هذا الطلب بالفعل.
+Waiting for the service supervisor's approval,فى انتظار موافقه امين الخدمه
+Changes asked by the classes,تغييرات طلبتها الفصول
+asked by {0},طلبها {0}
+A change to what the service set is sent to the service supervisor for approval first.,اى تغيير لما حددته الخدمه يرسل لامين الخدمه للموافقه اولا.
+Sent to the service supervisor for approval.,تم الارسال لامين الخدمه للموافقه.
+Setting Change Request,طلب تغيير اعداد
+Switch asked for,التشغيل المطلوب
+Options asked for,الاختيارات المطلوبه
+Asked by,طلبها
+Decided by,قرر
+Decided on,تاريخ القرار
+Hand over,تسليم
+Waiting under Requested until it is handed over.,فى انتظار التسليم تحت الطلبات.
+For a student without the app: choose him, then the gift. His points are taken now and it waits under Requested until it is handed over.,لمخدوم ليس معه التطبيق: اختره ثم اختر الهديه. تخصم نقاطه فورا وتنتظر تحت الطلبات حتى يتم تسليمها.
+Hand over again,اعاده التسليم
+Hand {0} over again?,اعاده تسليم {0}؟
+"{0} points are taken from {1} again, if he still has them.",تخصم {0} نقطه من {1} مره اخرى، لو مازالت معه.
+Today's lesson,درس اليوم
+Previous lesson,الدرس السابق
+Back to today's lesson,العودة لدرس اليوم
+Back to the next lesson,العودة للدرس القادم
+All lessons,كل الدروس
+Add Photo,أضف صوره
+Add Student,إضافه مخدوم
+Add User Location,أضف موقع المخدوم
+Add parent,أضف ولى أمر
+Address (Example:9th Oxford Street),العنوان (مثال: 9 شارع الجمهوريه)
+Address 2,العنوان 2
+"Address 2 (Example: Second Floor, Apartment 5)",العنوان 2 (مثال: الدور الثانى، شقه 5)
+Address must not be less than {0} characters,العنوان لا يقل عن {0} حرفا
+"At least 15 letters, as Sons of Light asks",15 حرفا على الأقل، كما يطلب أبناء النور
+Choose Parent:,اختر ولى الأمر:
+Class grade,سنه الفصل
+Don't have email,ليس له بريد إلكترونى
+Educational system,النظام التعليمى
+Enter the name and the date of birth.,اكتب الاسم وتاريخ الميلاد.
+Enter the national ID.,اكتب الرقم القومى.
+Extra Info,معلومات إضافيه
+First,الأول
+In case the user has no email press here,إن لم يكن له بريد إلكترونى اضغط هنا
+Invalid Email Address,بريد إلكترونى غير صالح
+Landmark,علامه مميزه
+Last,الأخير
+Latitude,خط العرض
+Location on the map,الموقع على الخريطه
+Longitude,خط الطول
+Middle 1,الثانى
+Middle 2,الثالث
+Mobile Number,رقم الموبايل
+National ID,الرقم القومى
+Not him: add new,ليس هو: أضف جديدا
+"Nothing Found, Add New",لم يوجد، أضف جديدا
+Ok,حسنا
+Parent Information,بيانات ولى الأمر
+Parent Mobile Number,موبايل ولى الأمر
+Personal Info,البيانات الشخصيه
+Phone Number,رقم التليفون الأرضى
+Please enter at least one mobile number.,اكتب رقم موبايل واحد على الأقل.
+"Please enter at least one mobile number: his, or a parent's.",اكتب رقم موبايل واحد على الأقل: له أو لأحد والديه.
+Required: {0},مطلوب: {0}
+Search by,البحث بـ
+Set by the Sons of Light sync — do not edit,تملؤه مزامنه أبناء النور — لا تعدله
+Sons of Light's name for an account with no e-mail (made from his name when empty),اسم الدخول فى أبناء النور لمن ليس له بريد (يؤخذ من اسمه إن ترك فارغا)
+The location could not be read. Allow location for this site and try again.,تعذرت قراءه الموقع. اسمح لهذا الموقع بمعرفه مكانك وحاول ثانيه.
+This device can't give its location.,هذا الجهاز لا يعطى موقعه.
+This user won't be able to login to the app,لن يستطيع هذا المخدوم الدخول إلى التطبيق
+User Name,اسم المستخدم
+Zip/Postal Code,الرمز البريدى
+{0} name,اسم {0}
+School grade,السنه الدراسيه
+Name with title,الاسم باللقب
+Adding a student,إضافه مخدوم
+"As Sons of Light's Add Student form, for the whole system. Untick a rule to stop asking for it.",كما فى نموذج إضافه مخدوم فى أبناء النور، للنظام كله. أزل العلامه عن أى قاعده لتتوقف.
+Ask for all Sons of Light's form asks for,اطلب كل ما يطلبه نموذج أبناء النور
+"Birth date, educational system and grade, country / state / city / area, and the name of each parent given",تاريخ الميلاد، والنظام التعليمى والسنه، والدوله / المحافظه / المدينه / المنطقه، واسم كل ولى أمر مكتوب
+Ask for at least one mobile,اطلب رقم موبايل واحد على الأقل
+His own or a parent's,له أو لأحد والديه
+Shortest address (letters),أقصر عنوان (حروف)
+0: any length,0: أى طول
+Search before adding,ابحث قبل الإضافه
+"Look for him by his name and birth date, or his national ID, before the new student form",ابحث عنه باسمه وتاريخ ميلاده، أو برقمه القومى، قبل نموذج المخدوم الجديد
+Bible study,دراسه الكتاب المقدس
+Specialized Services,خدمات متخصصه
+Family meeting,اجتماع الاسره
+activity,نشاط
+activities,انشطه
+Badges,الشارات
+Badge,الشارة
+Badges tab,تبويب الشارات
+My badges,شاراتى
+No badges yet.,لا توجد شارات بعد.
+Give to a student,اعطاء لمخدوم
+These badges are for every class of the service.,هذه الشارات لكل فصول الخدمة.
+Only servants who can give points add or give badges.,الخدام الذين يمكنهم اعطاء النقاط فقط يضيفون الشارات او يعطونها.
+Stopped,متوقفة
+No badges yet. Add the first with +.,لا توجد شارات بعد. اضف اول شارة بزر +.
+Tap a student to give him a badge or take one back.,اضغط على مخدوم لتعطيه شارة او تسحبها منه.
+Badges of {0},شارات {0}
+Given on {0},اعطيت يوم {0}
+Has it,معه
+Take {0} back from {1}?,سحب {0} من {1}؟
+New badge,شارة جديدة
+What it is for,لماذا تعطى
+Can be given,يمكن اعطاؤها
+It is removed for every class of the service. Students who already have it keep it; it just can't be given any more.,ستحذف من كل فصول الخدمة. المخدومين الذين معهم هذه الشارة يحتفظون بها، لكن لن يمكن اعطاؤها مرة اخرى.
+Change picture,تغيير الصورة
+Add picture,اضافة صورة
+The picture could not be uploaded. Try again.,لم يتم رفع الصورة. حاول مرة اخرى.
+Badges are switched off for this class.,الشارات مقفولة فى هذا الفصل.
+Write the badge's name.,اكتب اسم الشارة.
+This badge can't be given any more.,لم يعد يمكن اعطاء هذه الشارة.
+{0} already has this badge.,{0} معه هذه الشارة بالفعل.
+Badges the servants make and give to students (one list for the whole service; each badge once per student). The students see theirs on their page. Off: the tab is hidden for the servants and the students.,شارات يصنعها الخدام ويعطونها للمخدومين (قائمة واحدة لكل الخدمة، وكل شارة مرة واحدة لكل مخدوم). يرى المخدوم شاراته فى صفحته. مقفول: يختفى التبويب عن الخدام والمخدومين.
+Student Badge,شارة مخدوم
+Picture,الصورة
+Given by,اعطاها
+Badge name,اسم الشارة
+Student name,اسم المخدوم
+Given on,تاريخ الاعطاء
+Who is in the photo?,من في الصوره؟
+Tick them,علم عليهم
+Who is this?,من هذا؟
+Not a student,ليس مخدوما
+"{0} faces: {1} sure, {2} to check, {3} unknown.",{0} وجوه: {1} مؤكده، {2} للمراجعه، {3} غير معروفه.
+{0} students ticked. Press Save to keep them.,تم تعليم {0}. اضغط حفظ لتثبيتهم.
+No faces were found in this photo.,لم يتم العثور على وجوه في هذه الصوره.
+This photo can't be read. Choose a JPEG or PNG photo.,لا يمكن قراءه هذه الصوره. اختر صوره JPEG او PNG.
+Forget his face,انسى وجهه
+Forget what the system knows of {0}'s face? It learns it again from the next photos.,نسيان ما يعرفه النظام عن وجه {0}؟ سيتعلمه من جديد من الصور القادمه.
+Forgotten,تم النسيان
+"Take attendance from a photo of the class: faces are found and matched to the students. Only face numbers are kept, never the photo.",التحضير من صوره للفصل: يتم العثور على الوجوه ومطابقتها مع المخدومين. تحفظ ارقام الوجوه فقط وليس الصوره.
+Attendance from a photo isn't turned on for this class.,التحضير بالصوره غير مفعل لهذا الفصل.
+No photo was sent.,لم ترسل صوره.
+This photo is too large.,هذه الصوره كبيره جدا.
+This student isn't in the class.,هذا المخدوم ليس في الفصل.
+Student Face Sample,عينه وجه مخدوم
+Face Numbers,ارقام الوجه
+Recorded On,تاريخ التسجيل
+"On: the attendance board has a Photo button. A photo of the class is read for faces, each is matched to a student, and the servant confirms before saving. Only numbers describing each confirmed face are kept, never the photo. Off: no Photo button.",عند التشغيل: يظهر زر الصوره في شاشه الحضور. تقرا صوره الفصل بحثا عن الوجوه ويطابق كل وجه مع مخدوم ثم يؤكد الخادم قبل الحفظ. تحفظ ارقام تصف كل وجه تم تاكيده فقط وليس الصوره. عند الاغلاق: لا يظهر زر الصوره.
+Warning: this meeting ended on {0}. You can change its attendance because you are a service admin.,تنبيه: انتهى هذا الاجتماع في {0}. يمكنك تعديل حضوره لانك مسؤول الخدمه.
+This meeting is over. Change its attendance anyway?,هذا الاجتماع انتهى. هل تريد تغيير حضوره؟
+Arrange a Visit,ترتيب زيارة
+Visits arranged: {0},زيارات تم ترتيبها: {0}
+No visit arranged,لا توجد زياره مرتبه
+Time passed,فات الميعاد
+You are going,انت ذاهب
+Arranged,تم الترتيب
+Do you want a reminder one hour before the visit?,هل تريد تذكيرا قبل الزياره بساعه؟
+Remind me,ذكرنى
+No thanks,لا شكرا
+Arrange a visit to {0},ترتيب زياره ل{0}
+The class's servants were told.,تم اخطار خدام الفصل.
+I can join this visit,استطيع الانضمام لهذه الزياره
+The visit was made: write what happened,تمت الزياره: اكتب ما حدث
+Don't remind me,لا تذكرنى
+Remind me one hour before,ذكرنى قبلها بساعه
+Change the day or time,تغيير اليوم او الوقت
+Cancel the visit,الغاء الزياره
+I can't come any more,لا استطيع الحضور
+Arranged by {0},رتبها {0}
+Going: {0},الذاهبون: {0}
+"The time has passed. Write what happened, or cancel it.",فات ميعاد الزياره. اكتب ما حدث او الغها.
+Leave this visit?,هل تترك هذه الزياره؟
+The other servants on it will be told.,سيتم اخطار باقى الخدام الذاهبين.
+Leave,اترك
+Cancel the visit?,الغاء الزياره؟
+The servants who joined will be told.,سيتم اخطار الخدام الذين انضموا.
+Keep it,ابقها
+Change the visit to {0},تغيير زياره {0}
+Visit to {0},زياره ل{0}
+How,كيف
+Only servants arrange visits.,الخدام فقط يرتبون الزيارات.
+This visit is already {0}.,هذه الزياره {0} بالفعل.
+planned,مرتبه
+done,تمت
+cancelled,ملغاه
+This student is not in the class.,هذا المخدوم ليس فى الفصل.
+Choose a time that has not passed.,اختر وقتا لم يفت.
+There is already a plan: {0} will visit {1} on {2} at {3}.,توجد زياره مرتبه بالفعل: {0} سيزور {1} يوم {2} الساعه {3}.
+A visit was arranged,تم ترتيب زياره
+{0} will visit {1} on {2} at {3}. You can join him.,{0} سيزور {1} يوم {2} الساعه {3}. يمكنك الانضمام اليه.
+Only the servants of this class can join.,خدام هذا الفصل فقط يمكنهم الانضمام.
+You are already on this visit.,انت ضمن هذه الزياره بالفعل.
+A servant joined a visit,خادم انضم الى زياره
+{0} will join {1} to visit {2} on {3} at {4}.,{0} سينضم الى {1} لزياره {2} يوم {3} الساعه {4}.
+You are not on this visit.,انت لست ضمن هذه الزياره.
+The one who arranged the visit cancels it instead.,من رتب الزياره هو الذى يلغيها.
+A servant left a visit,خادم ترك زياره
+{0} will not come to visit {1} on {2} at {3}.,{0} لن يحضر لزياره {1} يوم {2} الساعه {3}.
+Only the one who arranged the visit can change it.,من رتب الزياره فقط يمكنه تغييرها.
+A visit was moved,تم تغيير ميعاد زياره
+{0} moved the visit to {1} to {2} at {3}.,{0} غير ميعاد زياره {1} الى {2} الساعه {3}.
+Only the one who arranged the visit can cancel it.,من رتب الزياره فقط يمكنه الغاءها.
+A visit was cancelled,تم الغاء زياره
+{0} cancelled the visit to {1} on {2} at {3}.,{0} الغى زياره {1} يوم {2} الساعه {3}.
+Only the servants on this visit can mark it done.,الخدام الذاهبون فقط يمكنهم تسجيلها كمنتهيه.
+Write what happened.,اكتب ما حدث.
+Visited with: {0},تمت الزياره مع: {0}
+Visit reminder,تذكير بزياره
+"Remember: you visit {0} in about an hour, at {1}.",تذكر: ستزور {0} بعد حوالى ساعه، الساعه {1}.
+Remind one hour before,ذكرنى قبلها بساعه
+Visit Plan,ترتيب زياره
+Reminded,تم التذكير
+Visit Plan Servant,خادم فى زياره
+Visit on,ميعاد الزياره
+Visitors,الزائرون
+Follow-up review,مراجعه الافتقاد
+Planned by,رتبها
+Planned,مرتبه
+Servants and Students,الخدام والمخدومين
+Choose the day and the time.,اختر اليوم والوقت.
+Choose a day and time that has not passed.,اختر يوما ووقتا لم يمر بعد.
+Student birthdays,أعياد ميلاد المخدومين
+On: the servants of the class are notified the day before a student's birthday. Off: no notifications.,مفعل: يصل لخدام الفصل إشعار قبل عيد ميلاد المخدوم بيوم. غير مفعل: لا توجد إشعارات.
+Time of the notification,وقت الإشعار
+"Sent once, at this time on the day before the birthday.",يُرسل مرة واحدة فى هذا الوقت قبل عيد الميلاد بيوم.
+Birthday tomorrow,عيد ميلاد بكرة
+{0}'s birthday is tomorrow.,بكرة عيد ميلاد {0}.
+9 am,9 صباحا
+12 pm,12 ظهرا
+Split the lesson leaders,تقسيم دور الشرح
+Lesson leaders per meeting,عدد دور الشرح فى الاجتماع
+"On: the class's students are split, so 2 to 4 servants lead each meeting together, and the Lesson leaders table shows a column for each. Off: one servant leads each meeting.","مفتوح: المخدومين مقسمين فى الفصل فيشرح من ٢ إلى ٤ خدام كل اجتماع معاً، ويظهر فى جدول دور الشرح عمود لكل واحد. مغلق: خادم واحد يشرح كل اجتماع."
+How many servants lead the same meeting together (one column each in the table).,كام خادم يشرحوا نفس الاجتماع معاً (عمود لكل واحد فى الجدول).
+Opening lesson rota,دور شرح الافتتاحيه
+"On: a tab inside the Lesson rota shows the opening lesson turns of all the servants of the service, in a set order with dates. Off: the tab is hidden.","مفتوح: يظهر داخل دور الشرح تاب بأدوار شرح الافتتاحيه لكل خدام الخدمه، بترتيب ثابت وتواريخ. مغلق: التاب مخفى."
+Servants who can change the order,الخدام الذين يمكنهم تغيير الترتيب
+The service admin can always change it. These servants can too.,امين الخدمه يقدر دايماً يغيره. وهؤلاء الخدام كمان.
+Servants opening together each time,عدد الخدام الذين يشرحون الافتتاحيه معاً كل مره
+1 (not split),١ (بدون تقسيم)
+Up to 4 servants take each turn together; the table shows them as one group.,لحد ٤ خدام يشرحوا كل دور معاً؛ ويظهرون فى الجدول كمجموعه واحده.
+No servants serve in this service yet.,لا يوجد خدام فى هذه الخدمه بعد.
+Every {0} servants open together; one group per meeting.,كل {0} خدام يشرحوا الافتتاحيه معاً، مجموعه لكل اجتماع.
+"Every {0} servants open together, one group per meeting.",كل {0} خدام يشرحوا الافتتاحيه معاً، مجموعه لكل اجتماع.
+Each servant opens in turn, one per meeting.,كل خادم يشرح الافتتاحيه بالدور، واحد فى كل اجتماع.
+Drag a row to change the order. ,اسحب الصف لتغيير الترتيب. 
+You may not change the opening lesson order.,لا يمكنك تغيير ترتيب شرح الافتتاحيه.
+The opening lesson rota is switched off.,دور شرح الافتتاحيه مغلق.
+Attendance from a photo,الحضور من صورة
+"Chosen by the service admin. For the whole service, the two settings below are the service's. For each class, each class's own settings below are used.",يحددها أمين الخدمة. للخدمة كلها: تُستخدم إعدادات الخدمة فى الخيارين التاليين. لكل فصل: تُستخدم إعدادات كل فصل بنفسه.
+Each class (only its own servants),كل فصل على حدة (خدامه فقط)
+"On: a tab inside the Lesson rota shows the opening lesson turns, in a set order with dates. Off: the tab is hidden.",عند التشغيل: يظهر تبويب داخل دور الشرح يعرض ادوار شرح الافتتاحيه بترتيب ثابت وبالتواريخ. عند الاغلاق: يختفى التبويب.
+The opening rota belongs to,دور شرح الافتتاحيه تابع لـ
+"The service admin (or the class admin, when the rota belongs to each class) can always change it. These servants can too.",يستطيع أمين الخدمة (أو أمين الفصل اذا كان الدور لكل فصل) تغييره دائما. ويستطيع هؤلاء الخدام ذلك ايضا.
+"The whole service (all its servants, the same tab in every class)",الخدمة كلها (كل خدامها، ونفس التبويب فى كل الفصول)
+"Who can add gifts, hand them over, refuse or take them back",من يستطيع اضافة الهدايا وتسليمها ورفضها واستردادها
+"Each servant opens in turn, one per meeting.",كل خادم يشرح الافتتاحيه بدوره، واحد فى كل اجتماع.
+Faces can't be read right now. Try again in a moment.,لا يمكن قراءة الوجوه الآن. حاول مرة اخرى بعد قليل.
+"For a student without the app: choose him, then the gift. His points are taken now and it waits under Requested until it is handed over.",لمخدوم ليس عنده التطبيق: اختاره ثم الهدية. تُخصم نقاطه الآن وتنتظر تحت المطلوبة حتى تُسلَّم.
+Invalid,غير صالح
+Not a choice,ليس من الخيارات
+Only a servant can delete his own account. Ask a servant to do it.,الخادم فقط يستطيع حذف حسابه. اطلب من خادم ان يفعل ذلك.
+Only someone above {0} here can change his roles.,فقط من هو اعلى من {0} هنا يستطيع تغيير ادواره.
+Only the phone app sets its notification address.,تطبيق الهاتف فقط يحدد عنوان اشعاراته.
+Place removed on the user permissions page,تم حذف المكان من صفحة صلاحيات المستخدم
+Role removed on the user page,تم حذف الدور من صفحة المستخدم
+Set Service name on {0} first.,حدد اسم الخدمة فى {0} اولا.
+Set the API base URL on {0} first.,حدد عنوان API الاساسى فى {0} اولا.
+Set your Sons of Light username and password on {0} first.,حدد اسم المستخدم وكلمة المرور الخاصة بأبناء النور فى {0} اولا.
+Sign in with Google is not set up on this site.,الدخول بحساب جوجل غير مُفعَّل على هذا الموقع.
+Sign in with Telegram is not set up on this site.,الدخول بحساب تيليجرام غير مُفعَّل على هذا الموقع.
+Signed in on the phone app with Google,تم الدخول من تطبيق الهاتف بحساب جوجل
+That profile isn't yours.,هذا الملف ليس لك.
+The photo took too long to read. Try a smaller photo.,استغرقت قراءة الصورة وقتا طويلا. جرب صورة اصغر.
+This Google sign-in has expired. Try again.,انتهت صلاحية الدخول بجوجل. حاول مرة اخرى.
+serves in {0},يخدم فى {0}
+"{0} was merged into the existing login of {1}: same password, a profile to choose at sign-in.",تم دمج {0} فى حساب {1} الموجود: نفس كلمة المرور، وتختار الملف عند الدخول.
+{0}'s student profile was merged into your login. You choose which profile to open when you sign in.,تم دمج ملف المخدوم {0} فى حسابك. تختار الملف الذى تفتحه عند الدخول.
+{0}: the e-mail / mobile is already the login of {1}. A servant needs a contact of his own.,{0}: البريد / الموبايل هو حساب {1} بالفعل. الخادم يحتاج وسيلة اتصال خاصة به.
+"{0}: the e-mail / mobile is already the login of {1}. Change it, or merge him into that login.",{0}: البريد / الموبايل هو حساب {1} بالفعل. غيّره او ادمجه فى ذلك الحساب.
+Kept for,خاص بـ
+Opening Lesson Rotation,دور شرح الافتتاحيه
+Turns counted from,الادوار محسوبة من
+"The service, or the class when each class has its own opening rota.",الخدمة، او الفصل اذا كان لكل فصل دور افتتاحيه خاص به.

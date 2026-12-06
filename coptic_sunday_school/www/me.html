@@ -1,0 +1,149 @@
+{% extends "templates/web.html" %}
+{# My account (www/me.py), in place of Frappe's own, drawn as the servants' Me in the desk (administration/page/me):
+   who is signed in, his account, his language, signing out. A student reaches it from his bottom bar (2026-11-04). #}
+
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+{% block title %}{{ _("My account") }}{% endblock %}
+
+{% block page_content %}
+<style>
+	body { background: #f6f7f6; }
+	.ssm { max-width: 640px; margin: 0 auto; padding: 16px 16px 32px; color: #181d19; }
+	.ssm-card { display: flex; align-items: center; gap: 16px; margin: 8px 0 16px; }
+	.ssm-photo { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; background: #e6f5ec; color: #27885a;
+		display: grid; place-items: center; font-weight: 700; font-size: 26px; }
+	.ssm-name { font-size: 20px; font-weight: 600; }
+	.ssm-note { font-size: 13px; color: #5f6b63; }
+	.ssm-title { font-weight: 700; margin: 18px 2px 8px; }
+	.ssm-rows { border: 1px solid #e3e6e3; border-radius: 14px; overflow: hidden; background: #fff; }
+	.ssm-row { display: flex; align-items: center; gap: 12px; padding: 10px 14px; min-height: 58px; color: inherit !important;
+		text-decoration: none !important; -webkit-tap-highlight-color: transparent; }
+	.ssm-row + .ssm-row { border-top: 1px solid #e3e6e3; }
+	.ssm-row:active { background: #eef1ee; }
+	.ssm-row-main { flex: 1; min-width: 0; }
+	.ssm-row-title { font-weight: 600; }
+	.ssm-row-sub { font-size: 12px; color: #5f6b63; margin-top: 2px; }
+	.ssm-chevron { font-size: 22px; line-height: 1; color: #8a8f96; }
+	[dir="rtl"] .ssm-chevron { transform: scaleX(-1); }
+	.ssm-langs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+	.ssm-lang { border: 2px solid #d0d5d0; border-radius: 16px; background: #fff; padding: 12px; font-size: 18px; font-weight: 600; cursor: pointer; }
+	.ssm-lang.on { border-color: #27885a; background: #e6f5ec; color: #13472f; }
+	.ssm-out { margin: 28px 0 12px; text-align: center; }
+	.ssm-out button { border: 1px solid #d0d5d0; border-radius: 20px; background: #fff; padding: 8px 22px; font-weight: 600; cursor: pointer; }
+	/* the question before signing out, as the app asks it (the desk's ss.confirm) */
+	.ssm-sheet { position: fixed; inset: 0; z-index: 1050; background: rgba(0,0,0,.4); display: flex; align-items: flex-end; justify-content: center; }
+	.ssm-sheet[hidden] { display: none; }
+	.ssm-sheet-box { background: #fff; width: 100%; max-width: 560px; border-radius: 22px 22px 0 0; padding: 22px 16px calc(16px + env(safe-area-inset-bottom));
+		animation: ssm-up .25s ease-out; }
+	html.ss-in-app .ssm-sheet-box { padding-bottom: calc(16px + var(--ss-app-bottom, 0px)); }
+	@keyframes ssm-up { from { transform: translateY(100%); } }
+	.ssm-sheet-box h3 { font-size: 18px; font-weight: 700; margin: 0 0 6px; }
+	.ssm-sheet-box button { display: block; width: 100%; min-height: 50px; border-radius: 14px; font-size: 16px; font-weight: 600; margin-top: 10px;
+		border: 1px solid #d0d5d0; background: #fff; cursor: pointer; }
+	.ssm-sheet-box .ssm-yes { background: #ba1a1a; border: 0; color: #fff; margin-top: 16px; }
+	/* dark, as the app (ss_offline.js marks the page) or the browser is */
+	html[data-theme="dark"] body { background: #171717; }
+	html[data-theme="dark"] .ssm { color: #e4e8e5; }
+	html[data-theme="dark"] :is(.ssm-rows, .ssm-lang, .ssm-out button, .ssm-sheet-box, .ssm-sheet-box button) { background: #1f2321; color: inherit; border-color: #2f3532; }
+	html[data-theme="dark"] .ssm-row + .ssm-row { border-top-color: #2f3532; }
+	html[data-theme="dark"] .ssm-row:active { background: #2a2f2c; }
+	html[data-theme="dark"] :is(.ssm-note, .ssm-row-sub) { color: #a3aea7; }
+	html[data-theme="dark"] .ssm-photo { background: #1f3a2a; color: #7fd6a6; }
+	html[data-theme="dark"] .ssm-lang.on { border-color: #7fd6a6; background: #1f3a2a; color: #c8f0d6; }
+	html[data-theme="dark"] .ssm-sheet-box .ssm-yes { background: #ba1a1a; color: #fff; }
+</style>
+
+{% macro row(href, title, sub) %}
+<a class="ssm-row" href="{{ href }}"><div class="ssm-row-main"><div class="ssm-row-title">{{ title }}</div>
+	{% if sub %}<div class="ssm-row-sub">{{ sub }}</div>{% endif %}</div><span class="ssm-chevron" aria-hidden="true">›</span></a>
+{% endmacro %}
+
+<div class="ssm">
+	{% include "templates/includes/ss_profile_dock.html" %}
+	<div class="ssm-card">
+		{% set initials = (full_name or "?")[:2] %}
+		{% if photo %}<img class="ssm-photo" src="{{ photo }}" alt=""
+			onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ssm-photo',textContent:{{ initials|tojson }}}))">
+		{% else %}<div class="ssm-photo">{{ initials }}</div>{% endif %}
+		<div style="min-width:0"><div class="ssm-name">{{ full_name }}</div>
+			<div class="ssm-note" dir="ltr">{{ current_user.name }}</div></div>
+	</div>
+
+	<div class="ssm-title">{{ _("My account") }}</div>
+	<div class="ssm-rows">
+		{% if is_student %}{{ row("/student#details", _("My details"), _("Your details, and asking a servant to change them")) }}
+		{% else %}{{ row("/update-profile/" ~ (current_user.name | urlencode), _("Edit Profile"), "") }}{% endif %}
+		{{ row("/reset-password", _("Change password"), _("With your current password, or a code by e-mail or Telegram")) }}
+	</div>
+
+	<div class="ssm-title">{{ _("Language") }}</div>
+	<div class="ssm-langs" role="group" aria-label="{{ _('Language') }}">
+		{% for code, label in languages.items() %}
+		<button type="button" class="ssm-lang{% if code == language %} on{% endif %}" data-lang="{{ code }}" lang="{{ code }}"
+			aria-pressed="{{ 'true' if code == language else 'false' }}">{{ label }}</button>
+		{% endfor %}
+	</div>
+
+	{# no More (Desktop, 3rd party apps): not needed (asked for on 2026-11-10) #}
+
+	<div class="ssm-out"><button type="button" data-logout>{{ _("Log out") }}</button></div>
+	{% if is_servant %}
+	<div class="ssm-out"><button type="button" data-delete style="border-color:#ba1a1a;color:#ba1a1a">{{ _("Delete my account") }}</button></div>
+	{% endif %}
+</div>
+
+<div class="ssm-sheet ssm-del" hidden>
+	<div class="ssm-sheet-box" role="dialog" aria-label="{{ _('Delete my account?') }}">
+		<h3>{{ _("Delete my account?") }}</h3>
+		<div class="ssm-note">{{ _("Your login, your profile and everything about you are deleted for good. This can't be undone.") }}</div>
+		<input class="form-control ssm-del-pw" type="password" autocomplete="current-password" placeholder="{{ _('Your password') }}" style="margin-top:12px">
+		<div class="ssm-note ssm-del-err" style="color:#ba1a1a" hidden></div>
+		<button type="button" class="ssm-yes">{{ _("Delete my account") }}</button>
+		<button type="button" class="ssm-no">{{ _("Cancel") }}</button>
+	</div>
+</div>
+
+<div class="ssm-sheet" hidden>
+	<div class="ssm-sheet-box" role="dialog" aria-label="{{ _('Log out?') }}">
+		<h3>{{ _("Log out?") }}</h3>
+		<div class="ssm-note">{{ _("You'll need your password to sign in again.") }}</div>
+		<button type="button" class="ssm-yes">{{ _("Log out") }}</button>
+		<button type="button" class="ssm-no">{{ _("Cancel") }}</button>
+	</div>
+</div>
+
+{% if is_student %}{% set ss_tab = "me" %}{% include "templates/includes/ss_student_tabbar.html" %}{% endif %}
+
+<script>
+	document.querySelectorAll(".ssm-lang").forEach((b) => b.addEventListener("click", () => {
+		if (b.classList.contains("on")) return;
+		document.querySelectorAll(".ssm-lang").forEach((x) => { x.disabled = true; });
+		frappe.call({ method: "coptic_sunday_school.language.choose_language", args: { language: b.dataset.lang }, type: "POST",
+			callback: () => location.reload(),
+			error: () => document.querySelectorAll(".ssm-lang").forEach((x) => { x.disabled = false; }) });
+	}));
+	// signing out through the server's logout call, which the phone app hears of and forgets its sign-in (ss_offline.js)
+	const ask = document.querySelector(".ssm-sheet:not(.ssm-del)");  // the log-out sheet (the delete sheet comes first in the page)
+	document.querySelector("[data-logout]").addEventListener("click", () => { ask.hidden = false; });
+	ask.addEventListener("click", (e) => { if (e.target === ask || e.target.closest(".ssm-no")) ask.hidden = true; });
+	ask.querySelector(".ssm-yes").addEventListener("click", (e) => {
+		e.target.disabled = true;
+		try { sessionStorage.removeItem("ss:class-asked"); sessionStorage.removeItem("ss:class"); } catch (err) {}  // the next sign-in asks again (student.html)
+		frappe.call({ method: "logout", type: "POST", callback: () => setTimeout(() => { location.href = "/login"; }, 150),
+			error: () => { e.target.disabled = false; } });
+	});
+	// deleting the account, inside the app as the App Store asks: his password, then everything about him goes
+	const del = document.querySelector(".ssm-del");
+	const delete_button = document.querySelector("[data-delete]");  // servants only
+	if (delete_button) delete_button.addEventListener("click", () => { del.hidden = false; del.querySelector(".ssm-del-pw").focus(); });
+	del.addEventListener("click", (e) => { if (e.target === del || e.target.closest(".ssm-no")) del.hidden = true; });
+	del.querySelector(".ssm-yes").addEventListener("click", (e) => {
+		const err = del.querySelector(".ssm-del-err"); err.hidden = true; e.target.disabled = true;
+		frappe.call({ method: "coptic_sunday_school.delete_account.delete_my_account", type: "POST",
+			args: { password: del.querySelector(".ssm-del-pw").value },
+			callback: () => { location.href = "/login"; },
+			error: () => { e.target.disabled = false; err.textContent = {{ _("Wrong password") | tojson }}; err.hidden = false; } });
+	});
+</script>
+{% endblock %}

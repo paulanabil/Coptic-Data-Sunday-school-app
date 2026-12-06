@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "from_class",
+  "enrollment_date",
+  "cb_1",
+  "to_class",
+  "sb_students",
+  "students"
+ ],
+ "fields": [
+  {
+   "fieldname": "from_class",
+   "fieldtype": "Link",
+   "label": "From class",
+   "options": "Sunday School Class",
+   "reqd": 1
+  },
+  {
+   "fieldname": "enrollment_date",
+   "fieldtype": "Date",
+   "label": "Move on",
+   "reqd": 1,
+   "default": "Today"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_class",
+   "fieldtype": "Link",
+   "label": "To class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "description": "Suggested: the next grade's class in the same service"
+  },
+  {
+   "fieldname": "sb_students",
+   "fieldtype": "Section Break",
+   "label": "Students"
+  },
+  {
+   "fieldname": "students",
+   "fieldtype": "Table",
+   "label": "Students",
+   "options": "Student Enrollment Tool Student",
+   "description": "Get Students fills this; untick anyone who stays"
+  }
+ ],
+ "links": [],
+ "modified": "2026-10-21 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "People",
+ "name": "Student Enrollment Tool",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  }
+ ],
+ "track_changes": 1,
+ "issingle": 1
+}

@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "autoname": "format:SJR-{YYYY}-{#####}",
+ "creation": "2026-11-07 15:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "servant",
+  "servant_name",
+  "role",
+  "node",
+  "class_name",
+  "target_service",
+  "home_service",
+  "cb_1",
+  "status",
+  "batch",
+  "requested_by",
+  "decided_by",
+  "decided_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Servant",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "servant_name",
+   "fieldtype": "Data",
+   "label": "Servant Name",
+   "fetch_from": "servant.display_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "role",
+   "fieldtype": "Data",
+   "label": "Role",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "node",
+   "fieldtype": "Data",
+   "label": "Place (name)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "class_name",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class"
+  },
+  {
+   "fieldname": "target_service",
+   "fieldtype": "Link",
+   "label": "Joins Service",
+   "options": "Sunday School Service",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "home_service",
+   "fieldtype": "Link",
+   "label": "Serves In (approves)",
+   "options": "Sunday School Service",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nApproved\nRejected",
+   "default": "Pending",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "batch",
+   "fieldtype": "Data",
+   "label": "Batch",
+   "read_only": 1,
+   "description": "Requests made together; the servant is added when all are approved"
+  },
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Link",
+   "label": "Requested By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "decided_by",
+   "fieldtype": "Link",
+   "label": "Decided By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "decided_on",
+   "fieldtype": "Datetime",
+   "label": "Decided On",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-20 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "People",
+ "name": "Servant Join Request",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "servant_name",
+ "show_title_field_in_link": 1,
+ "track_changes": 1
+}

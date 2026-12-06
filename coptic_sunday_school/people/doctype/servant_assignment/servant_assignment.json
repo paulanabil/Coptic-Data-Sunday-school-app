@@ -1,0 +1,228 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "servant",
+  "servant_name",
+  "user",
+  "assignment_role",
+  "scope_type",
+  "scope_doctype",
+  "scope_name",
+  "cb_1",
+  "start_date",
+  "end_date",
+  "status",
+  "end_reason",
+  "is_active",
+  "sb_scope",
+  "class",
+  "service",
+  "church",
+  "governorate",
+  "diocese"
+ ],
+ "fields": [
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Servant",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "servant_name",
+   "fieldtype": "Data",
+   "label": "Servant Name",
+   "fetch_from": "servant.display_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User",
+   "fetch_from": "servant.user",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "assignment_role",
+   "fieldtype": "Select",
+   "label": "Role",
+   "options": "Church Servant\nService Servant\nClass Servant\nClass Supervisor\nService Supervisor\nChurch Admin\nPriest\nGovernorate Supervisor\nDiocese Admin",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "scope_type",
+   "fieldtype": "Select",
+   "label": "Scope Type",
+   "options": "Diocese\nGovernorate\nChurch\nService\nClass",
+   "read_only": 1,
+   "in_list_view": 1,
+   "description": "Set from the role"
+  },
+  {
+   "fieldname": "scope_doctype",
+   "fieldtype": "Link",
+   "label": "Scope Doctype",
+   "options": "DocType",
+   "hidden": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "scope_name",
+   "fieldtype": "Data",
+   "label": "Scope",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1,
+   "description": "Name of the Class / Service / Church / Governorate / Diocese (checked on save)"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1,
+   "default": "Today"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date",
+   "description": "Last day of service"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Scheduled\nActive\nCompleted\nMoved\nWithdrawn",
+   "default": "Active",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "description": "Scheduled / Active follow the dates; how it ended is set when it is ended"
+  },
+  {
+   "fieldname": "end_reason",
+   "fieldtype": "Small Text",
+   "label": "Reason",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": "1",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "description": "Computed from the dates"
+  },
+  {
+   "fieldname": "sb_scope",
+   "fieldtype": "Section Break",
+   "label": "Resolved scope (for filters)",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "service",
+   "fieldtype": "Link",
+   "label": "Service",
+   "options": "Sunday School Service",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "governorate",
+   "fieldtype": "Link",
+   "label": "Governorate",
+   "options": "Governorate",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-24 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "People",
+ "name": "Servant Assignment",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:ASG-{######}",
+ "title_field": "servant_name",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

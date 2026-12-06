@@ -1,0 +1,49 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "class",
+  "class_name",
+  "manual_score"
+ ],
+ "fields": [
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "class_name",
+   "fieldtype": "Data",
+   "label": "Class Name",
+   "fetch_from": "class.class_name",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "manual_score",
+   "fieldtype": "Float",
+   "label": "Manual Score",
+   "in_list_view": 1,
+   "depends_on": "eval:parent.metric=='Manual score'"
+  }
+ ],
+ "links": [],
+ "modified": "2026-10-22 22:58:56.181999",
+ "modified_by": "Administrator",
+ "module": "Communication",
+ "name": "Class Competition Class",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "editable_grid": 1,
+ "permissions": []
+}

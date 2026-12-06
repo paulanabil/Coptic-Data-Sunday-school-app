@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "class",
+  "church",
+  "servants",
+  "next_index",
+  "upcoming_html"
+ ],
+ "fields": [
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "church",
+   "fieldtype": "Link",
+   "label": "Church",
+   "options": "Church",
+   "fetch_from": "class.church",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "servants",
+   "fieldtype": "Table",
+   "label": "Rotation order",
+   "options": "Lesson Leader Rotation Servant"
+  },
+  {
+   "fieldname": "next_index",
+   "fieldtype": "Int",
+   "label": "Next Index",
+   "default": "0",
+   "hidden": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "upcoming_html",
+   "fieldtype": "HTML",
+   "label": "Next lesson leaders"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-10 23:09:56.028481",
+ "modified_by": "Administrator",
+ "module": "Follow-up",
+ "name": "Lesson Leader Rotation",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "field:class",
+ "naming_rule": "By fieldname"
+}

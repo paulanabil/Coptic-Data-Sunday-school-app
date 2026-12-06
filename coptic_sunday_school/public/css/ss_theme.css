@@ -1,0 +1,388 @@
+/* The easy screens' look: Material 3 (Material Web components, public/js/vendor/material-web.js) in the green of
+   the Coptic Data logo. Tokens are the Material ones (--md-sys-color-*) so every md-* component picks them up; the
+   dark desk (data-theme="dark") swaps the palette. Loaded after ss_ui.css, so it skins the rules there. */
+
+:root {
+	--md-sys-color-primary: #27885a;
+	--md-sys-color-on-primary: #ffffff;
+	--md-sys-color-primary-container: #c2ecd6;
+	--md-sys-color-on-primary-container: #002111;
+	--md-sys-color-secondary: #4d6354;
+	--md-sys-color-on-secondary: #ffffff;
+	--md-sys-color-secondary-container: #d0e8d5;
+	--md-sys-color-on-secondary-container: #0a1f10;
+	--md-sys-color-tertiary: #7a5900;
+	--md-sys-color-tertiary-container: #ffdf9a;
+	--md-sys-color-on-tertiary-container: #261a00;
+	--md-sys-color-error: #ba1a1a;
+	--md-sys-color-on-error: #ffffff;
+	--md-sys-color-error-container: #ffdad6;
+	--md-sys-color-on-error-container: #410002;
+	--md-sys-color-surface: #fcfcfc;
+	--md-sys-color-surface-dim: #dadada;
+	--md-sys-color-surface-bright: #fcfcfc;
+	--md-sys-color-surface-container-lowest: #ffffff;
+	--md-sys-color-surface-container-low: #f6f7f6;
+	--md-sys-color-surface-container: #f0f1f0;
+	--md-sys-color-surface-container-high: #e9eae9;
+	--md-sys-color-surface-container-highest: #e2e3e2;
+	--md-sys-color-on-surface: #181d19;
+	--md-sys-color-on-surface-variant: #404942;
+	--md-sys-color-inverse-surface: #2d322e;
+	--md-sys-color-inverse-on-surface: #eef2eb;
+	--md-sys-color-inverse-primary: #7fd6a6;
+	--md-sys-color-outline: #707972;
+	--md-sys-color-outline-variant: #bfc9c1;
+	--md-sys-color-shadow: #000000;
+	--md-sys-color-scrim: #000000;
+	--md-sys-color-surface-tint: #27885a;
+	--md-sys-color-surface-variant: #e2e5e2;
+	--md-sys-color-on-surface-variant: #404942;
+	--ss-cream: #f3efd8; /* the logo's cream */
+	--ss-wa: #128c4a;
+}
+:root[data-theme="dark"] {
+	--md-sys-color-primary: #7fd6a6;
+	--md-sys-color-on-primary: #00391f;
+	--md-sys-color-primary-container: #1f7a50;
+	--md-sys-color-on-primary-container: #c2ecd6;
+	--md-sys-color-secondary: #b4ccb9;
+	--md-sys-color-on-secondary: #203526;
+	--md-sys-color-secondary-container: #364b3c;
+	--md-sys-color-on-secondary-container: #d0e8d5;
+	--md-sys-color-tertiary: #efc14a;
+	--md-sys-color-tertiary-container: #5b4300;
+	--md-sys-color-on-tertiary-container: #ffdf9a;
+	--md-sys-color-error: #ffb4ab;
+	--md-sys-color-on-error: #690005;
+	--md-sys-color-error-container: #93000a;
+	--md-sys-color-on-error-container: #ffdad6;
+	--md-sys-color-surface: #0f1511;
+	--md-sys-color-surface-dim: #0f1511;
+	--md-sys-color-surface-bright: #353b36;
+	--md-sys-color-surface-container-lowest: #0a0f0c;
+	--md-sys-color-surface-container-low: #171d19;
+	--md-sys-color-surface-container: #1b211d;
+	--md-sys-color-surface-container-high: #262c27;
+	--md-sys-color-surface-container-highest: #313632;
+	--md-sys-color-on-surface: #dfe4dd;
+	--md-sys-color-on-surface-variant: #bfc9c1;
+	--md-sys-color-inverse-surface: #dfe4dd;
+	--md-sys-color-inverse-on-surface: #2d322e;
+	--md-sys-color-inverse-primary: #27885a;
+	--md-sys-color-outline: #8a938b;
+	--md-sys-color-outline-variant: #404942;
+	--md-sys-color-surface-tint: #7fd6a6;
+	--md-sys-color-surface-variant: #404942;
+	--ss-cream: #e8e4cc;
+	--ss-wa: #6fdc9b;
+}
+
+/* short names for the rules below */
+:root, :root[data-theme="dark"], [data-theme="dark"] {
+	--ss-primary: var(--md-sys-color-primary);
+	--ss-on-primary: var(--md-sys-color-on-primary);
+	--ss-primary-container: var(--md-sys-color-primary-container);
+	--ss-on-primary-container: var(--md-sys-color-on-primary-container);
+	--ss-secondary-container: var(--md-sys-color-secondary-container);
+	--ss-on-secondary-container: var(--md-sys-color-on-secondary-container);
+	--ss-surface: var(--md-sys-color-surface);
+	--ss-surface-1: var(--md-sys-color-surface-container-low);
+	--ss-surface-2: var(--md-sys-color-surface-container);
+	--ss-surface-3: var(--md-sys-color-surface-container-high);
+	--ss-surface-4: var(--md-sys-color-surface-container-highest);
+	--ss-on-surface: var(--md-sys-color-on-surface);
+	--ss-on-variant: var(--md-sys-color-on-surface-variant);
+	--ss-outline: var(--md-sys-color-outline-variant);
+	--ss-error: var(--md-sys-color-error);
+	--ss-error-container: var(--md-sys-color-error-container);
+	--md-ref-typeface-brand: var(--font-stack, system-ui, sans-serif);
+	--md-ref-typeface-plain: var(--font-stack, system-ui, sans-serif);
+	/* the whole desk takes the logo's green too */
+	--primary: var(--md-sys-color-primary);
+	--primary-color: var(--md-sys-color-primary);
+}
+
+/* ---- the three pages (class hub, People, Structure) sit on the tinted surface ---- */
+.page-container:has(.ss-hub), .page-container:has(.ss-hub) .page-head { background: var(--ss-surface); }
+.page-container:has(.ss-hub) .page-head { border-bottom: 1px solid var(--ss-outline); }
+.page-container:has(.ss-hub) .page-title .title-text { color: var(--ss-primary); font-weight: 700; }
+.ss-hub { color: var(--ss-on-surface); }
+.ss-hub a { color: var(--ss-primary); }
+body:has(.ss-hub), body:has(.ss-hub) .main-section, body:has(.ss-hub) .layout-main-section-wrapper { background: var(--ss-surface); }
+/* the same for a web view that does not know :has() (before Chrome 105: a rule using it is dropped whole): ss_lite.js marks the
+   page and the body that hold a hub with ss-has-hub (2026-11-18: the old phone showed white pages and a dark title) */
+.page-container.ss-has-hub, .page-container.ss-has-hub .page-head { background: var(--ss-surface); }
+.page-container.ss-has-hub .page-head { border-bottom: 1px solid var(--ss-outline); }
+.page-container.ss-has-hub .page-title .title-text { color: var(--ss-primary); font-weight: 700; }
+body.ss-has-hub, body.ss-has-hub .main-section, body.ss-has-hub .layout-main-section-wrapper { background: var(--ss-surface); }
+
+/* ---- Material Web components: sizes, shapes and colors ---- */
+md-filled-button, md-filled-tonal-button, md-outlined-button, md-text-button {
+	--md-filled-button-container-shape: 20px; --md-filled-tonal-button-container-shape: 20px;
+	--md-outlined-button-container-shape: 20px; --md-text-button-container-shape: 20px;
+	--md-filled-button-label-text-weight: 600; --md-filled-tonal-button-label-text-weight: 600;
+	--md-filled-button-label-text-size: 14px; --md-filled-tonal-button-label-text-size: 14px;
+	--md-filled-button-container-height: 40px; --md-filled-tonal-button-container-height: 40px;
+	vertical-align: middle;
+}
+md-filled-button.sm, md-filled-tonal-button.sm {
+	--md-filled-button-container-height: 32px; --md-filled-tonal-button-container-height: 32px;
+	--md-filled-button-container-shape: 16px; --md-filled-tonal-button-container-shape: 16px;
+	--md-filled-button-label-text-size: 13px; --md-filled-tonal-button-label-text-size: 13px;
+	--md-filled-button-leading-space: 12px; --md-filled-button-trailing-space: 12px;
+	--md-filled-tonal-button-leading-space: 12px; --md-filled-tonal-button-trailing-space: 12px;
+}
+/* a save bar's Save turns solid green once there is something to save; a tonal button marked "on" does too (Filter) */
+md-filled-tonal-button.ss-save.dirty, md-filled-tonal-button.on {
+	--md-filled-tonal-button-container-color: var(--md-sys-color-primary);
+	--md-filled-tonal-button-label-text-color: var(--md-sys-color-on-primary);
+	--md-filled-tonal-button-hover-label-text-color: var(--md-sys-color-on-primary);
+	--md-filled-tonal-button-focus-label-text-color: var(--md-sys-color-on-primary);
+	--md-filled-tonal-button-pressed-label-text-color: var(--md-sys-color-on-primary);
+}
+/* a round icon button in a list's rows (call, WhatsApp, more): plain HTML, as the Material one looks. A list of 30
+   people held 90 Material buttons, each a component built as it appears: the lag opening People (2026-11-05) */
+.ss-ibtn { flex: none; width: 36px; height: 36px; padding: 0; border: none; border-radius: 50%; display: inline-grid; place-items: center;
+	background: var(--md-sys-color-secondary-container, var(--ss-secondary-container)); color: var(--md-sys-color-on-secondary-container, var(--ss-on-secondary-container));
+	cursor: pointer; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: filter .12s, transform .12s; }
+.ss-ibtn:active { filter: brightness(.9); transform: scale(.94); }
+.ss-ibtn svg { width: 20px; height: 20px; fill: currentColor; }
+.ss-ibtn.wa { color: var(--ss-wa); }
+.ss-ibtn.call, .ss-ibtn.ss-tel { color: var(--ss-primary); }
+.ss-ibtn.more { color: var(--ss-on-variant); }
+md-filled-tonal-icon-button { --md-filled-tonal-icon-button-container-width: 40px; --md-filled-tonal-icon-button-container-height: 40px; }
+md-filled-tonal-icon-button svg { width: 20px; height: 20px; }
+.ss-fu-actions { display: flex; gap: 2px; justify-content: flex-end; margin-bottom: 6px; }
+
+/* tabs: Material primary tabs, scrolling sideways on a phone */
+md-tabs.ss-tabs {
+	position: sticky; top: var(--navbar-height, 48px); z-index: 4; display: flex; margin: 0 calc(-1 * var(--ss-gutter, 12px)) 12px;
+	--md-primary-tab-container-color: var(--ss-surface);
+	--md-primary-tab-active-indicator-color: var(--md-sys-color-primary);
+	--md-primary-tab-active-label-text-color: var(--md-sys-color-primary);
+	--md-primary-tab-active-hover-label-text-color: var(--md-sys-color-primary);
+	--md-primary-tab-active-focus-label-text-color: var(--md-sys-color-primary);
+	--md-primary-tab-active-pressed-label-text-color: var(--md-sys-color-primary);
+	--md-primary-tab-label-text-color: var(--md-sys-color-on-surface-variant);
+	--md-primary-tab-label-text-size: 14px; --md-primary-tab-label-text-weight: 600;
+	--md-primary-tab-active-indicator-height: 3px;
+	--md-primary-tab-container-height: 48px;
+	--md-divider-thickness: 0px;
+	box-shadow: 0 1px 0 var(--ss-outline);
+}
+md-tabs.ss-tabs md-primary-tab { flex: 1 0 auto; min-width: 84px; }
+
+/* chips: Material filter chips, selected = the green container */
+md-filter-chip.ss-chip {
+	--md-filter-chip-container-shape: 12px;
+	--md-filter-chip-container-height: 36px;
+	--md-filter-chip-label-text-size: 14px; --md-filter-chip-label-text-weight: 500;
+	--md-filter-chip-selected-container-color: var(--md-sys-color-primary-container);
+	--md-filter-chip-selected-label-text-color: var(--md-sys-color-on-primary-container);
+	--md-filter-chip-selected-hover-label-text-color: var(--md-sys-color-on-primary-container);
+	--md-filter-chip-selected-focus-label-text-color: var(--md-sys-color-on-primary-container);
+	--md-filter-chip-selected-pressed-label-text-color: var(--md-sys-color-on-primary-container);
+	--md-filter-chip-selected-icon-color: var(--md-sys-color-on-primary-container);
+	--md-filter-chip-outline-color: var(--md-sys-color-outline);
+}
+md-filter-chip.ss-chip.minus {
+	--md-filter-chip-selected-container-color: var(--md-sys-color-error-container);
+	--md-filter-chip-selected-label-text-color: var(--md-sys-color-on-error-container);
+	--md-filter-chip-selected-icon-color: var(--md-sys-color-on-error-container);
+	--md-filter-chip-selected-hover-label-text-color: var(--md-sys-color-on-error-container);
+	--md-filter-chip-selected-focus-label-text-color: var(--md-sys-color-on-error-container);
+	--md-filter-chip-selected-pressed-label-text-color: var(--md-sys-color-on-error-container);
+}
+
+/* the add button */
+md-fab.ss-fab {
+	position: fixed; bottom: calc(20px + env(safe-area-inset-bottom)); inset-inline-end: 20px; z-index: 6;
+	--md-fab-container-color: var(--md-sys-color-primary); --md-fab-icon-color: var(--md-sys-color-on-primary);
+	--md-fab-hover-icon-color: var(--md-sys-color-on-primary); --md-fab-focus-icon-color: var(--md-sys-color-on-primary);
+	--md-fab-pressed-icon-color: var(--md-sys-color-on-primary);
+	--md-fab-container-shape: 18px;
+}
+
+/* ---- the class header ---- */
+.ss-head {
+	border: 0; border-radius: 24px; padding: 16px 18px; margin: 8px 0 12px; color: var(--ss-on-primary);
+	background: var(--ss-primary);
+	box-shadow: 0 2px 10px rgba(0, 0, 0, .18);
+}
+:root[data-theme="dark"] .ss-head { background: var(--ss-primary-container); color: var(--ss-on-primary-container); }
+/* the gradient only where color-mix() is known: an old Android web view takes a declaration with var() in it as valid, and
+   then, at use, as nothing at all, which left the head white with white words (2026-11-18: no @supports, no plain green) */
+@supports (background: color-mix(in srgb, red, blue)) {
+	.ss-head { background: linear-gradient(135deg, var(--ss-primary) 0%, color-mix(in srgb, var(--ss-primary) 62%, #000) 100%); }
+	:root[data-theme="dark"] .ss-head { background: linear-gradient(135deg, var(--ss-primary-container) 0%, color-mix(in srgb, var(--ss-primary-container) 60%, #000) 100%); }
+}
+.ss-head .ss-head-title { font-size: 20px; font-weight: 700; }
+.ss-head .ss-head-sub { font-size: 13px; color: inherit; opacity: .9; margin-top: 2px; }
+.ss-head a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.ss-head .ss-badge { background: var(--ss-cream); color: #1b3a28; font-size: 13px; padding: 4px 12px; border-radius: 14px; }
+/* the head opens the class choice: a pill says so, and it gives under a tap (2026-11-04) */
+.ss-head { transition: transform .12s ease, box-shadow .12s ease; -webkit-tap-highlight-color: transparent; }
+.ss-head:active { transform: scale(.98); box-shadow: 0 1px 4px rgba(0, 0, 0, .18); }
+.ss-head .ss-head-title { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.ss-switch { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; line-height: 1;
+	padding: 5px 8px 5px 10px; border-radius: 999px; background: rgba(255, 255, 255, .22); border: 1px solid rgba(255, 255, 255, .35);
+	color: inherit; white-space: nowrap; }
+
+/* ---- sections, rows, cards ---- */
+.ss-section-title {
+	color: var(--ss-primary); font-size: 15px; letter-spacing: .2px; margin: 22px 2px 10px;
+}
+.ss-section-title::before {
+	content: ""; width: 4px; height: 18px; border-radius: 2px; background: var(--ss-primary); flex: none;
+}
+.ss-rows {
+	border: 1px solid var(--ss-outline); border-radius: 20px; background: var(--md-sys-color-surface-container-lowest);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+}
+:root[data-theme="dark"] .ss-rows { background: var(--ss-surface-1); }
+.ss-row { padding: 12px 14px; min-height: 64px; transition: background .12s; }
+/* People's long list draws only the rows near the screen (the others keep their place by their last height); not the
+   class tabs' lists, which slide in from off screen when swiped */
+.ss-people > .ss-row { content-visibility: auto; contain-intrinsic-size: auto 64px; }
+.ss-row + .ss-row { border-top: 1px solid var(--ss-outline); }
+.ss-row:active, .ss-row[data-key]:hover { background: rgba(27, 107, 70, .08); }
+@supports (background: color-mix(in srgb, red, blue)) { .ss-row:active, .ss-row[data-key]:hover { background: color-mix(in srgb, var(--ss-primary) 8%, transparent); } }
+.ss-row .ss-row-title { font-size: 15px; color: var(--ss-on-surface); }
+.ss-row .ss-row-sub { color: var(--ss-on-variant); font-size: 13px; }
+.ss-note { color: var(--ss-on-variant); }
+.ss-empty { color: var(--ss-on-variant); }
+/* initials: five tonal hues around the logo's green, so a list is not one flat color */
+.ss-avatar.ss-initials { background: var(--ss-primary-container); color: var(--ss-on-primary-container); }
+.ss-avatar.ss-initials.h1 { background: #c8e6e0; color: #00201c; }
+.ss-avatar.ss-initials.h2 { background: #e3e8b8; color: #1c1d00; }
+.ss-avatar.ss-initials.h3 { background: #f6e0b0; color: #271900; }
+.ss-avatar.ss-initials.h4 { background: #d8dff2; color: #0e1b3a; }
+:root[data-theme="dark"] .ss-avatar.ss-initials.h1 { background: #1f4d46; color: #bff0e8; }
+:root[data-theme="dark"] .ss-avatar.ss-initials.h2 { background: #4a4f1a; color: #e3e8b8; }
+:root[data-theme="dark"] .ss-avatar.ss-initials.h3 { background: #5b4300; color: #ffdf9a; }
+:root[data-theme="dark"] .ss-avatar.ss-initials.h4 { background: #2d3a5c; color: #d8dff2; }
+.ss-badge { background: var(--ss-secondary-container); color: var(--ss-on-secondary-container); border-radius: 10px; padding: 2px 10px; }
+/* "Your class" beside a class's name in the class pickers */
+.ss-badge.ss-mine { font-size: 12px; font-weight: 600; margin-inline-start: 6px; vertical-align: 2px; white-space: nowrap; }
+.ss-badge.blue { background: var(--ss-primary-container); color: var(--ss-on-primary-container); }
+.ss-badge.green { background: var(--ss-primary-container); color: var(--ss-on-primary-container); }
+.ss-badge.orange { background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); }
+.ss-badge.red { background: var(--ss-error-container); color: var(--md-sys-color-on-error-container); }
+.ss-card { border-radius: 20px; border-color: var(--ss-outline); background: var(--md-sys-color-surface-container-lowest); }
+:root[data-theme="dark"] .ss-card { background: var(--ss-surface-1); }
+.ss-card.on { border-color: var(--ss-primary); background: var(--ss-primary-container); }
+.ss-card.on::after { background: var(--ss-primary); color: var(--ss-on-primary); }
+.ss-note.warn { color: var(--md-sys-color-tertiary); }
+.ss-plus { color: var(--ss-primary); }
+.ss-toolbar .ss-search, .modal.ss-sheet .form-control {
+	border-radius: 14px; border: 1px solid var(--md-sys-color-outline); background: var(--md-sys-color-surface-container-lowest);
+	color: var(--ss-on-surface);
+}
+:root[data-theme="dark"] .ss-toolbar .ss-search, :root[data-theme="dark"] .modal.ss-sheet .form-control { background: var(--ss-surface-1); }
+.ss-toolbar .ss-search:focus, .modal.ss-sheet .form-control:focus {
+	border-color: var(--ss-primary); box-shadow: 0 0 0 1px var(--ss-primary); background: var(--md-sys-color-surface-container-lowest);
+}
+.ss-place { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* follow-up: the note row under a record */
+.ss-fu-note { background: var(--ss-surface-2); border-top: 1px solid var(--ss-outline); }
+.ss-fu-buttons { display: flex; gap: 8px; justify-content: flex-end; margin-top: 8px; }
+
+/* ---- the sticky save bar ---- */
+.ss-bar {
+	background: var(--ss-surface-3); border-top: 0; border-radius: 20px 20px 0 0; gap: 8px;
+	box-shadow: 0 -2px 12px rgba(0, 0, 0, .12);
+}
+.ss-bar .ss-bar-text { color: var(--ss-on-surface); }
+.ss-bar .ss-dirty { background: var(--md-sys-color-tertiary); }
+
+/* ---- bottom sheets: a Material dialog look ---- */
+.modal.ss-sheet .modal-content { background: var(--ss-surface-1); border: 0; border-radius: 28px; color: var(--ss-on-surface); }
+@media (max-width: 767px) { .modal.ss-sheet .modal-content { border-radius: 28px 28px 0 0; } }
+.modal.ss-sheet .modal-header { border-bottom: 0; padding-top: 22px; }
+.modal.ss-sheet .modal-title { color: var(--ss-on-surface); font-weight: 700; font-size: 20px; }
+.modal.ss-sheet .modal-header::before { background: var(--md-sys-color-outline); opacity: .5; }
+.modal.ss-sheet .modal-footer { border-top: 0; }
+.modal.ss-sheet .modal-footer .btn, .modal.ss-sheet .modal-footer .es-button {
+	border-radius: 20px; font-weight: 600; min-height: 42px; border: 0; box-shadow: none;
+	background: var(--ss-secondary-container); color: var(--ss-on-secondary-container);
+}
+.modal.ss-sheet .modal-footer .btn-modal-primary, .modal.ss-sheet .modal-footer .btn-primary { background: var(--ss-primary); color: var(--ss-on-primary); }
+.modal.ss-sheet .control-label, .modal.ss-sheet .ss-chips-label { color: var(--ss-on-variant); font-weight: 600; }
+.modal.ss-sheet .section-head { color: var(--ss-primary); font-weight: 700; }
+
+/* ---- the profile forms (student and servant): tabs and headings in green ---- */
+.form-tabs .nav-link.active, .form-tabs .nav-link.active:hover { color: var(--ss-primary); border-bottom-color: var(--ss-primary); }
+.ss-cc-card { border-radius: 16px; border-color: var(--ss-outline); background: var(--md-sys-color-surface-container-lowest); }
+:root[data-theme="dark"] .ss-cc-card { background: var(--ss-surface-1); }
+.ss-cc-icon { background: var(--ss-primary-container); color: var(--ss-on-primary-container); }
+
+/* a pencil / ✕ / ✎ button: a round one */
+md-filled-tonal-button.ss-edit, md-filled-tonal-button.ss-end-role, md-filled-tonal-button.ss-md-del, md-filled-tonal-button.ss-md-edit, md-filled-tonal-button.ss-clear {
+	--md-filled-tonal-button-leading-space: 0px; --md-filled-tonal-button-trailing-space: 0px;
+	--md-filled-tonal-button-container-shape: 50%; min-width: 34px; width: 34px;
+	--md-filled-tonal-button-container-height: 34px;
+}
+
+/* where a link or a tab took the user (ss.slide_in, ss_ui.js): it slides in from its side, as
+   a page pushed on an iPhone (the first, a small fade, was too light to notice).
+   Shorter and nearer than it was, and the page always cut at its sides: clipping it only while a page slid in laid the
+   whole page out again at each start and end (2026-11-05). The bottom bar's tabs don't slide (ss.no_slide) */
+.ss-in-ahead { --ss-in-from: 18%; animation: ss-in .26s cubic-bezier(.2, .85, .25, 1); }
+.ss-in-back { --ss-in-from: -18%; animation: ss-in .26s cubic-bezier(.2, .85, .25, 1); }
+[dir="rtl"] .ss-in-ahead { --ss-in-from: -18%; }
+[dir="rtl"] .ss-in-back { --ss-in-from: 18%; }
+@keyframes ss-in { from { opacity: .6; transform: translate3d(var(--ss-in-from), 0, 0); } }
+body.ss-has-tabbar, body.ss-has-tabbar .page-body { overflow-x: clip; }
+/* a tab swiped (ss_ui.js): what it shows moves with the finger. The page cuts it at its edges always (switching that on
+   and off for each swipe laid the whole page out again: lag); clip, not hidden, so the sticky tabs and bars still stick.
+   The browser only scrolls a tab's content up and down: a sideways move is the swipe's from its first pixel */
+.page-body:has(.ss-hub) { overflow-x: clip; }
+.ss-hub { touch-action: pan-y pinch-zoom; }
+@media (prefers-reduced-motion: reduce) { .ss-in-ahead, .ss-in-back { --ss-in-from: 0px; } }
+
+/* ---- the lesson bar of My Class (Choose curriculum / Change this lesson only): the app's pill buttons, not Frappe's ---- */
+.ss-lesson-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+.ss-lesson-bar .btn {
+	border: 0; box-shadow: none; border-radius: 20px; min-height: 40px; padding: 0 20px; font-size: 14px; font-weight: 600;
+	display: inline-flex; align-items: center; gap: 6px;
+	background: var(--ss-secondary-container); color: var(--ss-on-secondary-container);
+}
+.ss-lesson-bar .btn-primary { background: var(--ss-primary); color: var(--ss-on-primary); }
+.ss-lesson-bar .btn:hover, .ss-lesson-bar .btn:focus { box-shadow: none; filter: brightness(1.05); }
+.ss-lesson-bar .btn:active { transform: scale(.97); filter: brightness(.92); }
+.ss-lesson-bar .btn svg { width: 18px; height: 18px; flex: none; }
+
+/* ---- the class picker of My Class: a tree, each kind in its own colour (2026-11-16) ----
+   church: green container · service: amber container · "Open the whole…": solid green · class: plain card */
+.ss-tree { display: flex; flex-direction: column; gap: 10px; }
+.ss-tree-search { border-radius: 24px; min-height: 44px; padding: 0 16px; background: var(--ss-surface-2); border: 0; }
+.ss-tree-body { display: flex; flex-direction: column; gap: 8px; }
+.ss-tbranch { display: flex; flex-direction: column; gap: 6px; }
+.ss-tchildren { display: flex; flex-direction: column; gap: 6px; padding-inline-start: 18px; margin-inline-start: 14px;
+	border-inline-start: 2px solid var(--ss-outline); }
+.ss-tnode, .ss-tleaf, .ss-topen { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 14px;
+	border-radius: 16px; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; text-align: start; }
+.ss-tnode:active, .ss-tleaf:active, .ss-topen:active { transform: scale(.985); filter: brightness(.95); }
+.ss-tic { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; }
+.ss-tic svg, .ss-topen svg, .ss-tchev svg { width: 18px; height: 18px; }
+.ss-tname { flex: 1; min-width: 0; font-weight: 600; display: flex; flex-direction: column; }
+.ss-tsub { font-size: 12px; font-weight: 400; color: var(--ss-on-variant); }
+.ss-tcount { font-size: 12px; opacity: .8; white-space: nowrap; }
+.ss-tchev { display: inline-grid; transition: transform .2s; }
+.ss-tnode.open .ss-tchev { transform: rotate(180deg); }
+.ss-tcheck { font-weight: 700; }
+
+.ss-tnode.church { background: var(--ss-primary-container); color: var(--ss-on-primary-container); font-size: 16px; }
+.ss-tnode.church .ss-tic { background: var(--ss-primary); color: var(--ss-on-primary); }
+.ss-tnode.activity { background: var(--md-sys-color-secondary-container, #d3e8d6); color: var(--md-sys-color-on-secondary-container, #0f1f14); }
+.ss-tnode.activity .ss-tic { background: var(--md-sys-color-secondary, #4f6353); color: var(--md-sys-color-on-secondary, #fff); }
+.ss-tnode.service { background: var(--md-sys-color-tertiary-container, #ffdf9a); color: var(--md-sys-color-on-tertiary-container, #261a00); }
+.ss-tnode.service .ss-tic { background: var(--md-sys-color-tertiary, #7a5900); color: var(--md-sys-color-on-tertiary, #fff); }
+.ss-topen { border: 0; width: 100%; background: var(--ss-primary); color: var(--ss-on-primary); font-weight: 700; border-radius: 24px; min-height: 44px; }
+.ss-topen span:first-of-type { flex: 1; }
+.ss-tleaf { background: var(--md-sys-color-surface-container-lowest, #fff); border: 1px solid var(--ss-outline); color: var(--ss-on-surface); }
+.ss-tleaf .ss-tic { background: var(--ss-surface-2); color: var(--ss-on-variant); }
+.ss-tleaf.on { border: 2px solid var(--ss-primary); }
+:root[data-theme="dark"] .ss-tleaf { background: var(--ss-surface-1); }

@@ -1,0 +1,49 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "capability",
+  "minimum_role",
+  "enabled"
+ ],
+ "fields": [
+  {
+   "fieldname": "capability",
+   "fieldtype": "Select",
+   "label": "Capability",
+   "options": "create_servant_account\ncreate_student_account\nedit_student_profile\nrecord_attendance\nrecord_servant_attendance\naward_points\ndeduct_points\nreverse_points\nmanage_point_categories\nmanage_class_points\nassign_followup\nview_followup_monitor\nassign_lesson_leader\npublish_announcement\nmanage_competitions\nview_rankings\nchange_student_class\nmove_servants\nmanage_structure\nview_reports\nexport_contacts\nimport_data\ndelete_records\nmanage_devices",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "minimum_role",
+   "fieldtype": "Select",
+   "label": "Minimum Role",
+   "options": "Class Servant\nClass Supervisor\nService Supervisor\nChurch Admin\nPriest\nGovernorate Supervisor\nDiocese Admin",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": "1",
+   "in_list_view": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-19 12:04:42.485295",
+ "modified_by": "Administrator",
+ "module": "Administration",
+ "name": "SS Capability Rule",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "editable_grid": 1,
+ "permissions": []
+}

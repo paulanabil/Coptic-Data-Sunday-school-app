@@ -1,0 +1,505 @@
+{% extends "templates/web.html" %}
+{# The student's own page (www/student.py, student_page.py): his details, points, attendance and his class's servants,
+   one tab each. #}
+
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block page_content %}
+{% set s = student %}
+<style>
+	.ssp { --ssp-green: #27885a; --ssp-soft: #e6f5ec; --ssp-line: #e3e6e3; --ssp-muted: #5f6b63; --ssp-red: #ba1a1a;
+		--ssp-red-soft: #fde4e1; max-width: 760px; margin: 0 auto 48px; padding: 0 16px; color: #181d19; }
+	.ssp-head { display: flex; align-items: center; gap: 16px; background: var(--ssp-green); color: #fff; border-radius: 24px;
+		padding: 20px; margin: 16px 0; }
+	.ssp-photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; background: var(--ssp-soft);
+		color: var(--ssp-green); display: grid; place-items: center; font-weight: 700; font-size: 22px; }
+	.ssp-head h1 { font-size: 22px; margin: 0 0 4px; color: #fff; }
+	.ssp-head .ssp-sub { opacity: .85; font-size: 14px; }
+	.ssp-pts { margin-inline-start: auto; background: rgba(255,255,255,.18); border-radius: 16px; padding: 6px 14px; font-weight: 700; white-space: nowrap; }
+	.ssp-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--ssp-line); margin-bottom: 16px; overflow-x: auto; }
+	.ssp-tab { border: 0; background: none; padding: 12px 16px; font-weight: 600; color: var(--ssp-muted); border-bottom: 3px solid transparent;
+		white-space: nowrap; cursor: pointer; }
+	.ssp-tab.on { color: var(--ssp-green); border-bottom-color: var(--ssp-green); }
+	.ssp-pane { display: none; }
+	.ssp-pane.on { display: block; }
+	.ssp-card { border: 1px solid var(--ssp-line); border-radius: 16px; padding: 4px 16px; margin-bottom: 16px; background: #fff; }
+	.ssp-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--ssp-line); }
+	.ssp-row:last-child { border-bottom: 0; }
+	.ssp-label { color: var(--ssp-muted); font-size: 13px; }
+	.ssp-value { text-align: end; overflow-wrap: anywhere; }
+	.ssp-title { font-weight: 700; margin: 20px 0 8px; }
+	.ssp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+	.ssp-stat { border: 1px solid var(--ssp-line); border-radius: 16px; padding: 14px 16px; background: #fff; }
+	.ssp-stat b { display: block; font-size: 26px; color: var(--ssp-green); }
+	.ssp-plus { color: var(--ssp-green); font-weight: 700; }
+	.ssp-minus { color: var(--ssp-red); font-weight: 700; }
+	.ssp-struck { text-decoration: line-through; opacity: .6; }
+	.ssp-chip { font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 10px; background: var(--ssp-soft); color: var(--ssp-green); white-space: nowrap; }
+	.ssp-chip.no { background: var(--ssp-red-soft); color: var(--ssp-red); }
+	.ssp-heat { overflow-x: auto; padding: 8px 0; }
+	.ssp-heat-in { display: flex; gap: 12px; }
+	.ssp-month-name { font-size: 11px; color: var(--ssp-muted); margin-bottom: 4px; }
+	.ssp-days { display: flex; gap: 3px; }
+	.ssp-day { width: 14px; height: 14px; border-radius: 3px; background: #e9eae9; }
+	.ssp-day.yes { background: var(--ssp-green); }
+	.ssp-day.no { background: #f2a6a6; }
+	button.ssp-head { width: 100%; border: 0; font: inherit; cursor: pointer; transition: transform .12s ease; -webkit-tap-highlight-color: transparent;
+		box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+	button.ssp-head:active { transform: scale(.98); }
+	.ssp-head h1 { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+	.ssp-switch { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; line-height: 1; padding: 5px 8px 5px 10px;
+		border-radius: 999px; background: rgba(255,255,255,.22); border: 1px solid rgba(255,255,255,.35); white-space: nowrap; }
+	.ssp-sheet { position: fixed; inset: 0; background: rgba(0,0,0,.4); display: flex; align-items: flex-end; justify-content: center; z-index: 1050; }
+	.ssp-sheet[hidden] { display: none; }
+	.ssp-sheet-box { background: #fff; width: 100%; max-width: 560px; max-height: 80vh; overflow: auto; border-radius: 24px 24px 0 0; padding: 8px 16px 24px; }
+	@media (min-width: 640px) { .ssp-sheet { align-items: center; } .ssp-sheet-box { border-radius: 24px; } }
+	.ssp-sheet-head { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; font-size: 18px; }
+	.ssp-x { border: 0; background: none; font-size: 18px; cursor: pointer; }
+	.ssp-pick { display: block; border: 1px solid var(--ssp-line); border-radius: 16px; padding: 12px 16px; margin-bottom: 8px; color: inherit; text-decoration: none; }
+	.ssp-pick:hover { text-decoration: none; background: var(--ssp-soft); }
+	.ssp-pick.on { background: var(--ssp-soft); }
+	.ssp-stat-link { color: inherit; text-decoration: none; display: block; }
+	.ssp-stat-link:hover { text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+	.ssp-stat-head { font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+	.ssp-stat-body { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+	.ssp-frac { font-size: 30px; color: #181d19; }
+	.ssp-frac small { font-size: 16px; color: var(--ssp-muted); font-weight: 400; }
+	.ssp-ring { --c: var(--ssp-green); width: 64px; height: 64px; border-radius: 50%; flex: none; display: grid; place-items: center;
+		background: radial-gradient(closest-side, #fff 72%, transparent 73%), conic-gradient(var(--c) calc(var(--p) * 1%), #e9eae9 0); }
+	.ssp-ring.mid { --c: #b26a00; } .ssp-ring.low { --c: var(--ssp-red); }
+	.ssp-ring span { font-size: 13px; font-weight: 700; color: var(--c); }
+	.ssp-medal { font-size: 36px; }
+	.ssp-more { float: inline-end; font-weight: 600; font-size: 13px; color: var(--ssp-green); }
+	.ssp-pending { border: 1px solid #f0c36d; background: #fff6e0; border-radius: 16px; padding: 12px 16px; margin-bottom: 12px; }
+	.ssp-btn { border: 0; border-radius: 20px; padding: 8px 18px; font-weight: 600; background: var(--ssp-green); color: #fff; cursor: pointer; }
+	.ssp-btn.soft { background: var(--ssp-soft); color: var(--ssp-green); }
+	.ssp-btn[disabled] { opacity: .6; }
+	.ssp-field { display: block; margin-bottom: 10px; }
+	.ssp-field input, .ssp-field textarea { display: block; width: 100%; border: 1px solid var(--ssp-line); border-radius: 12px; padding: 10px 12px; font-size: 16px; margin-top: 4px; }
+	.ssp-empty { color: var(--ssp-muted); padding: 16px 0; text-align: center; }
+	.ssp-gifts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+	.ssp-gift { border: 1px solid var(--ssp-line); border-radius: 16px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+	.ssp-gift-img { aspect-ratio: 1; background: var(--ssp-soft); display: grid; place-items: center; font-size: 40px; }
+	.ssp-gift-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+	.ssp-gift-body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+	.ssp-gift-name { font-weight: 600; }
+	.ssp-gift-pts { color: var(--ssp-green); font-weight: 700; }
+	.ssp-gift .ssp-btn { margin-top: auto; }
+	/* badges (badges.py): round pictures in a row that wraps, the name under each */
+	.ssp-badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 14px 10px; padding: 14px 12px; }
+	.ssp-bdg { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; min-width: 0; }
+	.ssp-bdg-img { width: 64px; height: 64px; border-radius: 50%; background: var(--ssp-soft); display: grid; place-items: center; font-size: 30px; overflow: hidden; box-shadow: 0 0 0 3px #f2c94c; }
+	.ssp-bdg-img img { width: 100%; height: 100%; object-fit: cover; }
+	.ssp-bdg-name { font-size: 13px; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }
+	.ssp-subs { display: flex; gap: 8px; margin-bottom: 16px; }
+	.ssp-sub-btn { border: 1px solid var(--ssp-line); background: none; color: var(--ssp-muted); border-radius: 999px; padding: 6px 16px; font-weight: 600; cursor: pointer; }
+	.ssp-sub-btn.on { background: var(--ssp-soft); color: var(--ssp-green); border-color: transparent; }
+	.ssp-chip.wait { background: #fff6e0; color: #8a5a00; }
+	.ssp-thumb { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; flex: none; background: var(--ssp-soft); display: grid; place-items: center; }
+	/* dark, as the app (ss_offline.js marks the page) or the browser is */
+	html[data-theme="dark"] body { background: #171717; }
+	html[data-theme="dark"] .ssp { --ssp-green: #7fd6a6; --ssp-soft: #1f3a2a; --ssp-line: #2f3532; --ssp-muted: #a3aea7; --ssp-red: #ffb4ab;
+		--ssp-red-soft: #4a1d18; color: #e4e8e5; }
+	html[data-theme="dark"] .ssp-head { background: #1f4d33; }
+	html[data-theme="dark"] :is(.ssp-card, .ssp-stat, .ssp-sheet-box, .ssp-field input, .ssp-field textarea) { background: #1f2321; color: inherit; }
+	html[data-theme="dark"] .ssp-frac { color: #e4e8e5; }
+	html[data-theme="dark"] .ssp-gift { background: #1f2321; }
+	html[data-theme="dark"] .ssp-chip.wait { background: #3a2e12; color: #f0c36d; }
+	html[data-theme="dark"] .ssp-ring { background: radial-gradient(closest-side, #1f2321 72%, transparent 73%), conic-gradient(var(--c) calc(var(--p) * 1%), #3a403c 0); }
+	html[data-theme="dark"] .ssp-day { background: #3a403c; }
+	html[data-theme="dark"] .ssp-day.yes { background: #4fae78; }
+	html[data-theme="dark"] .ssp-day.no { background: #a14a45; }
+	html[data-theme="dark"] .ssp-pending { background: #3a2e12; border-color: #7a5d1f; }
+	html[data-theme="dark"] .ssp-btn { background: #4fae78; color: #08210f; }
+	html[data-theme="dark"] .ssp-btn.soft { background: var(--ssp-soft); color: var(--ssp-green); }
+	html[data-theme="dark"] .ssp-tab { color: var(--ssp-muted); }
+	html[data-theme="dark"] .ssp-tab.on { color: var(--ssp-green); border-bottom-color: var(--ssp-green); }
+	html[data-theme="dark"] .ssp-x { color: inherit; }
+</style>
+
+<div class="ssp">
+	{% include "templates/includes/ss_profile_dock.html" %}
+	{# the header, as in My class: the class, its service and church, his points there; with several classes, a tap
+	   chooses another #}
+	{% set many = classes | length > 1 %}
+	<{{ "button" if many else "div" }} class="ssp-head" {% if many %}type="button" data-pick{% endif %}>
+		{% set initials = (s.full_name or "?")[:2] %}
+		{% if s.student_image %}<img class="ssp-photo" src="{{ s.student_image }}" alt=""
+			onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ssp-photo',textContent:{{ initials|tojson }}}))">
+		{% else %}<div class="ssp-photo">{{ initials }}</div>{% endif %}
+		<div style="min-width:0;text-align:start">
+			<h1>{{ current.title if current else _("No class yet") }}{% if many %} <span class="ssp-switch">{{ _("Change class") }}<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>{% endif %}</h1>
+			<div class="ssp-sub">{{ s.full_name }}{% if current %} · {{ [current.service_title, current.church_title] | select | join(" · ") }}{% endif %}</div>
+		</div>
+		{% if current %}<div class="ssp-pts">{{ _("{0} pts").format(points.total) }}</div>{% endif %}
+	</{{ "button" if many else "div" }}>
+
+	{% if many %}
+	<div class="ssp-sheet" hidden>
+		<div class="ssp-sheet-box" role="dialog" aria-label="{{ _('Choose a class') }}">
+			<div class="ssp-sheet-head"><b class="ssp-sheet-title" data-ask="{{ _('Which class do you want to enter?') }}">{{ _("Choose a class") }}</b><button type="button" class="ssp-x" data-close aria-label="{{ _('Close') }}">✕</button></div>
+			{% for c in classes %}
+			<a class="ssp-pick {{ 'on' if c.name == current.name else '' }}" href="/student?class={{ c.name | urlencode }}">
+				<div><b>{{ "✓ " if c.name == current.name else "" }}{{ c.title }}</b>
+					<div class="ssp-label">{{ [c.service_title, c.church_title] | select | join(" · ") }}{% if not c.current %} · {{ _("Left") }}{% endif %}</div></div>
+			</a>
+			{% endfor %}
+		</div>
+	</div>
+	{% endif %}
+
+	{# his details to change: sent for approval #}
+	{% if choose_language %}
+	<div class="ssp-sheet ssp-lang">
+		<div class="ssp-sheet-box" role="dialog" aria-label="اختر اللغه · Choose your language">
+			<div class="ssp-sheet-head"><b>اختر اللغه · Choose your language</b></div>
+			<div style="display:grid;gap:12px;padding:8px 0 16px">
+				<button type="button" class="ssp-btn ssp-lang-pick on" data-lang="ar" lang="ar">العربيه</button>
+				<button type="button" class="ssp-btn soft ssp-lang-pick" data-lang="en" lang="en">English</button>
+			</div>
+			<div style="text-align:end"><button type="button" class="ssp-btn" data-lang-go>متابعه · Continue</button></div>
+		</div>
+	</div>
+	{% endif %}
+	<div class="ssp-sheet ssp-edit" hidden>
+		<form class="ssp-sheet-box" role="dialog" aria-label="{{ _('Edit my details') }}">
+			<div class="ssp-sheet-head"><b>{{ _("Edit my details") }}</b><button type="button" class="ssp-x" data-close aria-label="{{ _('Close') }}">✕</button></div>
+			<p class="ssp-label">{{ _("A servant of your class approves the changes before they show.") }}</p>
+			{% for f in editable %}
+			<label class="ssp-field"><span class="ssp-label">{{ f.label }}</span>
+				{% if f.field in ("address", "hobbies") %}<textarea name="{{ f.field }}" rows="2">{{ f.value }}</textarea>
+				{% else %}<input name="{{ f.field }}" value="{{ f.value }}" {% if "mobile" in f.field %}type="tel" dir="ltr"{% elif "email" in f.field %}type="email" dir="ltr"{% endif %}>{% endif %}
+			</label>
+			{% endfor %}
+			<div class="ssp-error ssp-label" style="color:var(--ssp-red)"></div>
+			<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+				<button type="button" class="ssp-btn soft" data-close>{{ _("Cancel") }}</button>
+				<button type="submit" class="ssp-btn">{{ _("Send for approval") }}</button>
+			</div>
+		</form>
+	</div>
+
+	<div class="ssp-tabs" role="tablist">
+		<button class="ssp-tab on" data-pane="report">{{ _("Report") }}</button>
+		<button class="ssp-tab" data-pane="points">{{ _("Points") }}</button>
+		<button class="ssp-tab" data-pane="attendance">{{ _("Attendance") }}</button>
+		<button class="ssp-tab" data-pane="servants">{{ _("Servants") }}</button>
+		<button class="ssp-tab" data-pane="details">{{ _("My details") }}</button>
+	</div>
+
+	{# ---- Report: his class at a glance, as the servants' Report (rings, cards) ---- #}
+	{% macro ring(a, b) %}{% set pct = ((100 * a / b) | round | int) if b else 0 %}
+		<div class="ssp-ring {{ 'good' if pct >= 75 else 'mid' if pct >= 50 else 'low' }}" style="--p:{{ pct }}"><span>{{ (pct ~ "%") if b else "—" }}</span></div>{% endmacro %}
+{% macro badge_grid(list) %}<div class="ssp-card"><div class="ssp-badges">
+	{% for b in list %}<div class="ssp-bdg" title="{{ b.description or '' }}">
+		<div class="ssp-bdg-img">{% if b.image %}<img src="{{ b.image }}" alt="" loading="lazy">{% else %}🏅{% endif %}</div>
+		<div class="ssp-bdg-name">{{ b.badge_name }}</div>
+		{% if b.day %}<div class="ssp-label">{{ b.day }}</div>{% endif %}
+	</div>{% endfor %}
+</div></div>{% endmacro %}
+	<div class="ssp-pane on" data-pane="report">
+		{% if current %}
+		<div class="ssp-stats">
+			<a class="ssp-stat ssp-stat-link" href="#attendance" data-go="attendance">
+				<div class="ssp-stat-head">{{ _("My attendance") }}</div>
+				<div class="ssp-stat-body"><div><b class="ssp-frac">{{ attendance.attended }}<small>/{{ attendance.recorded }}</small></b>
+					<div class="ssp-label">{{ _("Meetings in the last 12 weeks") }}</div></div>{{ ring(attendance.attended, attendance.recorded) }}</div>
+			</a>
+			<a class="ssp-stat ssp-stat-link" href="#points" data-go="points">
+				<div class="ssp-stat-head">{{ _("My points") }}</div>
+				<div class="ssp-stat-body"><div><b class="ssp-frac">{{ points.total }}</b>
+					<div class="ssp-label">{{ _("#{0} of {1} in the class").format(report.rank, report.of) }}</div></div>
+					<div class="ssp-medal">{{ "🥇" if report.rank == 1 else "🥈" if report.rank == 2 else "🥉" if report.rank == 3 else "⭐" }}</div></div>
+			</a>
+			<a class="ssp-stat ssp-stat-link" href="#attendance" data-go="attendance">
+				<div class="ssp-stat-head">{{ _("Last meeting") }}</div>
+				<div class="ssp-stat-body"><div>{% if report.last %}<b class="ssp-frac" style="font-size:20px">{{ report.last.day }}</b>
+					<span class="ssp-chip {{ '' if report.last.came else 'no' }}">{{ _(report.last.status) }}</span>
+					{% else %}<b class="ssp-frac">—</b><div class="ssp-label">{{ _("No meeting has been recorded yet") }}</div>{% endif %}</div></div>
+			</a>
+		</div>
+		{% if report.next %}<div class="ssp-card"><div class="ssp-row"><span class="ssp-label">{{ _("Next meeting") }}</span><span class="ssp-value">{{ report.next }}</span></div></div>{% endif %}
+		{% if attendance.months %}
+		<div class="ssp-title">{{ _("My year") }}</div>
+		<div class="ssp-card">
+			<div class="ssp-heat"><div class="ssp-heat-in">
+				{% for m in attendance.months %}
+				<div><div class="ssp-month-name">{{ m.label }}</div><div class="ssp-days">
+					{% for d in m.days %}<span class="ssp-day {{ d.state }}" title="{{ d.day }}"></span>{% endfor %}
+				</div></div>
+				{% endfor %}
+			</div></div>
+			<div class="ssp-label" style="padding-bottom:12px">{{ _("Your meeting days over the last year: green you came, red you were absent") }}</div>
+		</div>
+		{% endif %}
+		{% if badges %}<div class="ssp-title">{{ _("My badges") }} <a href="#badges" data-go="badges" class="ssp-more">{{ _("All") }}</a></div>
+		{{ badge_grid(badges) }}{% endif %}
+		<div class="ssp-title">{{ _("Latest points") }} <a href="#points" data-go="points" class="ssp-more">{{ _("All") }}</a></div>
+		<div class="ssp-card">
+			{% for p in report.recent %}
+			<div class="ssp-row {{ 'ssp-struck' if p.reversed_by else '' }}">
+				<div><div>{{ p.reason or _("Points") }}</div><div class="ssp-label">{{ p.day }}</div></div>
+				<span class="{{ 'ssp-plus' if p.points > 0 else 'ssp-minus' }}">{{ ('+' if p.points > 0 else '') ~ p.points }}</span>
+			</div>
+			{% else %}<div class="ssp-empty">{{ _("No points yet.") }}</div>{% endfor %}
+		</div>
+		{% else %}<div class="ssp-empty">{{ _("You aren't in a class yet.") }}</div>{% endif %}
+	</div>
+
+	{# ---- My details ---- #}
+	<div class="ssp-pane" data-pane="details">
+		{% if pending %}
+		<div class="ssp-pending">
+			<b>{{ _("Waiting for a servant to approve") }}</b> <span class="ssp-label">· {{ pending.on }}</span>
+			{% for c in pending.changes %}<div>{{ c.label }}: <span class="ssp-struck">{{ c.old or "—" }}</span> → <b>{{ c.new or "—" }}</b></div>{% endfor %}
+		</div>
+		{% endif %}
+		<div style="text-align:end;margin-bottom:12px"><button type="button" class="ssp-btn" data-edit>{{ _("Edit my details") }}</button></div>
+		{% macro row(label, value) %}{% if value %}<div class="ssp-row"><span class="ssp-label">{{ label }}</span><span class="ssp-value">{{ value }}</span></div>{% endif %}{% endmacro %}
+		<div class="ssp-card">
+			{{ row(_("Name"), s.full_name) }}
+			{{ row(_("Classes"), classes | selectattr("current") | map(attribute="title") | join(" · ")) }}
+			{{ row(_("Grade"), s.grade) }}
+			{{ row(_("Date of Birth"), s.birthday) }}
+			{{ row(_("Gender"), _(s.gender) if s.gender else "") }}
+		</div>
+		<div class="ssp-card">
+			{{ row(_("Mobile"), s.mobile) }}
+			{{ row(_("Email"), s.email) }}
+			{{ row(_("Address"), [s.address, s.area, s.city] | select | join(" · ")) }}
+			{{ row(_("Father"), [s.father_name, s.father_mobile] | select | join(" · ")) }}
+			{{ row(_("Mother"), [s.mother_name, s.mother_mobile] | select | join(" · ")) }}
+			{{ row(_("Parent"), [s.parent_name, s.parent_mobile] | select | join(" · ")) }}
+		</div>
+		{% if s.school_or_college or s.hobbies or s.church_membership_id %}
+		<div class="ssp-card">
+			{{ row(_("School or college"), s.school_or_college) }}
+			{{ row(_("Hobbies"), s.hobbies) }}
+			{{ row(_("Church membership ID"), s.church_membership_id) }}
+		</div>
+		{% endif %}
+	</div>
+
+	{# ---- Points ---- #}
+	<div class="ssp-pane" data-pane="points">
+		{# two views (2026-11-20): his points (first) and the class's gifts #}
+		{% if gifts or badges is not none %}<div class="ssp-subs"><button type="button" class="ssp-sub-btn on" data-sub="points">{{ _("My points") }}</button>
+			{% if gifts %}<button type="button" class="ssp-sub-btn" data-sub="gifts">{{ _("Gifts") }}</button>{% endif %}
+			{% if badges is not none %}<button type="button" class="ssp-sub-btn" data-sub="badges">{{ _("Badges") }}</button>{% endif %}</div>{% endif %}
+		<div class="ssp-sub" data-sub="points">
+		<div class="ssp-stats">
+			<div class="ssp-stat"><span class="ssp-label">{{ _("My points in {0}").format(current.title) if current else _("Points") }}</span><b>{{ points.total }}</b></div>
+		</div>
+		<div class="ssp-title">{{ _("Latest entries") }}</div>
+		<div class="ssp-card">
+			{% for p in points.entries %}
+			<div class="ssp-row {{ 'ssp-struck' if p.reversed_by else '' }}">
+				<div><div>{{ p.reason or _("Points") }}</div>
+					<div class="ssp-label">{{ p.day }}{% if p.reverses %} · {{ _("correction") }}{% endif %}</div></div>
+				<span class="{{ 'ssp-plus' if p.points > 0 else 'ssp-minus' }}">{{ ('+' if p.points > 0 else '') ~ p.points }}</span>
+			</div>
+			{% else %}<div class="ssp-empty">{{ _("No points yet.") }}</div>{% endfor %}
+		</div>
+		</div>
+
+	{# ---- Badges: the ones he got (badges.py); only shown ---- #}
+	{% if badges is not none %}
+	<div class="ssp-sub" data-sub="badges" hidden>
+		{% if badges %}{{ badge_grid(badges) }}{% else %}<div class="ssp-card"><div class="ssp-empty">{{ _("No badges yet.") }}</div></div>{% endif %}
+	</div>
+	{% endif %}
+
+	{# ---- Gifts: the class's gifts for his points there, and what he has asked for (gifts.py) ---- #}
+	{% if gifts %}
+	<div class="ssp-sub" data-sub="gifts" hidden>
+		<div class="ssp-stats">
+			<div class="ssp-stat"><span class="ssp-label">{{ _("My points in {0}").format(current.title) }}</span><b>{{ gifts.total }}</b></div>
+		</div>
+		<div class="ssp-gifts">
+			{% for g in gifts["items"] %}
+			<div class="ssp-gift">
+				<div class="ssp-gift-img">{% if g.image %}<img src="{{ g.image }}" alt="" loading="lazy">{% else %}🎁{% endif %}</div>
+				<div class="ssp-gift-body">
+					<div class="ssp-gift-name">{{ g.item_name }}</div>
+					<div class="ssp-gift-pts">{{ _("{0} pts").format(g.points) }}</div>
+					{% if gifts.total >= g.points %}
+					<button type="button" class="ssp-btn" data-gift="{{ g.name }}" data-gift-name="{{ g.item_name }}" data-gift-points="{{ g.points }}">{{ _("Get it") }}</button>
+					{% else %}
+					<button type="button" class="ssp-btn soft" disabled>{{ _("{0} more points").format(g.points - gifts.total) }}</button>
+					{% endif %}
+				</div>
+			</div>
+			{% else %}<div class="ssp-empty" style="grid-column:1/-1">{{ _("No gifts in this class yet.") }}</div>{% endfor %}
+		</div>
+		<div class="ssp-title">{{ _("My gifts") }}</div>
+		<div class="ssp-card">
+			{% for r in gifts.mine %}
+			<div class="ssp-row">
+				<div style="display:flex;gap:12px;align-items:center;min-width:0">
+					{% if r.image %}<img class="ssp-thumb" src="{{ r.image }}" alt="">{% else %}<div class="ssp-thumb">🎁</div>{% endif %}
+					<div><div>{{ r.gift_name }}</div>
+						<div class="ssp-label">{{ r.day }} · {{ _("{0} pts").format(r.points) }}{% if r.status in ("Refused", "Cancelled", "Returned") %} · {{ _("points given back") }}{% endif %}</div></div>
+				</div>
+				<div style="display:flex;gap:8px;align-items:center">
+					<span class="ssp-chip {{ 'wait' if r.status == 'Requested' else 'no' if r.status in ('Refused', 'Cancelled', 'Returned') else '' }}">{{ _("Waiting") if r.status == "Requested" else _(r.status) }}</span>
+					{% if r.status == "Requested" %}<button type="button" class="ssp-btn soft" data-cancel="{{ r.name }}">{{ _("Cancel") }}</button>{% endif %}
+				</div>
+			</div>
+			{% else %}<div class="ssp-empty">{{ _("You haven't asked for a gift yet.") }}</div>{% endfor %}
+		</div>
+	</div>
+	{% endif %}
+	</div>
+	{% if gifts %}
+	<div class="ssp-sheet ssp-ask" hidden>
+		<div class="ssp-sheet-box" role="dialog">
+			<div class="ssp-sheet-head"><b class="ssp-ask-title"></b><button type="button" class="ssp-x" data-close aria-label="{{ _('Close') }}">✕</button></div>
+			<p class="ssp-ask-text" data-text="{{ _('{0} points will be taken from your {1} points. A servant hands you the gift; until then you can cancel and get the points back.') }}"></p>
+			<div class="ssp-error ssp-label" style="color:var(--ssp-red)"></div>
+			<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+				<button type="button" class="ssp-btn soft" data-close>{{ _("Cancel") }}</button>
+				<button type="button" class="ssp-btn" data-ask-go>{{ _("Get it") }}</button>
+			</div>
+		</div>
+	</div>
+	{% endif %}
+
+	{# ---- Attendance ---- #}
+	<div class="ssp-pane" data-pane="attendance">
+		<div class="ssp-stats">
+			<div class="ssp-stat"><span class="ssp-label">{{ _("Last 12 weeks") }}</span>
+				<b>{{ (attendance.rate ~ "%") if attendance.rate is not none else "—" }}</b>
+				<span class="ssp-label">{{ _("{0} of {1} meetings").format(attendance.attended, attendance.recorded) }}</span></div>
+		</div>
+		{% if attendance.months %}
+		<div class="ssp-card">
+			<div class="ssp-heat"><div class="ssp-heat-in">
+				{% for m in attendance.months %}
+				<div><div class="ssp-month-name">{{ m.label }}</div><div class="ssp-days">
+					{% for d in m.days %}<span class="ssp-day {{ d.state }}" title="{{ d.day }}"></span>{% endfor %}
+				</div></div>
+				{% endfor %}
+			</div></div>
+			<div class="ssp-label" style="padding-bottom:12px">{{ _("Your meeting days over the last year: green you came, red you were absent") }}</div>
+		</div>
+		{% endif %}
+		<div class="ssp-title">{{ _("Meetings") }}</div>
+		<div class="ssp-card">
+			{% for m in attendance.meetings %}
+			<div class="ssp-row"><div>{{ m.day }}</div>
+				<span class="ssp-chip {{ '' if m.came else 'no' }}">{{ _(m.status) }}</span></div>
+			{% else %}<div class="ssp-empty">{{ _("No meetings yet.") }}</div>{% endfor %}
+		</div>
+	</div>
+
+	{# ---- Servants ---- #}
+	<div class="ssp-pane" data-pane="servants">
+		<div class="ssp-card">
+			{% for v in servants %}
+			<div class="ssp-row" style="justify-content:flex-start">
+				<div class="ssp-photo" style="width:40px;height:40px;font-size:15px">{{ (v.full_name or "?")[:2] }}</div>
+				<div><div>{{ v.full_name }}</div><div class="ssp-label">{{ v.roles | join(" · ") }}</div></div>
+			</div>
+			{% else %}<div class="ssp-empty">{{ _("No servants serve in this class yet.") }}</div>{% endfor %}
+		</div>
+	</div>
+</div>
+
+{# his page and his account (his language, password, signing out) in a bottom bar, as the servants' (2026-11-04) #}
+{% set ss_tab = "home" %}{% include "templates/includes/ss_student_tabbar.html" %}
+
+<script>
+	// the Points tab's two views; #gifts opens it on the gifts (after asking for one, the page comes back there)
+	const sub = (v) => {
+		document.querySelectorAll(".ssp-sub-btn").forEach((b) => b.classList.toggle("on", b.dataset.sub === v));
+		document.querySelectorAll(".ssp-sub").forEach((x) => { x.hidden = x.dataset.sub !== v; });
+	};
+	document.querySelectorAll(".ssp-sub-btn").forEach((b) => b.addEventListener("click", () => {
+		sub(b.dataset.sub);
+		history.replaceState(null, "", b.dataset.sub === "points" ? "#points" : `#${b.dataset.sub}`);
+		document.querySelectorAll(".ssp-pick").forEach((a) => { a.hash = b.dataset.sub; });
+	}));
+	// the tab stays the same when another class is chosen (#tab)
+	const show = (pane) => {
+		if ((pane === "gifts" || pane === "badges") && document.querySelector(`.ssp-sub[data-sub=${pane}]`)) { show("points"); sub(pane); history.replaceState(null, "", `#${pane}`); return; }
+		if (!document.querySelector(`.ssp-pane[data-pane="${pane}"]`)) return;
+		document.querySelectorAll(".ssp-tab, .ssp-pane").forEach((x) => x.classList.toggle("on", x.dataset.pane === pane));
+		history.replaceState(null, "", `#${pane}`);
+		document.querySelectorAll(".ssp-pick").forEach((a) => { a.hash = pane; });
+	};
+	document.querySelectorAll(".ssp-tab").forEach((b) => b.addEventListener("click", () => show(b.dataset.pane)));
+	show(location.hash.slice(1) || "report");
+	document.querySelectorAll("[data-go]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); show(a.dataset.go); scrollTo(0, 0); }));
+	const edit = document.querySelector(".ssp-edit");
+	document.querySelector("[data-edit]").addEventListener("click", () => { edit.hidden = false; });
+	edit.addEventListener("click", (e) => { if (e.target === edit || e.target.closest("[data-close]")) edit.hidden = true; });
+	edit.querySelector("form").addEventListener("submit", (e) => {
+		e.preventDefault();
+		const btn = e.submitter, values = Object.fromEntries(new FormData(e.target));
+		btn.disabled = true;
+		frappe.call({ method: "coptic_sunday_school.student_page.request_change", args: { values }, type: "POST",
+			callback: () => location.reload(),
+			error: () => { btn.disabled = false; } });
+	});
+	// gifts: ask for one (his points are taken now), or cancel one still waiting
+	{% if gifts %}
+	const ask = document.querySelector(".ssp-ask");
+	if (ask) {
+		// one sheet for both: getting a gift, or cancelling one still waiting (no browser confirm: the app's web view has none)
+		let go = null;
+		const $ = (q) => ask.querySelector(q), btn = $("[data-ask-go]");
+		const open = (title, text, label, call) => {
+			$(".ssp-ask-title").textContent = title;
+			$(".ssp-ask-text").textContent = text;
+			btn.textContent = label;
+			btn.disabled = false;
+			go = call;
+			ask.hidden = false;
+		};
+		document.querySelectorAll("[data-gift]").forEach((b) => b.addEventListener("click", () => open(b.dataset.giftName,
+			$(".ssp-ask-text").dataset.text.replace("{0}", b.dataset.giftPoints).replace("{1}", {{ gifts.total | tojson }}),
+			{{ _("Get it") | tojson }}, { method: "coptic_sunday_school.gifts.request_gift", args: { gift: b.dataset.gift, klass: {{ current.name | tojson }} } })));
+		document.querySelectorAll("[data-cancel]").forEach((b) => b.addEventListener("click", () => open({{ _("Cancel this request?") | tojson }},
+			{{ _("Your points come back to you.") | tojson }}, {{ _("Cancel the request") | tojson }},
+			{ method: "coptic_sunday_school.gifts.act", args: { name: b.dataset.cancel, action: "cancel" } })));
+		ask.addEventListener("click", (e) => { if (e.target === ask || e.target.closest("[data-close]")) ask.hidden = true; });
+		btn.addEventListener("click", () => {
+			btn.disabled = true;
+			frappe.call({ ...go, type: "POST", callback: () => location.reload(), error: () => { btn.disabled = false; } });
+		});
+	}
+	{% endif %}
+	// his first sign-in: Arabic or English, Arabic already chosen (language.py)
+	const langs = document.querySelector(".ssp-lang");
+	if (langs) {
+		let lang = "ar";
+		langs.querySelectorAll(".ssp-lang-pick").forEach((b) => b.addEventListener("click", () => {
+			lang = b.dataset.lang;
+			langs.querySelectorAll(".ssp-lang-pick").forEach((x) => x.classList.toggle("soft", x !== b));
+		}));
+		langs.querySelector("[data-lang-go]").addEventListener("click", (e) => {
+			e.target.disabled = true;
+			frappe.call({ method: "coptic_sunday_school.language.choose_language", args: { language: lang }, type: "POST",
+				callback: () => location.reload(), error: () => { e.target.disabled = false; } });
+		});
+	}
+	const sheet = document.querySelector(".ssp-sheet:not(.ssp-edit):not(.ssp-lang)");
+	if (sheet) {
+		document.querySelector("[data-pick]").addEventListener("click", () => { sheet.hidden = false; });
+		// in several classes: asked which one at the start of each visit (a sign-in, the app opened again; 2026-11-04)
+		const ASKED = "ss:class-asked";
+		try { const c = new URLSearchParams(location.search).get("class"); if (c) sessionStorage.setItem("ss:class", c); } catch (e) {}
+		let asked = "1";
+		try { asked = sessionStorage.getItem(ASKED); } catch (e) {}
+		if (!document.querySelector(".ssp-lang")) try { sessionStorage.setItem(ASKED, "1"); } catch (e) {}  // after his language
+		if (!asked && !new URLSearchParams(location.search).has("class") && !document.querySelector(".ssp-lang")) {
+			const title = sheet.querySelector(".ssp-sheet-title");
+			title.textContent = title.dataset.ask;
+			sheet.hidden = false;
+		}
+		sheet.addEventListener("click", (e) => { if (e.target === sheet || e.target.closest("[data-close]")) sheet.hidden = true; });
+		document.addEventListener("keydown", (e) => { if (e.key === "Escape") sheet.hidden = true; });
+	}
+</script>
+{% endblock %}

@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "curriculum",
+  "sub_curriculum",
+  "sequence",
+  "cb_1",
+  "citation",
+  "verse",
+  "main_points",
+  "photo",
+  "pdf_url",
+  "pdf_drive_url",
+  "sol_id",
+  "sb_links",
+  "links"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "curriculum",
+   "fieldtype": "Data",
+   "label": "Curriculum",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sub_curriculum",
+   "fieldtype": "Data",
+   "label": "Sub Curriculum",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sequence",
+   "fieldtype": "Int",
+   "label": "Order in curriculum"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "citation",
+   "fieldtype": "Data",
+   "label": "Bible reference"
+  },
+  {
+   "fieldname": "verse",
+   "fieldtype": "Small Text",
+   "label": "Memory verse"
+  },
+  {
+   "fieldname": "main_points",
+   "fieldtype": "Text",
+   "label": "Main points"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Data",
+   "label": "Photo link",
+   "options": "URL"
+  },
+  {
+   "fieldname": "pdf_url",
+   "fieldtype": "Data",
+   "label": "PDF link",
+   "options": "URL"
+  },
+  {
+   "fieldname": "pdf_drive_url",
+   "fieldtype": "Data",
+   "label": "PDF on Drive",
+   "options": "URL",
+   "description": "Our own copy on Google Drive; shown instead of the Sons of Light link"
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "sb_links",
+   "fieldtype": "Section Break",
+   "label": "Materials"
+  },
+  {
+   "fieldname": "links",
+   "fieldtype": "Table",
+   "label": "Links",
+   "options": "Lesson Link"
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-16 15:37:31.979199",
+ "modified_by": "Administrator",
+ "module": "Attendance",
+ "name": "Lesson",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:LSN-{#####}",
+ "title_field": "title",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

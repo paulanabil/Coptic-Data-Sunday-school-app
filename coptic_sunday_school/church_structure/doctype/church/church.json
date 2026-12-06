@@ -1,0 +1,248 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_details",
+  "church_name",
+  "church_code",
+  "governorate",
+  "diocese",
+  "is_active",
+  "sb_geo",
+  "area",
+  "city",
+  "cb_geo",
+  "state",
+  "country",
+  "sb_contact_ch",
+  "phone",
+  "timezone",
+  "language",
+  "cb_ch_2",
+  "church_status",
+  "users_limit",
+  "sol_id",
+  "sb_more_ch",
+  "logo",
+  "address",
+  "tab_connections"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "church_name",
+   "fieldtype": "Data",
+   "label": "Church Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "church_code",
+   "fieldtype": "Data",
+   "label": "Church Code",
+   "unique": 1,
+   "description": "Short unique code, e.g. MALAK-MANS"
+  },
+  {
+   "fieldname": "governorate",
+   "fieldtype": "Link",
+   "label": "Governorate",
+   "options": "Governorate",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "diocese",
+   "fieldtype": "Link",
+   "label": "Diocese",
+   "options": "Diocese",
+   "fetch_from": "governorate.diocese",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "sb_geo",
+   "fieldtype": "Section Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Area",
+   "options": "Area",
+   "in_standard_filter": 1,
+   "description": "Country → State → City → Area, filled from here"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "City",
+   "fetch_from": "area.city",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "cb_geo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "Governorate",
+   "fetch_from": "area.state",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country",
+   "fetch_from": "area.country",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sb_contact_ch",
+   "fieldtype": "Section Break",
+   "label": "Contact & status"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "timezone",
+   "fieldtype": "Data",
+   "label": "Timezone",
+   "default": "Africa/Cairo"
+  },
+  {
+   "fieldname": "language",
+   "fieldtype": "Data",
+   "label": "Language",
+   "default": "Arabic"
+  },
+  {
+   "fieldname": "cb_ch_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "church_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nPending\nInactive",
+   "default": "Active",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "users_limit",
+   "fieldtype": "Int",
+   "label": "Users Limit",
+   "description": "Max accounts, from Sons of Light"
+  },
+  {
+   "fieldname": "sol_id",
+   "fieldtype": "Data",
+   "label": "Sons of Light ID",
+   "unique": 1,
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1,
+   "description": "Set by the Sons of Light sync — do not edit"
+  },
+  {
+   "fieldname": "sb_more_ch",
+   "fieldtype": "Section Break",
+   "label": "More",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "logo",
+   "fieldtype": "Attach Image",
+   "label": "Logo"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "tab_connections",
+   "fieldtype": "Tab Break",
+   "label": "Connections",
+   "show_dashboard": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-18 14:12:46.738232",
+ "modified_by": "Administrator",
+ "module": "Church Structure",
+ "name": "Church",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Servant",
+   "read": 1
+  },
+  {
+   "role": "SS Student",
+   "read": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "format:CH-{####}",
+ "title_field": "church_name",
+ "search_fields": "church_code,city",
+ "image_field": "logo",
+ "naming_rule": "Expression",
+ "show_title_field_in_link": 1
+}

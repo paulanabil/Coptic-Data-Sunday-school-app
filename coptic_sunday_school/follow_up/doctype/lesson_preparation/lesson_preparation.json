@@ -1,0 +1,130 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-11-11 13:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "class",
+  "meeting_date",
+  "servant",
+  "prepared",
+  "prepared_at",
+  "aid_prepared",
+  "aid",
+  "aid_at",
+  "assigned_notified",
+  "stop_reminders",
+  "snooze_until",
+  "last_reminded"
+ ],
+ "fields": [
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "label": "Class",
+   "options": "Sunday School Class",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "meeting_date",
+   "fieldtype": "Date",
+   "label": "Meeting date",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "servant",
+   "fieldtype": "Link",
+   "label": "Lesson leader",
+   "options": "Sunday School Servant",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "prepared",
+   "fieldtype": "Check",
+   "label": "Lesson prepared"
+  },
+  {
+   "fieldname": "prepared_at",
+   "fieldtype": "Datetime",
+   "label": "Lesson prepared at",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "aid_prepared",
+   "fieldtype": "Check",
+   "label": "Visual aid prepared"
+  },
+  {
+   "fieldname": "aid",
+   "fieldtype": "Small Text",
+   "label": "Visual aid"
+  },
+  {
+   "fieldname": "aid_at",
+   "fieldtype": "Datetime",
+   "label": "Visual aid prepared at",
+   "read_only": 1
+  },
+  {
+   "fieldname": "assigned_notified",
+   "fieldtype": "Check",
+   "label": "Leader told",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "stop_reminders",
+   "fieldtype": "Check",
+   "label": "Stop reminders",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "snooze_until",
+   "fieldtype": "Date",
+   "label": "Remind again from",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "last_reminded",
+   "fieldtype": "Date",
+   "label": "Last reminded",
+   "hidden": 1,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-11-24 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Follow-up",
+ "name": "Lesson Preparation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

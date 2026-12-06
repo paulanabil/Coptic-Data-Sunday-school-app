@@ -1,0 +1,36 @@
+{# A student's bottom bar (asked for on 2026-11-04), as the servants' in the desk (public/js/ss_shell.js): his page and
+   his account. Set ss_tab ("home" or "me") before including it. The class names are the desk's, so the phone app's
+   rules apply here too (ss_offline.js: room for the home indicator, a tap's haptic). #}
+<style>
+	.ss-tabbar { position: fixed; inset-inline: 0; bottom: 0; z-index: 1020; display: flex; justify-content: space-around;
+		padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: color-mix(in srgb, #fff 86%, transparent);
+		backdrop-filter: saturate(180%) blur(18px); -webkit-backdrop-filter: saturate(180%) blur(18px);
+		border-top: 1px solid rgba(0,0,0,.08); }
+	.ss-tabbar-item { flex: 1 1 0; min-width: 0; max-width: 140px; display: flex; flex-direction: column; align-items: center;
+		gap: 3px; color: #6b6f76; font-size: 11px; font-weight: 500; text-decoration: none !important; padding: 2px; }
+	.ss-tabbar-item svg { width: 24px; height: 24px; box-sizing: content-box; padding: 3px 18px; border-radius: 16px; }
+	.ss-tabbar-item.active { color: #27885a; font-weight: 600; }
+	.ss-tabbar-item.active svg { stroke-width: 2.3; background: #dcf1e3; }
+	body.ss-has-tabbar { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+	html[data-theme="dark"] .ss-tabbar { background: color-mix(in srgb, #171717 86%, transparent); border-top-color: rgba(255,255,255,.08); }
+	html[data-theme="dark"] .ss-tabbar-item { color: #a3aea7; }
+	html[data-theme="dark"] .ss-tabbar-item.active { color: #7fd6a6; }
+	html[data-theme="dark"] .ss-tabbar-item.active svg { background: #1f3a2a; }
+	@media print { .ss-tabbar { display: none !important; } }
+</style>
+<nav class="ss-tabbar" aria-label="{{ _('Sunday School') }}">
+	<a class="ss-tabbar-item{% if ss_tab == 'home' %} active{% endif %}" href="/student">
+		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+		<span>{{ _("Home") }}</span></a>
+	<a class="ss-tabbar-item{% if ss_tab == 'me' %} active{% endif %}" href="/me">
+		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-5.5 5.6a7 7 0 0 1 11 0"/></svg>
+		<span>{{ _("Me") }}</span></a>
+</nav>
+<script>
+	document.body.classList.add("ss-has-tabbar");
+	// الرئيسيه opens the class he chose in this visit (student.html keeps it)
+	try {
+		const c = sessionStorage.getItem("ss:class");
+		if (c) document.querySelector(".ss-tabbar-item[href='/student']").href = "/student?class=" + encodeURIComponent(c);
+	} catch (e) {}
+</script>

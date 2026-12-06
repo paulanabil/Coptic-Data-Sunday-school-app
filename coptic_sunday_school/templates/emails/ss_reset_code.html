@@ -1,0 +1,7 @@
+{# The code that changes a password (password_reset.py), in the account's own language. #}
+<div dir="{{ 'rtl' if lang.startswith('ar') else 'ltr' }}" style="font-family:Arial,sans-serif;max-width:480px;margin:auto;color:#181d19">
+	<p>{{ _("Your code to change your Coptic Data password:", lang=lang) }}</p>
+	<p style="font-size:32px;font-weight:700;letter-spacing:8px;text-align:center;margin:24px 0" dir="ltr">{{ code }}</p>
+	<p>{{ _("It works once, for {0} minutes. Enter it on the {1} page.", lang=lang).format(minutes, '<a href="' ~ link ~ '">' ~ _("Reset Password", lang=lang) ~ '</a>') }}</p>
+	<p style="color:#5f6b63">{{ _("If you didn't ask for it, ignore this e-mail: your password stays as it is. Never share this code.", lang=lang) }}</p>
+</div>

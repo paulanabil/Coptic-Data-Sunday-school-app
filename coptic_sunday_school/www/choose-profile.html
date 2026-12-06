@@ -1,0 +1,64 @@
+{% extends "templates/web.html" %}
+{# Which profile? (www/choose-profile.py): one card per profile of this login, the servant first; a tap opens it. #}
+
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block page_content %}
+<style>
+	.ssc { --ssc-green: #27885a; --ssc-soft: #e6f5ec; --ssc-line: #e3e6e3; --ssc-muted: #5f6b63; max-width: 520px; margin: 0 auto;
+		padding: 32px 16px 48px; color: #181d19; }
+	.ssc h1 { font-size: 22px; font-weight: 700; margin: 8px 4px 6px; }
+	.ssc-note { color: var(--ssc-muted); margin: 0 4px 20px; }
+	.ssc-card { display: flex; align-items: center; gap: 14px; width: 100%; border: 1px solid var(--ssc-line); border-radius: 20px;
+		background: #fff; padding: 14px 16px; margin-bottom: 12px; font: inherit; color: inherit; text-align: start; cursor: pointer;
+		transition: transform .12s ease, background .12s; -webkit-tap-highlight-color: transparent; }
+	.ssc-card:active { transform: scale(.98); background: var(--ssc-soft); }
+	.ssc-card[aria-busy] { background: var(--ssc-soft); pointer-events: none; }
+	.ssc-photo { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; background: var(--ssc-soft); color: var(--ssc-green);
+		display: grid; place-items: center; font-weight: 700; font-size: 20px; }
+	.ssc-name { font-size: 17px; font-weight: 600; }
+	.ssc-sub { color: var(--ssc-muted); font-size: 13px; margin-top: 2px; }
+	.ssc-kind { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 10px; background: var(--ssc-soft);
+		color: var(--ssc-green); margin-bottom: 4px; }
+	.ssc-go { margin-inline-start: auto; color: var(--ssc-muted); flex: none; }
+	.ssc-spin { width: 22px; height: 22px; border-radius: 50%; border: 2.5px solid var(--ssc-green); border-color: var(--ssc-green) var(--ssc-green) transparent transparent;
+		animation: ssc-spin .7s linear infinite; }
+	@keyframes ssc-spin { to { transform: rotate(360deg); } }
+	html[dir="rtl"] .ssc-go svg { transform: scaleX(-1); }
+	.ssc-out { display: block; text-align: center; margin-top: 20px; color: var(--ssc-muted); }
+	html[data-theme="dark"] body { background: #171717; }
+	html[data-theme="dark"] .ssc { --ssc-green: #7fd6a6; --ssc-soft: #1f3a2a; --ssc-line: #2f3532; --ssc-muted: #a3aea7; color: #e4e8e5; }
+	html[data-theme="dark"] .ssc-card { background: #1f2321; }
+</style>
+
+<div class="ssc">
+	<h1>{{ _("Which account do you want to enter?") }}</h1>
+	<p class="ssc-note">{{ _("Your login opens more than one account. You can switch between them at the top at any time.") }}</p>
+	{% for p in profiles %}
+	<button type="button" class="ssc-card" data-name="{{ p.name }}">
+		{% if p.image %}<img class="ssc-photo" src="{{ p.image }}" alt=""
+			onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ssc-photo',textContent:{{ p.initials|tojson }}}))">
+		{% else %}<div class="ssc-photo">{{ p.initials }}</div>{% endif %}
+		<div style="min-width:0">
+			<span class="ssc-kind">{{ _("Servant") if p.kind == "servant" else _("Student") }}</span>
+			<div class="ssc-name">{{ p.full_name }}</div>
+			{% if p.place %}<div class="ssc-sub">{{ p.place }}</div>{% endif %}
+		</div>
+		<span class="ssc-go"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span>
+	</button>
+	{% endfor %}
+	<a class="ssc-out" href="/?cmd=web_logout">{{ _("Logout") }}</a>
+</div>
+
+<script>
+	document.querySelectorAll(".ssc-card").forEach((b) => b.addEventListener("click", () => {
+		if (document.querySelector(".ssc-card[aria-busy]")) return;
+		b.setAttribute("aria-busy", "true");
+		b.querySelector(".ssc-go").innerHTML = '<span class="ssc-spin"></span>';  // at once: the tap was taken
+		frappe.call({ method: "coptic_sunday_school.accounts.set_profile", args: { name: b.dataset.name }, type: "POST",
+			callback: (r) => location.replace(r.message.home),
+			error: () => { b.removeAttribute("aria-busy"); location.reload(); } });
+	}));
+</script>
+{% endblock %}

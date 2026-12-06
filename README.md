@@ -1,0 +1,106 @@
+# Coptic Data Sunday school app
+
+Open-source Sunday School management for Coptic Orthodox churches, built as a **Frappe v16 app**. It runs the server side of the
+**Coptic Data** phone app (Services tab) and also has a full web desk.
+
+- Church structure: dioceses, governorates, churches, services, grades and classes, academic years
+- People: students (with siblings and other services) and servants, enrollments, transfers, promotions
+- Attendance (also from a photo, using face matching), points ledger, achievements, competitions, follow-up and lesson-leader rotation
+- Announcements, reports, Arabic and English interface (right-to-left supported), push notifications, Telegram and Google sign-in
+- Scoped permissions: roles say *what* someone is, servant assignments say *where* (class, service, church, governorate, diocese)
+
+The Python package is called `coptic_sunday_school`; the name people see is **Coptic Data Sunday school app**.
+
+## Get the phone app
+
+| Platform | Link |
+|---|---|
+| iPhone / iPad (App Store) | https://apps.apple.com/us/app/coptic-data/id6831604246 |
+| Android (Google Play) | https://play.google.com/store/apps/details?id=org.copticdata.coptic_data |
+
+The Google Play version may still be in testing; if the page asks you to join first, follow the join link it shows.
+
+## Install the server
+
+You need a **Frappe Framework v16** site (Python 3.14, Node 20+, MariaDB 11, Redis). If you already run Frappe, skip to step 2.
+
+### 1. Install Frappe (once)
+
+Follow the official guide: <https://frappeframework.com/docs/user/en/installation>. In short:
+
+```bash
+pip install frappe-bench
+bench init --frappe-branch version-16 frappe-bench
+cd frappe-bench
+bench new-site school.example.com --admin-password 'choose-a-strong-one'
+```
+
+### 2. Install this app next to Frappe
+
+```bash
+bench get-app https://github.com/paulanabil/Coptic-Data-Sunday-school-app
+bench --site school.example.com install-app coptic_sunday_school
+bench --site school.example.com migrate
+bench build --app coptic_sunday_school
+bench restart
+```
+
+Open the site, sign in as `Administrator`, and open the **Coptic Data Sunday school app** tile on the Apps screen.
+Installation creates the roles (`SS Administrator`, `SS Servant`, `SS Student`), the 22 common grades, and the default settings.
+
+Optional: attendance from a photo needs OpenCV and two small face models:
+
+```bash
+./env/bin/pip install "opencv-python-headless==5.1.0.95"
+./env/bin/python apps/coptic_sunday_school/fetch_face_models.py ~/models
+```
+
+### Docker instead
+
+`Containerfile` builds an image on top of the official Frappe image with the app, OpenCV and the face models included
+(`docker build -f Containerfile -t coptic-sunday-school .`). Run it with the standard
+[frappe_docker](https://github.com/frappe/frappe_docker) compose files, using that image as `CUSTOM_IMAGE`, then create the site and run
+`bench --site <site> install-app coptic_sunday_school` as above.
+
+### Production checklist
+
+- Serve the site over **HTTPS** with a valid certificate (Let's Encrypt). The phone app needs HTTPS.
+- Run `bench setup production` (nginx + supervisor), or use the Docker route behind your own reverse proxy.
+- Turn off public sign-up; accounts are created by administrators (a profile and its login are created together).
+- Back up nightly: `bench --site <site> backup --with-files`, and keep a copy off the machine, together with `site_config.json`'s `encryption_key`.
+- Optional integrations (push notifications, Google sign-in, Telegram, WhatsApp link on the sign-in message) are configured per site; see the settings pages and the code comments in `push.py`, `google_login.py`, `telegram.py`. To show a WhatsApp contact button on the "no account" message, set `window.SS_WHATSAPP = "<number with country code>"` in your site's custom JS.
+
+## Use your own server in the phone app (نطاق خاص / custom domain)
+
+The Coptic Data app connects to the default Coptic Data server. To use **your own** server instead:
+
+1. Make sure your site is online over HTTPS, for example `school.example.com`.
+2. Open the Coptic Data app, go to the **Services** tab, and on the sign-in screen tap **نطاق خاص** (Custom domain) at the bottom.
+3. Type your domain (`school.example.com`, without `https://`) and tap **Save**. The app checks that the address is a Sunday School server (it asks the server's public `session_info` endpoint and rejects anything else, or a server that does not answer within 10 seconds).
+4. Sign in with an account from your server. To go back to the default server, open the same dialog and tap **Use default**.
+
+The setting is stored only on that phone.
+
+## How to use it
+
+1. **Set up the structure** (administrator): add your Diocese, Governorate, Church, Sunday School Service, then its Classes (service + grade) and the Academic Year.
+2. **Add people**: students and servants, one by one or with Data Import / the Excel import. Each profile gets a login (e-mail or mobile). First sign-in lets the person choose a password.
+3. **Give servants their scope**: create a *Servant Assignment* (role + class/service/church...). What each role may do is a table in **Sunday School Settings**.
+4. **Run the weekly routine** in the phone app or web: open *My class* (فصلى), take attendance, award points, record follow-up and visits, publish announcements.
+5. Students sign in to their own page to see points, achievements and announcements.
+
+More detail: the requirements and the assumptions the design makes are in `docs/`.
+
+## Development
+
+```bash
+bench --site <site> set-config allow_tests true
+bench --site <site> run-tests --app coptic_sunday_school
+python3 tools/gen_doctypes.py   # regenerates DocType JSON from the spec; controllers (*.py) are hand-written
+```
+
+The Sons of Light sync (`sol_*.py`) is optional code only: it ships with no data, accounts or credentials, and stays off until an administrator enters their own credentials in Sons of Light Sync Settings. The Google Drive lesson-copy endpoints stay disabled until you set your own `lessons_drive_token` in site config.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Contributions are welcome.

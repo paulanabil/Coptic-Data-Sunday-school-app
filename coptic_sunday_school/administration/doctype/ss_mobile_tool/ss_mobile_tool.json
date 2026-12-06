@@ -1,0 +1,215 @@
+{
+ "actions": [],
+ "creation": "2026-10-21 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "label_ar",
+  "label",
+  "category",
+  "sequence",
+  "cb_1",
+  "tool_key",
+  "audience",
+  "enabled",
+  "pinned",
+  "sb_opens",
+  "kind",
+  "ref_doctype",
+  "screen",
+  "report",
+  "filters_json",
+  "sb_look",
+  "icon",
+  "cb_2",
+  "color",
+  "sb_about",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "label_ar",
+   "fieldtype": "Data",
+   "label": "Label (Arabic)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "label": "Label (English)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "Daily\nReports\nPeople\nCompetitions\nStructure\nAdministration\nAccount",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sequence",
+   "fieldtype": "Int",
+   "label": "Sequence",
+   "default": "100",
+   "in_list_view": 1,
+   "description": "Order inside its group"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tool_key",
+   "fieldtype": "Data",
+   "label": "Key",
+   "reqd": 1,
+   "unique": 1,
+   "description": "Stable id the phones keep their home order by"
+  },
+  {
+   "fieldname": "audience",
+   "fieldtype": "Select",
+   "label": "Audience",
+   "options": "Everyone\nServants\nStudents\nAdministrators",
+   "default": "Everyone",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "pinned",
+   "fieldtype": "Check",
+   "label": "On the home screen",
+   "description": "Shown on the phone's home until the user arranges his own"
+  },
+  {
+   "fieldname": "sb_opens",
+   "fieldtype": "Section Break",
+   "label": "What it opens"
+  },
+  {
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "label": "Kind",
+   "options": "List\nNew\nScreen\nReport",
+   "reqd": 1,
+   "default": "List",
+   "description": "List: the records of a document type. New: a new record form. Screen: a screen built into the app. Report: a report with its filters"
+  },
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "label": "Document type",
+   "options": "DocType",
+   "depends_on": "eval:doc.kind=='List'||doc.kind=='New'"
+  },
+  {
+   "fieldname": "screen",
+   "fieldtype": "Select",
+   "label": "Screen",
+   "options": "\nattendance\nfollow_up\nlesson_leaders\nannouncements\ncompetitions\nmy_profile\ndevices",
+   "depends_on": "eval:doc.kind=='Screen'"
+  },
+  {
+   "fieldname": "report",
+   "fieldtype": "Link",
+   "label": "Report",
+   "options": "Report",
+   "depends_on": "eval:doc.kind=='Report'"
+  },
+  {
+   "fieldname": "filters_json",
+   "fieldtype": "Code",
+   "label": "Filters",
+   "options": "JSON",
+   "description": "List / New: fixed values, e.g. {\"status\": \"Active\"}. Report: its filter fields, e.g. [{\"fieldname\": \"class\", \"fieldtype\": \"Link\", \"options\": \"Sunday School Class\"}] (a date default may be \"Today\" or \"Today-7\")"
+  },
+  {
+   "fieldname": "sb_look",
+   "fieldtype": "Section Break",
+   "label": "Look"
+  },
+  {
+   "fieldname": "icon",
+   "fieldtype": "Select",
+   "label": "Icon",
+   "options": "apps\nhome\nhow_to_reg\nevent\nevent_available\nstar\nstars\ngroups\nperson\nbadge\nschool\nclass\nchurch\naccount_tree\nmap\ncalendar_month\ncampaign\nemoji_events\nmilitary_tech\nworkspace_premium\nlabel\nphone_in_talk\nrecord_voice_over\nassignment_ind\nedit_note\nfact_check\nbar_chart\ninsights\ntable_chart\ncontact_phone\nperson_off\nsettings\nhistory\nmanage_accounts\ndevices\nadd_circle\nswap_vert\nfolder\ndescription\nnotifications\nqr_code\ncross",
+   "default": "apps"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "color",
+   "fieldtype": "Select",
+   "label": "Color",
+   "options": "Green\nTeal\nBlue\nIndigo\nPurple\nPink\nRed\nOrange\nAmber\nBrown\nGray",
+   "default": "Green"
+  },
+  {
+   "fieldname": "sb_about",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  }
+ ],
+ "links": [],
+ "modified": "2026-10-24 01:58:09.290314",
+ "modified_by": "Administrator",
+ "module": "Administration",
+ "name": "SS Mobile Tool",
+ "owner": "Administrator",
+ "row_format": "Dynamic",
+ "sort_field": "sequence",
+ "sort_order": "ASC",
+ "states": [],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  },
+  {
+   "role": "SS Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "import": 1
+  }
+ ],
+ "track_changes": 1,
+ "allow_import": 1,
+ "autoname": "field:tool_key",
+ "title_field": "label_ar",
+ "search_fields": "label,label_ar",
+ "naming_rule": "By fieldname",
+ "show_title_field_in_link": 1
+}
