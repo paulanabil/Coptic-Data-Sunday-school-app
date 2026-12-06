@@ -100,6 +100,23 @@ def _make(doctype, title_field, title, **fields):
 	return name or frappe.get_doc({"doctype": doctype, title_field: title, **fields}).insert(ignore_permissions=True).name
 
 
+def _avatar(kind, i):
+	"""Hand-drawn cartoon avatars shipped with the app (public/images/demo): never photos of real people."""
+	n = 32 if kind == "boy" else 8
+	return f"/assets/coptic_sunday_school/images/demo/demo-{kind}{i % n + 1:02d}.jpg"
+
+
+def add_avatars():
+	"""bench execute: give the already-seeded demo students and servants their avatars (same order as seed)."""
+	if not enabled():
+		raise Exception("demo_mode is not set on this site")
+	for doctype, field, kind in (("Sunday School Student", "student_image", "boy"), ("Sunday School Servant", "servant_image", "servant")):
+		for i, name in enumerate(frappe.get_all(doctype, pluck="name", order_by="creation, name")):
+			frappe.db.set_value(doctype, name, field, _avatar(kind, i), update_modified=False)
+	frappe.db.commit()
+	print("avatars added")
+
+
 def _person(doctype, full_name, **fields):
 	doc = frappe.get_doc({"doctype": doctype, "full_name": full_name, "gender": "Male", "address": "عنوان تجريبي", **fields})
 	doc.flags.confirmed_not_duplicate = True
@@ -124,10 +141,11 @@ def seed():
 	for i, boy in enumerate(BOYS):
 		klass = classes[i % 4]
 		students[klass].append(_person("Sunday School Student", f"{boy} {rnd.choice(FATHERS)} {rnd.choice(FATHERS)}",
-									   classes=[{"class": klass}], no_email=1))
+									   classes=[{"class": klass}], no_email=1, student_image=_avatar("boy", i)))
 	servants = []
 	for i, name in enumerate(SERVANTS):
 		extra = {"email": USER} if i == 0 else {"no_email": 1}
+		extra["servant_image"] = _avatar("servant", i)
 		sv = _person("Sunday School Servant", f"{name} حنا", **extra)
 		servants.append(sv)
 		if i == 0:
