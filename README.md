@@ -53,6 +53,11 @@ Optional: attendance from a photo needs OpenCV and two small face models:
 ./env/bin/python apps/coptic_sunday_school/fetch_face_models.py ~/models
 ```
 
+### Let Claude Code or Codex install it (Ubuntu)
+
+Don't want to type the commands yourself? Open Claude Code or Codex on your Ubuntu server and paste the ready-made prompt from
+[docs/AI-INSTALL-PROMPT.md](docs/AI-INSTALL-PROMPT.md). It installs Frappe, this app, HTTPS and nightly backups, and checks that it works.
+
 ### Docker instead
 
 `Containerfile` builds an image on top of the official Frappe image with the app, OpenCV and the face models included
@@ -149,6 +154,8 @@ bench restart
 ```
 
 افتح الموقع وادخل بحساب `Administrator` ثم افتح أيقونة **Coptic Data Sunday school app**. التثبيت ينشئ الأدوار (`SS Administrator` و`SS Servant` و`SS Student`) والمراحل الـ22 والإعدادات الافتراضية.
+
+**أو اترك Claude Code / Codex يثبّته لك (أوبونتو):** افتح الأداة على سيرفر أوبونتو والصق الأمر الجاهز من [docs/AI-INSTALL-PROMPT.md](docs/AI-INSTALL-PROMPT.md) بعد تغيير الدومين والبريد وكلمة السر؛ هو يثبّت Frappe والتطبيق وHTTPS والنسخ الاحتياطي ويتأكد أن كل شيء يعمل.
 
 **للإنتاج:** استخدم **HTTPS** بشهادة صحيحة (Let's Encrypt) فتطبيق الموبايل يحتاجه، وأوقف التسجيل العام (الحسابات ينشئها المسؤولون)، وخذ نسخة احتياطية يومياً: `bench --site <site> backup --with-files` واحتفظ بنسخة خارج الجهاز مع `encryption_key` من `site_config.json`.
 
